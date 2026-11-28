@@ -13,9 +13,9 @@
    "opp": "Borussia Dortmund"
   },
   "AVL": {
-   "utc": "2026-11-24T17:45:00Z",
-   "comp": "UCL",
-   "opp": "Galatasaray"
+   "utc": "2026-11-28T17:30:00Z",
+   "comp": "PL",
+   "opp": "IPS"
   },
   "BHA": {
    "utc": "2026-11-26T17:45:00Z",
@@ -63,9 +63,9 @@
    "opp": "BHA"
   },
   "IPS": {
-   "utc": "2026-11-21T15:00:00Z",
+   "utc": "2026-11-28T17:30:00Z",
    "comp": "PL",
-   "opp": "TOT"
+   "opp": "AVL"
   },
   "LEE": {
    "utc": "2026-11-28T15:00:00Z",
