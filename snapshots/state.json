@@ -18,14 +18,14 @@
    "opp": "IPS"
   },
   "BHA": {
-   "utc": "2026-11-26T17:45:00Z",
-   "comp": "UECL",
-   "opp": "Universitatea Craiova"
+   "utc": "2026-11-29T14:05:00Z",
+   "comp": "PL",
+   "opp": "NEW"
   },
   "BOU": {
-   "utc": "2026-11-26T17:45:00Z",
-   "comp": "UEL",
-   "opp": "Celta Vigo"
+   "utc": "2026-11-29T14:05:00Z",
+   "comp": "PL",
+   "opp": "FUL"
   },
   "BRE": {
    "utc": "2026-11-28T15:00:00Z",
@@ -43,24 +43,24 @@
    "opp": "LEE"
   },
   "CRY": {
-   "utc": "2026-11-26T20:00:00Z",
-   "comp": "UEL",
-   "opp": "Real Sociedad"
+   "utc": "2026-11-29T14:05:00Z",
+   "comp": "PL",
+   "opp": "HUL"
   },
   "EVE": {
-   "utc": "2026-11-23T20:00:00Z",
+   "utc": "2026-11-29T12:00:00Z",
    "comp": "PL",
-   "opp": "BRE"
+   "opp": "LIV"
   },
   "FUL": {
-   "utc": "2026-11-21T12:30:00Z",
+   "utc": "2026-11-29T14:05:00Z",
    "comp": "PL",
-   "opp": "MCI"
+   "opp": "BOU"
   },
   "HUL": {
-   "utc": "2026-11-22T14:00:00Z",
+   "utc": "2026-11-29T14:05:00Z",
    "comp": "PL",
-   "opp": "BHA"
+   "opp": "CRY"
   },
   "IPS": {
    "utc": "2026-11-28T17:30:00Z",
@@ -73,9 +73,9 @@
    "opp": "COV"
   },
   "LIV": {
-   "utc": "2026-11-25T20:00:00Z",
-   "comp": "UCL",
-   "opp": "Club Brugge"
+   "utc": "2026-11-29T12:00:00Z",
+   "comp": "PL",
+   "opp": "EVE"
   },
   "MCI": {
    "utc": "2026-11-24T20:00:00Z",
@@ -88,9 +88,9 @@
    "opp": "BRE"
   },
   "NEW": {
-   "utc": "2026-11-21T17:30:00Z",
+   "utc": "2026-11-29T14:05:00Z",
    "comp": "PL",
-   "opp": "ARS"
+   "opp": "BHA"
   },
   "NFO": {
    "utc": "2026-11-27T20:00:00Z",
@@ -98,14 +98,14 @@
    "opp": "CHE"
   },
   "SUN": {
-   "utc": "2026-11-26T20:00:00Z",
-   "comp": "UEL",
-   "opp": "Jagiellonia Bia\u0142ystok"
+   "utc": "2026-11-29T14:05:00Z",
+   "comp": "PL",
+   "opp": "TOT"
   },
   "TOT": {
-   "utc": "2026-11-21T15:00:00Z",
+   "utc": "2026-11-29T14:05:00Z",
    "comp": "PL",
-   "opp": "IPS"
+   "opp": "SUN"
   }
  }
 }
