@@ -8,9 +8,9 @@
  "rule": "POST tasks: expected POST GW = last_finished_gw (finished + data_checked). If last_finished_flag_gw is higher, FPL has not checked the data yet \u2014 wait.",
  "club_last_match": {
   "ARS": {
-   "utc": "2026-11-24T20:00:00Z",
-   "comp": "UCL",
-   "opp": "Borussia Dortmund"
+   "utc": "2026-11-29T16:30:00Z",
+   "comp": "PL",
+   "opp": "MCI"
   },
   "AVL": {
    "utc": "2026-11-28T17:30:00Z",
@@ -78,9 +78,9 @@
    "opp": "EVE"
   },
   "MCI": {
-   "utc": "2026-11-24T20:00:00Z",
-   "comp": "UCL",
-   "opp": "Napoli"
+   "utc": "2026-11-29T16:30:00Z",
+   "comp": "PL",
+   "opp": "ARS"
   },
   "MUN": {
    "utc": "2026-11-28T15:00:00Z",
