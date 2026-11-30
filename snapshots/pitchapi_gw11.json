@@ -1,6 +1,6 @@
 {
  "gw": 11,
- "generated_utc": "2026-11-29T23:42:11Z",
+ "generated_utc": "2026-11-30T18:23:50Z",
  "players": {
   "Elliot Anderson (MCI)": {
    "match_id": "m_4S00KG",
@@ -27972,6 +27972,30 @@
    "carries_into_box": 0,
    "take_ons": 2,
    "take_ons_won": 2
+  },
+  "Tzolakis (HUL)": {
+   "match_id": "m_18ul5S",
+   "name": "Konstantinos Tzolakis",
+   "match_score": 2,
+   "min": 95,
+   "sca": 1,
+   "gca": 0,
+   "sca_breakdown": {
+    "pass_dead": 1
+   },
+   "chances_created": 0,
+   "xag": null,
+   "xg_chain": null,
+   "xg_buildup": null,
+   "xt_off": 0.0344,
+   "xt_def": 0.1865,
+   "prog_passes": 0,
+   "passes_into_box": 0,
+   "key_passes": 0,
+   "prog_carries": 0,
+   "carries_into_box": 0,
+   "take_ons": 0,
+   "take_ons_won": 0
   }
  },
  "teams": {
@@ -28965,6 +28989,105 @@
     }
    }
   },
+  "HUL": {
+   "match_id": "m_18ul5S",
+   "ppda": 17.58,
+   "field_tilt": 28.5,
+   "possession_pct": 30.9,
+   "final_third_entries": 18,
+   "box_entries": 9,
+   "direct_speed": 4.45,
+   "passes_per_sequence": 1.86,
+   "sca": 19,
+   "gca": 4,
+   "pv_offensive": 1.8937,
+   "raw": {
+    "team": {
+     "id": "t_0HV3k6",
+     "name": "Hull City"
+    },
+    "actions": 462,
+    "possession_value": {
+     "xt_total": 0.3348,
+     "vaep_total": 2.3733,
+     "vaep_offensive": 2.2397,
+     "vaep_defensive": 0.1336,
+     "pv_total": 2.2811,
+     "pv_offensive": 1.8937,
+     "pv_defensive": 0.3874
+    },
+    "passing": {
+     "passes": 234,
+     "pass_accuracy": 56.8,
+     "progressive_passes": 17,
+     "progressive_pass_distance": 309.8,
+     "passes_into_box": 7,
+     "key_passes": 7,
+     "assists": 2,
+     "through_balls": 0,
+     "crosses": 11,
+     "switches": 2
+    },
+    "carrying": {
+     "carries": 57,
+     "carry_distance": 830.6,
+     "progressive_carries": 10,
+     "progressive_carry_distance": 454.6,
+     "carries_into_final_third": 6,
+     "carries_into_box": 4,
+     "take_ons": 14,
+     "take_ons_won": 5,
+     "miscontrols": 10,
+     "dispossessed": 5
+    },
+    "creation": {
+     "sca": 19,
+     "gca": 4,
+     "chances_created": 7,
+     "second_assists": 2,
+     "sca_breakdown": {
+      "pass_live": 13,
+      "pass_dead": 3,
+      "take_on": 2,
+      "shot": 0,
+      "foul_drawn": 1,
+      "defensive": 0
+     },
+     "xag": null
+    },
+    "defending": {
+     "tackles": 16,
+     "interceptions": 18,
+     "blocks": 4,
+     "clearances": 23,
+     "duels_won": 15,
+     "aerials": 30,
+     "aerials_won": 17,
+     "ppda": 17.58,
+     "opponent_passes": 457,
+     "defensive_actions": 26,
+     "challenges": 3,
+     "avg_defensive_action_x": 34.1,
+     "high_turnovers": 4,
+     "counterpress_regains_5s": 15,
+     "ball_recovery_time": 20.1
+    },
+    "territory": {
+     "possession_pct": 30.9,
+     "field_tilt": 28.5,
+     "final_third_entries": 18,
+     "box_entries": 9,
+     "avg_action_x": 42.9
+    },
+    "tempo": {
+     "passes_per_sequence": 1.86,
+     "sequence_time": 5.52,
+     "direct_speed": 4.45,
+     "buildup_attacks": 0,
+     "direct_attacks": 8
+    }
+   }
+  },
   "BHA": {
    "match_id": "m_18ul5S",
    "ppda": 4.92,
@@ -29757,105 +29880,6 @@
     }
    }
   },
-  "HUL": {
-   "match_id": "m_18ul5S",
-   "ppda": 17.58,
-   "field_tilt": 28.5,
-   "possession_pct": 30.9,
-   "final_third_entries": 18,
-   "box_entries": 9,
-   "direct_speed": 4.45,
-   "passes_per_sequence": 1.86,
-   "sca": 19,
-   "gca": 4,
-   "pv_offensive": 1.8937,
-   "raw": {
-    "team": {
-     "id": "t_0HV3k6",
-     "name": "Hull City"
-    },
-    "actions": 462,
-    "possession_value": {
-     "xt_total": 0.3348,
-     "vaep_total": 2.3733,
-     "vaep_offensive": 2.2397,
-     "vaep_defensive": 0.1336,
-     "pv_total": 2.2811,
-     "pv_offensive": 1.8937,
-     "pv_defensive": 0.3874
-    },
-    "passing": {
-     "passes": 234,
-     "pass_accuracy": 56.8,
-     "progressive_passes": 17,
-     "progressive_pass_distance": 309.8,
-     "passes_into_box": 7,
-     "key_passes": 7,
-     "assists": 2,
-     "through_balls": 0,
-     "crosses": 11,
-     "switches": 2
-    },
-    "carrying": {
-     "carries": 57,
-     "carry_distance": 830.6,
-     "progressive_carries": 10,
-     "progressive_carry_distance": 454.6,
-     "carries_into_final_third": 6,
-     "carries_into_box": 4,
-     "take_ons": 14,
-     "take_ons_won": 5,
-     "miscontrols": 10,
-     "dispossessed": 5
-    },
-    "creation": {
-     "sca": 19,
-     "gca": 4,
-     "chances_created": 7,
-     "second_assists": 2,
-     "sca_breakdown": {
-      "pass_live": 13,
-      "pass_dead": 3,
-      "take_on": 2,
-      "shot": 0,
-      "foul_drawn": 1,
-      "defensive": 0
-     },
-     "xag": null
-    },
-    "defending": {
-     "tackles": 16,
-     "interceptions": 18,
-     "blocks": 4,
-     "clearances": 23,
-     "duels_won": 15,
-     "aerials": 30,
-     "aerials_won": 17,
-     "ppda": 17.58,
-     "opponent_passes": 457,
-     "defensive_actions": 26,
-     "challenges": 3,
-     "avg_defensive_action_x": 34.1,
-     "high_turnovers": 4,
-     "counterpress_regains_5s": 15,
-     "ball_recovery_time": 20.1
-    },
-    "territory": {
-     "possession_pct": 30.9,
-     "field_tilt": 28.5,
-     "final_third_entries": 18,
-     "box_entries": 9,
-     "avg_action_x": 42.9
-    },
-    "tempo": {
-     "passes_per_sequence": 1.86,
-     "sequence_time": 5.52,
-     "direct_speed": 4.45,
-     "buildup_attacks": 0,
-     "direct_attacks": 8
-    }
-   }
-  },
   "MUN": {
    "match_id": "m_4Pdd0e",
    "ppda": 16.7,
@@ -29964,6 +29988,6 @@
   "m_2PtCYr",
   "m_3IrTv6"
  ],
- "late_tries": 11,
+ "late_tries": 12,
  "us_tries": 0
 }
