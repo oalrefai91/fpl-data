@@ -6073,5 +6073,23 @@
 "second_name": "Proctor",
 "team": "SUN",
 "pos": 3
+},
+{
+"id": 676,
+"code": 565410,
+"web_name": "G. Pickford",
+"first_name": "George",
+"second_name": "Pickford",
+"team": "EVE",
+"pos": 1
+},
+{
+"id": 677,
+"code": 232356,
+"web_name": "Jones",
+"first_name": "Jenson",
+"second_name": "Jones",
+"team": "SUN",
+"pos": 2
 }
 ]

@@ -8,34 +8,34 @@
  "rule": "POST tasks: expected POST GW = last_finished_gw (finished + data_checked). If last_finished_flag_gw is higher, FPL has not checked the data yet \u2014 wait.",
  "club_last_match": {
   "ARS": {
-   "utc": "2026-11-29T16:30:00Z",
+   "utc": "2026-12-02T20:15:00Z",
    "comp": "PL",
-   "opp": "MCI"
+   "opp": "BRE"
   },
   "AVL": {
-   "utc": "2026-11-28T17:30:00Z",
+   "utc": "2026-12-02T20:15:00Z",
    "comp": "PL",
-   "opp": "IPS"
+   "opp": "EVE"
   },
   "BHA": {
-   "utc": "2026-11-29T14:05:00Z",
+   "utc": "2026-12-02T20:15:00Z",
    "comp": "PL",
-   "opp": "NEW"
+   "opp": "BOU"
   },
   "BOU": {
-   "utc": "2026-11-29T14:05:00Z",
+   "utc": "2026-12-02T20:15:00Z",
    "comp": "PL",
-   "opp": "FUL"
+   "opp": "BHA"
   },
   "BRE": {
-   "utc": "2026-11-28T15:00:00Z",
+   "utc": "2026-12-02T20:15:00Z",
    "comp": "PL",
-   "opp": "MUN"
+   "opp": "ARS"
   },
   "CHE": {
-   "utc": "2026-11-27T20:00:00Z",
+   "utc": "2026-12-02T19:30:00Z",
    "comp": "PL",
-   "opp": "NFO"
+   "opp": "CRY"
   },
   "COV": {
    "utc": "2026-12-01T20:00:00Z",
@@ -43,14 +43,14 @@
    "opp": "IPS"
   },
   "CRY": {
-   "utc": "2026-11-29T14:05:00Z",
+   "utc": "2026-12-02T19:30:00Z",
    "comp": "PL",
-   "opp": "HUL"
+   "opp": "CHE"
   },
   "EVE": {
-   "utc": "2026-11-29T12:00:00Z",
+   "utc": "2026-12-02T20:15:00Z",
    "comp": "PL",
-   "opp": "LIV"
+   "opp": "AVL"
   },
   "FUL": {
    "utc": "2026-11-29T14:05:00Z",
@@ -58,9 +58,9 @@
    "opp": "BOU"
   },
   "HUL": {
-   "utc": "2026-11-29T14:05:00Z",
+   "utc": "2026-12-02T19:30:00Z",
    "comp": "PL",
-   "opp": "CRY"
+   "opp": "NFO"
   },
   "IPS": {
    "utc": "2026-12-01T20:00:00Z",
@@ -68,39 +68,39 @@
    "opp": "COV"
   },
   "LEE": {
-   "utc": "2026-11-28T15:00:00Z",
+   "utc": "2026-12-02T19:30:00Z",
    "comp": "PL",
-   "opp": "COV"
+   "opp": "MCI"
   },
   "LIV": {
-   "utc": "2026-11-29T12:00:00Z",
+   "utc": "2026-12-02T19:30:00Z",
    "comp": "PL",
-   "opp": "EVE"
+   "opp": "SUN"
   },
   "MCI": {
-   "utc": "2026-11-29T16:30:00Z",
+   "utc": "2026-12-02T19:30:00Z",
    "comp": "PL",
-   "opp": "ARS"
+   "opp": "LEE"
   },
   "MUN": {
-   "utc": "2026-11-28T15:00:00Z",
+   "utc": "2026-12-02T20:15:00Z",
    "comp": "PL",
-   "opp": "BRE"
+   "opp": "NEW"
   },
   "NEW": {
-   "utc": "2026-11-29T14:05:00Z",
+   "utc": "2026-12-02T20:15:00Z",
    "comp": "PL",
-   "opp": "BHA"
+   "opp": "MUN"
   },
   "NFO": {
-   "utc": "2026-11-27T20:00:00Z",
+   "utc": "2026-12-02T19:30:00Z",
    "comp": "PL",
-   "opp": "CHE"
+   "opp": "HUL"
   },
   "SUN": {
-   "utc": "2026-11-29T14:05:00Z",
+   "utc": "2026-12-02T19:30:00Z",
    "comp": "PL",
-   "opp": "TOT"
+   "opp": "LIV"
   },
   "TOT": {
    "utc": "2026-11-29T14:05:00Z",
