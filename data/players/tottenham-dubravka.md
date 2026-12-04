@@ -1,10 +1,10 @@
 # Martin Dúbravka (Tottenham Hotspur) — data doc
-*Feeder-written (2026-12-01 07:47 UTC); do not edit. Narrative: `profiles/players/tottenham-dubravka.md`. Detailed rows keep the last 6 matches (FX-17).*
+*Feeder-written (2026-12-04 10:29 UTC); do not edit. Narrative: `profiles/players/tottenham-dubravka.md`. Detailed rows keep the last 6 matches (FX-17).*
 
 <!-- AUTO:START — machine-written from SofaScore + FPL; do not edit inside the markers -->
-## Data block (SofaScore, fetched 2026-12-01 07:47 UTC)
+## Data block (SofaScore, fetched 2026-12-04 10:29 UTC)
 **Martin Dúbravka** · Tottenham Hotspur · G · shirt 39 · 190 cm · Right foot · market value €0m · SofaScore: https://www.sofascore.com/football/player/martin-dubravka/42209
-**FPL:** £3.9 · 13.6% owned · status a · pens — corners #— FKs #— · price Δ -84.4% · net transfers -22,292 · GW1 0 pts/0' (BPS 0, DC 0, xGI 0) · GW2 0 pts/0' (BPS 0, DC 0, xGI 0) · GW3 0 pts/0' (BPS 0, DC 0, xGI 0) · GW4 0 pts/0' (BPS 0, DC 0, xGI 0) · GW5 0 pts/0' (BPS 0, DC 0, xGI 0) · GW6 0 pts/0' (BPS 0, DC 0, xGI 0) · GW7 0 pts/0' (BPS 0, DC 0, xGI 0) · GW8 0 pts/0' (BPS 0, DC 0, xGI 0) · GW9 0 pts/0' (BPS 0, DC 0, xGI 0) · GW10 0 pts/0' (BPS 0, DC 0, xGI 0) · GW11 0 pts/0' (BPS 0, DC 0, xGI 0) · GW12 0 pts/0' (BPS 0, DC 0, xGI 0)
+**FPL:** £3.9 · 13.4% owned · status a · pens — corners #— FKs #— · price Δ -100.6% · net transfers -14,808 · GW1 0 pts/0' (BPS 0, DC 0, xGI 0) · GW2 0 pts/0' (BPS 0, DC 0, xGI 0) · GW3 0 pts/0' (BPS 0, DC 0, xGI 0) · GW4 0 pts/0' (BPS 0, DC 0, xGI 0) · GW5 0 pts/0' (BPS 0, DC 0, xGI 0) · GW6 0 pts/0' (BPS 0, DC 0, xGI 0) · GW7 0 pts/0' (BPS 0, DC 0, xGI 0) · GW8 0 pts/0' (BPS 0, DC 0, xGI 0) · GW9 0 pts/0' (BPS 0, DC 0, xGI 0) · GW10 0 pts/0' (BPS 0, DC 0, xGI 0) · GW11 0 pts/0' (BPS 0, DC 0, xGI 0) · GW12 0 pts/0' (BPS 0, DC 0, xGI 0) · GW13 0 pts/0' (BPS 0, DC 0, xGI 0)
 **International:** Slovakia (61 caps) · NOT in latest announced squad [FRESH — squad changed since the last pull] · window ? (): none listed · window so far: 0 min in 0 apps (13/11 Slovakia v Faroe Islands 2-2: not in matchday squad; 16/11 Kazakhstan v Slovakia 2-2: not in matchday squad) · fetched 2026-12-01. Note only — no Minutes-tier or score effect; surface in XI, sell and buy lines.
 **Goalkeeping (C10):** no season stats
 **Shot list (C15, Understat):** no shots recorded in GWs 1, 2, 3, 4, 5, 6, 7, 8
