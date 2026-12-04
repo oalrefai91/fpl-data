@@ -1,6 +1,6 @@
 {
  "gw": 12,
- "generated_utc": "2026-12-04T07:31:55Z",
+ "generated_utc": "2026-12-04T20:19:33Z",
  "players": {
   "Emanuel Emegha (CHE)": {
    "match_id": "m_3xkED2",
@@ -26822,28 +26822,6 @@
    "take_ons": 0,
    "take_ons_won": 0
   },
-  "Konsa (ARS)": {
-   "match_id": "m_000aNg",
-   "name": "Ezri Konsa",
-   "match_score": 2,
-   "min": 97,
-   "sca": 0,
-   "gca": 0,
-   "sca_breakdown": {},
-   "chances_created": 0,
-   "xag": 0,
-   "xg_chain": 1.6381,
-   "xg_buildup": 1.6381,
-   "xt_off": 0.0421,
-   "xt_def": 0.0508,
-   "prog_passes": 1,
-   "passes_into_box": 0,
-   "key_passes": 0,
-   "prog_carries": 0,
-   "carries_into_box": 0,
-   "take_ons": 0,
-   "take_ons_won": 0
-  },
   "Jacquet (LIV)": {
    "match_id": "m_30gNoT",
    "name": "Jérémy Jacquet",
@@ -26864,6 +26842,32 @@
    "passes_into_box": 0,
    "key_passes": 0,
    "prog_carries": 1,
+   "carries_into_box": 0,
+   "take_ons": 0,
+   "take_ons_won": 0
+  },
+  "De Cuyper (BHA)": {
+   "match_id": "m_1EvjuD",
+   "name": "Maxim De Cuyper",
+   "match_score": 2,
+   "min": 95,
+   "sca": 8,
+   "gca": 0,
+   "sca_breakdown": {
+    "pass_live": 5,
+    "pass_dead": 1,
+    "defensive": 2
+   },
+   "chances_created": 2,
+   "xag": 0.2509,
+   "xg_chain": 1.6236,
+   "xg_buildup": 1.4894,
+   "xt_off": 0.1966,
+   "xt_def": -0.0554,
+   "prog_passes": 10,
+   "passes_into_box": 6,
+   "key_passes": 2,
+   "prog_carries": 2,
    "carries_into_box": 0,
    "take_ons": 0,
    "take_ons_won": 0
@@ -26892,6 +26896,30 @@
    "take_ons": 0,
    "take_ons_won": 0
   },
+  "Rogers (CHE)": {
+   "match_id": "m_3xkED2",
+   "name": "Morgan Rogers",
+   "match_score": 2,
+   "min": 95,
+   "sca": 5,
+   "gca": 1,
+   "sca_breakdown": {
+    "pass_live": 5
+   },
+   "chances_created": 2,
+   "xag": 0.0997,
+   "xg_chain": 1.2159,
+   "xg_buildup": 0.4766,
+   "xt_off": -0.0198,
+   "xt_def": 0.0069,
+   "prog_passes": 1,
+   "passes_into_box": 0,
+   "key_passes": 2,
+   "prog_carries": 2,
+   "carries_into_box": 3,
+   "take_ons": 5,
+   "take_ons_won": 0
+  },
   "Tavernier (BOU)": {
    "match_id": "m_3ELOjU",
    "name": "Marcus Tavernier",
@@ -26915,6 +26943,31 @@
    "prog_carries": 1,
    "carries_into_box": 1,
    "take_ons": 2,
+   "take_ons_won": 1
+  },
+  "Rudoni (COV)": {
+   "match_id": "m_35NS0w",
+   "name": "Jack Rudoni",
+   "match_score": 2,
+   "min": 62,
+   "sca": 2,
+   "gca": 0,
+   "sca_breakdown": {
+    "pass_live": 1,
+    "pass_dead": 1
+   },
+   "chances_created": 1,
+   "xag": 0.0156,
+   "xg_chain": 0.0156,
+   "xg_buildup": 0.0156,
+   "xt_off": -0.0586,
+   "xt_def": 0.0082,
+   "prog_passes": 4,
+   "passes_into_box": 0,
+   "key_passes": 1,
+   "prog_carries": 0,
+   "carries_into_box": 0,
+   "take_ons": 3,
    "take_ons_won": 1
   },
   "Manzambi (AVL)": {
@@ -26942,53 +26995,29 @@
    "take_ons": 6,
    "take_ons_won": 4
   },
-  "Rogers (CHE)": {
-   "match_id": "m_3xkED2",
-   "name": "Morgan Rogers",
+  "Haaland (MCI)": {
+   "match_id": "m_000aNg",
+   "name": "Erling Haaland",
    "match_score": 2,
-   "min": 95,
-   "sca": 5,
-   "gca": 1,
-   "sca_breakdown": {
-    "pass_live": 5
-   },
-   "chances_created": 2,
-   "xag": 0.0997,
-   "xg_chain": 1.2159,
-   "xg_buildup": 0.4766,
-   "xt_off": -0.0198,
-   "xt_def": 0.0069,
-   "prog_passes": 1,
-   "passes_into_box": 0,
-   "key_passes": 2,
-   "prog_carries": 2,
-   "carries_into_box": 3,
-   "take_ons": 5,
-   "take_ons_won": 0
-  },
-  "Rudoni (COV)": {
-   "match_id": "m_35NS0w",
-   "name": "Jack Rudoni",
-   "match_score": 2,
-   "min": 62,
+   "min": 97,
    "sca": 2,
    "gca": 0,
    "sca_breakdown": {
     "pass_live": 1,
-    "pass_dead": 1
+    "shot": 1
    },
-   "chances_created": 1,
-   "xag": 0.0156,
-   "xg_chain": 0.0156,
-   "xg_buildup": 0.0156,
-   "xt_off": -0.0586,
-   "xt_def": 0.0082,
-   "prog_passes": 4,
-   "passes_into_box": 0,
-   "key_passes": 1,
-   "prog_carries": 0,
+   "chances_created": 0,
+   "xag": 0,
+   "xg_chain": 0.6161,
+   "xg_buildup": 0.0587,
+   "xt_off": 0.7038,
+   "xt_def": -0.0009,
+   "prog_passes": 0,
+   "passes_into_box": 1,
+   "key_passes": 0,
+   "prog_carries": 2,
    "carries_into_box": 0,
-   "take_ons": 3,
+   "take_ons": 1,
    "take_ons_won": 1
   },
   "Isak (LIV)": {
@@ -27039,31 +27068,6 @@
    "take_ons": 1,
    "take_ons_won": 0
   },
-  "Haaland (MCI)": {
-   "match_id": "m_000aNg",
-   "name": "Erling Haaland",
-   "match_score": 2,
-   "min": 97,
-   "sca": 2,
-   "gca": 0,
-   "sca_breakdown": {
-    "pass_live": 1,
-    "shot": 1
-   },
-   "chances_created": 0,
-   "xag": 0,
-   "xg_chain": 0.6161,
-   "xg_buildup": 0.0587,
-   "xt_off": 0.7038,
-   "xt_def": -0.0009,
-   "prog_passes": 0,
-   "passes_into_box": 1,
-   "key_passes": 0,
-   "prog_carries": 2,
-   "carries_into_box": 0,
-   "take_ons": 1,
-   "take_ons_won": 1
-  },
   "Trafford (LEE)": {
    "match_id": "m_35NS0w",
    "name": "James Trafford",
@@ -27112,28 +27116,24 @@
    "take_ons": 0,
    "take_ons_won": 0
   },
-  "De Cuyper (BHA)": {
-   "match_id": "m_1EvjuD",
-   "name": "Maxim De Cuyper",
+  "Konsa (ARS)": {
+   "match_id": "m_000aNg",
+   "name": "Ezri Konsa",
    "match_score": 2,
-   "min": 95,
-   "sca": 8,
+   "min": 97,
+   "sca": 0,
    "gca": 0,
-   "sca_breakdown": {
-    "pass_live": 5,
-    "pass_dead": 1,
-    "defensive": 2
-   },
-   "chances_created": 2,
-   "xag": 0.2509,
-   "xg_chain": 1.6236,
-   "xg_buildup": 1.4894,
-   "xt_off": 0.1966,
-   "xt_def": -0.0554,
-   "prog_passes": 10,
-   "passes_into_box": 6,
-   "key_passes": 2,
-   "prog_carries": 2,
+   "sca_breakdown": {},
+   "chances_created": 0,
+   "xag": 0,
+   "xg_chain": 1.6381,
+   "xg_buildup": 1.6381,
+   "xt_off": 0.0421,
+   "xt_def": 0.0508,
+   "prog_passes": 1,
+   "passes_into_box": 0,
+   "key_passes": 0,
+   "prog_carries": 0,
    "carries_into_box": 0,
    "take_ons": 0,
    "take_ons_won": 0
@@ -29505,6 +29505,6 @@
   }
  },
  "late_missing": [],
- "late_tries": 3,
+ "late_tries": 4,
  "us_tries": 0
 }

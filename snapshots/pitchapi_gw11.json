@@ -1,6 +1,6 @@
 {
  "gw": 11,
- "generated_utc": "2026-12-04T07:32:06Z",
+ "generated_utc": "2026-12-04T20:19:44Z",
  "players": {
   "Elliot Anderson (MCI)": {
    "match_id": "m_4S00KG",
@@ -27296,30 +27296,6 @@
    "take_ons": 0,
    "take_ons_won": 0
   },
-  "Konsa (ARS)": {
-   "match_id": "m_3XXOvK",
-   "name": "Ezri Konsa",
-   "match_score": 2,
-   "min": 99,
-   "sca": 1,
-   "gca": 0,
-   "sca_breakdown": {
-    "pass_live": 1
-   },
-   "chances_created": 1,
-   "xag": 0.0696,
-   "xg_chain": 1.162,
-   "xg_buildup": 1.162,
-   "xt_off": 0.0386,
-   "xt_def": 0.0146,
-   "prog_passes": 0,
-   "passes_into_box": 0,
-   "key_passes": 1,
-   "prog_carries": 0,
-   "carries_into_box": 0,
-   "take_ons": 0,
-   "take_ons_won": 0
-  },
   "Jacquet (LIV)": {
    "match_id": "m_4Pdd0e",
    "name": "Jérémy Jacquet",
@@ -27344,6 +27320,30 @@
    "take_ons": 0,
    "take_ons_won": 0
   },
+  "De Cuyper (BHA)": {
+   "match_id": "m_18ul5S",
+   "name": "Maxim De Cuyper",
+   "match_score": 2,
+   "min": 95,
+   "sca": 6,
+   "gca": 0,
+   "sca_breakdown": {
+    "pass_live": 6
+   },
+   "chances_created": 2,
+   "xag": 0.4792,
+   "xg_chain": 1.8359,
+   "xg_buildup": 1.8359,
+   "xt_off": 0.5352,
+   "xt_def": -0.0059,
+   "prog_passes": 7,
+   "passes_into_box": 4,
+   "key_passes": 2,
+   "prog_carries": 0,
+   "carries_into_box": 1,
+   "take_ons": 2,
+   "take_ons_won": 0
+  },
   "Van Hecke (TOT)": {
    "match_id": "m_2PtCYr",
    "name": "Jan Paul van Hecke",
@@ -27365,54 +27365,6 @@
    "key_passes": 1,
    "prog_carries": 0,
    "carries_into_box": 0,
-   "take_ons": 0,
-   "take_ons_won": 0
-  },
-  "Tavernier (BOU)": {
-   "match_id": "m_3IrTv6",
-   "name": "Marcus Tavernier",
-   "match_score": 2,
-   "min": 94,
-   "sca": 9,
-   "gca": 1,
-   "sca_breakdown": {
-    "pass_live": 7,
-    "pass_dead": 1,
-    "take_on": 1
-   },
-   "chances_created": 4,
-   "xag": 1.2633,
-   "xg_chain": 1.7071,
-   "xg_buildup": 1.6685,
-   "xt_off": 1.0013,
-   "xt_def": 0.0331,
-   "prog_passes": 6,
-   "passes_into_box": 2,
-   "key_passes": 4,
-   "prog_carries": 4,
-   "carries_into_box": 2,
-   "take_ons": 6,
-   "take_ons_won": 4
-  },
-  "Manzambi (AVL)": {
-   "match_id": "m_04ixCx",
-   "name": "Johan Manzambi",
-   "match_score": 2,
-   "min": 59,
-   "sca": 0,
-   "gca": 0,
-   "sca_breakdown": {},
-   "chances_created": 0,
-   "xag": 0,
-   "xg_chain": 0.2836,
-   "xg_buildup": 0.2555,
-   "xt_off": -0.2118,
-   "xt_def": 0.0216,
-   "prog_passes": 1,
-   "passes_into_box": 1,
-   "key_passes": 0,
-   "prog_carries": 1,
-   "carries_into_box": 1,
    "take_ons": 0,
    "take_ons_won": 0
   },
@@ -27442,6 +27394,32 @@
    "take_ons": 7,
    "take_ons_won": 3
   },
+  "Tavernier (BOU)": {
+   "match_id": "m_3IrTv6",
+   "name": "Marcus Tavernier",
+   "match_score": 2,
+   "min": 94,
+   "sca": 9,
+   "gca": 1,
+   "sca_breakdown": {
+    "pass_live": 7,
+    "pass_dead": 1,
+    "take_on": 1
+   },
+   "chances_created": 4,
+   "xag": 1.2633,
+   "xg_chain": 1.7071,
+   "xg_buildup": 1.6685,
+   "xt_off": 1.0013,
+   "xt_def": 0.0331,
+   "prog_passes": 6,
+   "passes_into_box": 2,
+   "key_passes": 4,
+   "prog_carries": 4,
+   "carries_into_box": 2,
+   "take_ons": 6,
+   "take_ons_won": 4
+  },
   "Rudoni (COV)": {
    "match_id": "m_0B6kF2",
    "name": "Jack Rudoni",
@@ -27468,6 +27446,53 @@
    "carries_into_box": 1,
    "take_ons": 3,
    "take_ons_won": 2
+  },
+  "Manzambi (AVL)": {
+   "match_id": "m_04ixCx",
+   "name": "Johan Manzambi",
+   "match_score": 2,
+   "min": 59,
+   "sca": 0,
+   "gca": 0,
+   "sca_breakdown": {},
+   "chances_created": 0,
+   "xag": 0,
+   "xg_chain": 0.2836,
+   "xg_buildup": 0.2555,
+   "xt_off": -0.2118,
+   "xt_def": 0.0216,
+   "prog_passes": 1,
+   "passes_into_box": 1,
+   "key_passes": 0,
+   "prog_carries": 1,
+   "carries_into_box": 1,
+   "take_ons": 0,
+   "take_ons_won": 0
+  },
+  "Haaland (MCI)": {
+   "match_id": "m_4S00KG",
+   "name": "Erling Haaland",
+   "match_score": 2,
+   "min": 93,
+   "sca": 3,
+   "gca": 0,
+   "sca_breakdown": {
+    "pass_live": 2,
+    "shot": 1
+   },
+   "chances_created": 1,
+   "xag": 0.1111,
+   "xg_chain": 1.5621,
+   "xg_buildup": 0.8251,
+   "xt_off": -0.7336,
+   "xt_def": -0.0099,
+   "prog_passes": 1,
+   "passes_into_box": 1,
+   "key_passes": 1,
+   "prog_carries": 1,
+   "carries_into_box": 0,
+   "take_ons": 0,
+   "take_ons_won": 0
   },
   "Isak (LIV)": {
    "match_id": "m_4Pdd0e",
@@ -27517,31 +27542,6 @@
    "take_ons": 1,
    "take_ons_won": 0
   },
-  "Haaland (MCI)": {
-   "match_id": "m_4S00KG",
-   "name": "Erling Haaland",
-   "match_score": 2,
-   "min": 93,
-   "sca": 3,
-   "gca": 0,
-   "sca_breakdown": {
-    "pass_live": 2,
-    "shot": 1
-   },
-   "chances_created": 1,
-   "xag": 0.1111,
-   "xg_chain": 1.5621,
-   "xg_buildup": 0.8251,
-   "xt_off": -0.7336,
-   "xt_def": -0.0099,
-   "prog_passes": 1,
-   "passes_into_box": 1,
-   "key_passes": 1,
-   "prog_carries": 1,
-   "carries_into_box": 0,
-   "take_ons": 0,
-   "take_ons_won": 0
-  },
   "Trafford (LEE)": {
    "match_id": "m_19nSVX",
    "name": "James Trafford",
@@ -27589,28 +27589,28 @@
    "take_ons": 3,
    "take_ons_won": 1
   },
-  "De Cuyper (BHA)": {
-   "match_id": "m_18ul5S",
-   "name": "Maxim De Cuyper",
+  "Konsa (ARS)": {
+   "match_id": "m_3XXOvK",
+   "name": "Ezri Konsa",
    "match_score": 2,
-   "min": 95,
-   "sca": 6,
+   "min": 99,
+   "sca": 1,
    "gca": 0,
    "sca_breakdown": {
-    "pass_live": 6
+    "pass_live": 1
    },
-   "chances_created": 2,
-   "xag": 0.4792,
-   "xg_chain": 1.8359,
-   "xg_buildup": 1.8359,
-   "xt_off": 0.5352,
-   "xt_def": -0.0059,
-   "prog_passes": 7,
-   "passes_into_box": 4,
-   "key_passes": 2,
+   "chances_created": 1,
+   "xag": 0.0696,
+   "xg_chain": 1.162,
+   "xg_buildup": 1.162,
+   "xt_off": 0.0386,
+   "xt_def": 0.0146,
+   "prog_passes": 0,
+   "passes_into_box": 0,
+   "key_passes": 1,
    "prog_carries": 0,
-   "carries_into_box": 1,
-   "take_ons": 2,
+   "carries_into_box": 0,
+   "take_ons": 0,
    "take_ons_won": 0
   },
   "Bogle (LEE)": {
@@ -30004,6 +30004,6 @@
   }
  },
  "late_missing": [],
- "late_tries": 15,
+ "late_tries": 16,
  "us_tries": 0
 }

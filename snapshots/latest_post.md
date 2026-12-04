@@ -1,147 +1,150 @@
-# POST snapshot — GW12 (generated 2026-11-30T18:24:19Z, live)
+# POST snapshot — GW13 (generated 2026-12-04T20:19:54Z, live)
 
-## ⛔ GATE: HOLD — 5 item(s)
+## ⛔ GATE: HOLD — 7 item(s)
 
 | # | Param | Status | What is needed |
 |---|---|---|---|
-| 1 | C2 | PARTIAL | SofaScore minutes are browser-only |
+| 1 | C2 | MISSING | SofaScore minutes are browser-only |
 | 2 | C11 | PARTIAL | three models; FotMob and SofaScore share the Opta feed — count them as ONE provider |
-| 3 | C13 | PARTIAL | free key in secret PITCHAPI_KEY; zone-14 and deep completions not provided; NULL = MISSING: xAG / xG chain / xG build-up empty for 5/10 matches (BHA v NEW, IPS v AVL, LEE v COV, NFO v CHE, MUN v BRE) — re-pulled automatically by later runs (late-field refresh); PL id resolved from /v1/leagues: l_4WFCIZ |
-| 4 | C13b | MISSING | confirm |
-| 5 | C15 | PARTIAL | confirm |
+| 3 | C12 | MISSING | confirm |
+| 4 | C13 | PARTIAL | free key in secret PITCHAPI_KEY; zone-14 and deep completions not provided; NULL = MISSING: xAG / xG chain / xG build-up empty for 1/10 matches (HUL v NFO) — re-pulled automatically by later runs (late-field refresh); PL id resolved from /v1/leagues: l_4WFCIZ |
+| 5 | C13b | MISSING | confirm |
+| 6 | C15 | MISSING | confirm |
+| 7 | C18 | MISSING | confirm |
 
 ### Expected — accepted states, no decision needed (never ask about these)
 
 | Param | Tag | Runner sees | Why it is expected |
 |---|---|---|---|
+| C3 | EXPECTED — FEEDER | MISSING | substitution reasons are derived by gen.py from SofaScore incidents (Tuesday feeder); the runner only sees FotMob events |
 | C5 | EXPECTED — FEEDER | PARTIAL | starter baseline (last-3 ×3, older ×1, injured excluded, contested slots) is computed by gen.py from SofaScore lineups; not a runner item |
+| C10 | EXPECTED — FEEDER | MISSING | goals prevented / saves / claims per match come from the SofaScore feeder gk rows; the runner has FPL saves only |
 | C16 | EXPECTED — FEEDER | MISSING | per-match heat maps for every player come from the SofaScore feeder (Block B-ext); the runner cannot reach SofaScore |
-| C19 | EXPECTED — FEEDER | PARTIAL | through balls, progressive carries, offsides per player come from the SofaScore feeder ext stats; the runner's FotMob part is the cross-check |
+| C19 | EXPECTED — FEEDER | MISSING | through balls, progressive carries, offsides per player come from the SofaScore feeder ext stats; the runner's FotMob part is the cross-check |
 
-Sources: Understat clubs 0/20, FotMob matches 10/10.
+Sources: Understat clubs 0/20, FotMob matches 0/0.
 
 ## PitchAPI (C13) — creation and progression, last GW
 
 | Player | Min | SCA | GCA | xAG | xT off | xG chain / build-up | Prog passes | Into box | Prog carries | Carries into box | Take-ons |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Trafford (LEE) | 93 | 0 | 0 | None | -0.0044 | None / None | 0 | 0 | 1 | 0 | 0/0 |
-| De Cuyper (BHA) | 95 | 8 | 0 | None | 0.1966 | None / None | 10 | 6 | 2 | 0 | 0/0 |
-| Calafiori (ARS) | 45 | 1 | 0 | 0.0232 | -0.0101 | 0.0232 / 0.0232 | 0 | 0 | 1 | 0 | 0/0 |
-| Konsa (ARS) | 97 | 0 | 0 | 0 | 0.0421 | 1.6381 / 1.6381 | 1 | 0 | 0 | 0 | 0/0 |
-| Van Hecke (TOT) | 96 | 1 | 0 | 0 | 0.5664 | 0.9531 / 0.9531 | 5 | 0 | 7 | 0 | 0/0 |
-| Bogle (LEE) | 93 | 1 | 0 | None | -0.132 | None / None | 1 | 0 | 3 | 0 | 2/4 |
-| Groß (BHA) | 95 | 10 | 0 | None | -0.2438 | None / None | 7 | 3 | 3 | 0 | 0/0 |
-| Manzambi (AVL) | 93 | 6 | 1 | None | 0.2029 | None / None | 4 | 0 | 6 | 2 | 4/6 |
-| Tavernier (BOU) | 96 | 4 | 0 | 0.0769 | 0.6351 | 1.7392 / 1.3662 | 2 | 2 | 1 | 1 | 1/2 |
-| Isak (LIV) | 93 | 5 | 0 | 0.1829 | -0.1936 | 0.9955 / 0.9955 | 2 | 1 | 1 | 3 | 1/2 |
-| Barry (EVE) | 92 | 1 | 0 | 0 | 0.0008 | 0.3174 / 0.1181 | 2 | 1 | 3 | 0 | 0/1 |
-| Verbruggen (BHA) | 95 | 0 | 0 | None | 0.069 | None / None | 2 | 0 | 0 | 0 | 0/0 |
-| Haaland (MCI) | 97 | 2 | 0 | 0 | 0.7038 | 0.6161 / 0.0587 | 0 | 1 | 2 | 0 | 1/1 |
-| Rudoni (COV) | 62 | 2 | 0 | None | -0.0586 | None / None | 4 | 0 | 0 | 0 | 1/3 |
-| Rogers (CHE) | 95 | 5 | 1 | None | -0.0198 | None / None | 1 | 0 | 2 | 3 | 0/5 |
-| Havertz (ARS) | 97 | 0 | 0 | 0 | 0.4986 | 1.5957 / 1.5053 | 0 | 0 | 3 | 0 | 0/2 |
-| Hill (BOU) | 96 | 1 | 0 | 0 | 0.1549 | 1.2758 / 1.2758 | 5 | 0 | 0 | 0 | 0/0 |
-| Evanilson (BOU) | 84 | 3 | 1 | 0.2914 | 0.0677 | 0.9961 / 0.7047 | 1 | 1 | 0 | 0 | 0/1 |
-| Kelleher (BRE) | 94 | 0 | 0 | None | 0.0386 | None / None | 0 | 0 | 0 | 0 | 0/0 |
-| Ajer (BRE) | 94 | 0 | 0 | None | 0.9574 | None / None | 0 | 0 | 0 | 0 | 1/1 |
-| Palmer (CHE) | 95 | 2 | 1 | None | 0.0025 | None / None | 0 | 1 | 3 | 0 | 2/3 |
-| N.Jackson (AVL) | 82 | 2 | 0 | None | -0.2429 | None / None | 2 | 1 | 3 | 1 | 4/5 |
-| Muharemović (LEE) | 93 | 1 | 0 | None | 0.0252 | None / None | 3 | 0 | 1 | 0 | 0/0 |
-| Calvert-Lewin (LEE) | 76 | 2 | 0 | None | 0.6754 | None / None | 1 | 1 | 1 | 0 | 1/1 |
-| Wirtz (LIV) | 88 | 8 | 1 | 0.2091 | 0.0601 | 1.3929 / 1.3929 | 8 | 1 | 1 | 0 | 0/1 |
-| Szoboszlai (LIV) | 93 | 10 | 0 | 0.2182 | 0.7638 | 1.353 / 1.215 | 5 | 4 | 2 | 0 | 0/3 |
-| Barnes (NEW) | 95 | 1 | 1 | None | 0.1962 | None / None | 3 | 2 | 2 | 2 | 0/1 |
-| Wissa (NEW) | 29 | 0 | 0 | None | 0.0054 | None / None | 0 | 0 | 1 | 0 | 0/0 |
-| Gibbs-White (NFO) | 95 | 2 | 0 | None | 1.2216 | None / None | 2 | 1 | 1 | 1 | 0/2 |
-| Tzolakis (HUL) | 96 | 1 | 0 | 0.4062 | 0.0412 | 0.7166 / 0.7166 | 0 | 0 | 0 | 0 | 0/0 |
+| Verbruggen (BHA) | 93 | 0 | 0 | 0 | 0.042 | 0.2644 / 0.2644 | 1 | 0 | 0 | 0 | 0/0 |
+| Jacquet (LIV) | 98 | 1 | 0 | 0.0103 | 0.1487 | 2.2862 / 2.2759 | 2 | 0 | 1 | 0 | 0/0 |
+| De Cuyper (BHA) | 69 | 4 | 0 | 0.5131 | 0.164 | 0.681 / 0.681 | 3 | 5 | 0 | 0 | 0/1 |
+| Van Hecke (TOT) | 45 | 2 | 0 | 0.0125 | 0.026 | 0.1872 / 0.1872 | 4 | 0 | 4 | 0 | 0/0 |
+| Rogers (CHE) | 97 | 8 | 0 | 0.2154 | -0.2825 | 1.3552 / 1.0756 | 8 | 5 | 2 | 2 | 3/6 |
+| Tavernier (BOU) | 32 | 2 | 0 | 0.1976 | 0.1412 | 0.6165 / 0.4189 | 1 | 0 | 0 | 0 | 0/1 |
+| Rudoni (COV) | 91 | 12 | 2 | 0.694 | -0.1156 | 1.5121 / 1.0104 | 4 | 2 | 4 | 0 | 3/7 |
+| Manzambi (AVL) | 84 | 2 | 0 | 0 | 0.0141 | 0.5062 / 0.1512 | 1 | 0 | 1 | 1 | 0/2 |
+| Haaland (MCI) | 93 | 2 | 0 | 0.0172 | 0.8577 | 0.792 / 0.1318 | 0 | 0 | 1 | 0 | 0/1 |
+| Isak (LIV) | 98 | 1 | 0 | 0 | -0.3571 | 0.9919 / 0.9919 | 0 | 0 | 0 | 0 | 0/0 |
+| Barry (EVE) | 81 | 1 | 1 | 0.3168 | -0.5391 | 1.8588 / 0.427 | 0 | 0 | 1 | 0 | 0/0 |
+| Trafford (LEE) | 93 | 0 | 0 | 0 | 0.0143 | 0.1251 / 0.1251 | 0 | 0 | 0 | 0 | 0/0 |
+| Groß (BHA) | 93 | 9 | 0 | 0.0425 | -0.312 | 1.173 / 1.1314 | 9 | 4 | 0 | 0 | 0/0 |
+| Hill (BOU) | 93 | 0 | 0 | 0 | 0.1173 | 0.3668 / 0.3668 | 2 | 1 | 1 | 0 | 0/1 |
+| Evanilson (BOU) | 78 | 2 | 0 | 0.1922 | -0.1073 | 0.6567 / 0.3565 | 2 | 1 | 2 | 0 | 0/2 |
+| Ajer (BRE) | 94 | 0 | 0 | 0 | 0.0251 | 0.4975 / 0.4975 | 2 | 0 | 1 | 0 | 0/0 |
+| Palmer (CHE) | 97 | 6 | 0 | 0.3388 | 0.3433 | 1.4142 / 1.0249 | 4 | 3 | 5 | 2 | 1/1 |
+| N.Jackson (AVL) | 73 | 2 | 0 | 0.0333 | -0.1127 | 0.292 / 0.1845 | 0 | 0 | 2 | 1 | 2/3 |
+| Muharemović (LEE) | 93 | 1 | 0 | 0 | -0.0408 | 0.2722 / 0.1516 | 7 | 0 | 1 | 0 | 2/2 |
+| Calvert-Lewin (LEE) | 93 | 1 | 0 | 0 | -0.0751 | 0.0761 / 0.0761 | 1 | 0 | 0 | 0 | 0/0 |
+| Wirtz (LIV) | 98 | 10 | 0 | 0.3857 | 1.1311 | 2.3206 / 1.1731 | 7 | 5 | 3 | 1 | 4/5 |
+| Szoboszlai (LIV) | 98 | 9 | 0 | 0.078 | -0.0306 | 2.6093 / 2.1864 | 5 | 6 | 3 | 0 | 1/2 |
+| Barnes (NEW) | 95 | 4 | 0 | 0.1752 | 1.8162 | 1.6099 / 0.6707 | 3 | 1 | 3 | 2 | 1/4 |
+| Wissa (NEW) | 30 | 1 | 0 | 0 | 0.0527 | 0.334 / 0.2635 | 1 | 0 | 0 | 0 | 0/0 |
+| Gibbs-White (NFO) | 95 | 6 | 1 | None | 0.2664 | None / None | 6 | 3 | 4 | 4 | 2/5 |
+| Kinsky (TOT) | 94 | 0 | 0 | 0 | 0.017 | 0.0125 / 0.0125 | 0 | 0 | 0 | 0 | 0/0 |
+| Silva (BOU) | 93 | 1 | 0 | 0 | 0.0765 | 0.7214 / 0.7214 | 1 | 0 | 1 | 0 | 0/0 |
+| Tzolakis (HUL) | 95 | 2 | 0 | None | 0.0429 | None / None | 0 | 0 | 0 | 0 | 0/0 |
 
-Team (PitchAPI): NFO PPDA 12.12, field tilt 42.3, box entries 6, direct speed 2.83; CHE PPDA 9.52, field tilt 57.7, box entries 5, direct speed 1.7; LEE PPDA 8.92, field tilt 58.8, box entries 14, direct speed 2.29; COV PPDA 11.72, field tilt 41.2, box entries 3, direct speed 2.39; BRE PPDA 10.9, field tilt 35.6, box entries 11, direct speed 3.56; AVL PPDA 7.75, field tilt 59.6, box entries 14, direct speed 1.96; EVE PPDA 13.59, field tilt 37, box entries 10, direct speed 2.55; LIV PPDA 7.96, field tilt 63, box entries 19, direct speed 2.02; BHA PPDA 6.73, field tilt 71, box entries 15, direct speed 2.67; NEW PPDA 11.12, field tilt 29, box entries 10, direct speed 3.44; HUL PPDA 15.39, field tilt 31.7, box entries 4, direct speed 4.18; BOU PPDA 11.03, field tilt 57.5, box entries 8, direct speed 2.51; TOT PPDA 7.3, field tilt 83.1, box entries 20, direct speed 1.83; ARS PPDA 8.22, field tilt 54.3, box entries 18, direct speed 1.94; MCI PPDA 10.81, field tilt 45.7, box entries 13, direct speed 2.14; MUN PPDA 7.76, field tilt 64.4, box entries 16, direct speed 2.48; IPS PPDA 8.81, field tilt 40.4, box entries 9, direct speed 2.89; SUN PPDA 25.72, field tilt 16.9, box entries 4, direct speed 3.78; FUL PPDA 10.94, field tilt 42.5, box entries 10, direct speed 2.16; CRY PPDA 6.15, field tilt 68.3, box entries 17, direct speed 2.4
+Team (PitchAPI): COV PPDA 9.43, field tilt 48.3, box entries 11, direct speed 2.77; IPS PPDA 7.05, field tilt 51.7, box entries 13, direct speed 3; HUL PPDA 11.95, field tilt 44.1, box entries 7, direct speed 3.16; NFO PPDA 7.15, field tilt 55.9, box entries 9, direct speed 2.35; CHE PPDA 9.83, field tilt 84.2, box entries 22, direct speed 1.69; CRY PPDA 16.87, field tilt 15.8, box entries 5, direct speed 2.43; MCI PPDA 11.82, field tilt 57.4, box entries 12, direct speed 2.09; LEE PPDA 7.06, field tilt 42.6, box entries 7, direct speed 1.91; LIV PPDA 7.07, field tilt 76.4, box entries 21, direct speed 2.87; SUN PPDA 12.54, field tilt 23.6, box entries 10, direct speed 2.53; AVL PPDA 9.85, field tilt 58.8, box entries 10, direct speed 2.3; EVE PPDA 10.65, field tilt 41.2, box entries 13, direct speed 2.5; NEW PPDA 7.8, field tilt 47.6, box entries 8, direct speed 2.99; MUN PPDA 7.84, field tilt 52.4, box entries 10, direct speed 2.43; BRE PPDA 13.26, field tilt 38.9, box entries 10, direct speed 2.63; ARS PPDA 10.79, field tilt 61.1, box entries 19, direct speed 2.41; BOU PPDA 10.76, field tilt 39.2, box entries 10, direct speed 3.12; BHA PPDA 6.04, field tilt 60.8, box entries 15, direct speed 3.28; TOT PPDA 6.49, field tilt 53.5, box entries 9, direct speed 1.79; FUL PPDA 14.09, field tilt 46.5, box entries 9, direct speed 2.15
 
 ## Tracked players — per-match facts (owned first, then pool)
 
 | Player | Opp | Min FPL/US/FM | Pts | G/A | xG FPL / US / Opta | xA US / Opta | Shots (SoT) | KP | DefCon (CBI+R+T) | BPS/Bonus | Sub | Ref |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| De Cuyper (BHA) | v NEW | 90/—/90 | 2 | 0/0 | 0.18 / — / 0.18 | — / 0.18 | 3 (0) | 2 | 1 (0+1+1) | 2/0 | 90 | Simon Hooper |
-| Calafiori (ARS) | v MCI | 45/—/45 | 0 | 0/0 | 0.00 / — / None | — / 0.01 | None (None) | 1 | 3 (2+0+1) | -4/0 | 45' | John Brooks |
-| Konsa (ARS) | v MCI | 90/—/90 | 1 | 0/0 | 0.00 / — / None | — / 0.01 | None (None) | 0 | 6 (5+5+1) | 8/0 | 90 | John Brooks |
-| Van Hecke (TOT) | @ SUN | 90/—/90 | 7 | 0/0 | 0.02 / — / 0.02 | — / 0.11 | 1 (0) | 0 | 9 (8+4+1) | 29/1 | 90 | Peter Bankes |
-| Bogle (LEE) | v COV | 90/—/90 | 5 | 0/0 | 0.59 / — / 0.59 | — / 0.04 | 3 (1) | 0 | 3 (1+2+2) | 14/0 | 90 | Paul Tierney |
-| Isak (LIV) | @ EVE | 90/—/90 | 2 | 0/0 | 0.68 / — / 0.68 | — / 0.22 | 3 (0) | 2 | 3 (2+1+0) | 3/0 | 90 | Michael Oliver |
-| Barry (EVE) | v LIV | 90/—/89 | 2 | 0/0 | 0.16 / — / 0.16 | — / 0.02 | 2 (0) | 0 | 5 (1+4+0) | 3/0 | 90 | Michael Oliver |
-| Haaland (MCI) | @ ARS | 90/—/90 | 9 | 1/0 | 0.37 / — / 0.37 | — / 0.03 | 4 (2) | 0 | 8 (3+4+1) | 36/3 | 90 | John Brooks |
-| Trafford (LEE) | v COV | 90/—/90 | 7 | 0/0 | 0.00 / — / None | — / None | None (None) | None | 0 (1+12+0) | 32/0 | 90 | Paul Tierney |
-| Verbruggen (BHA) | v NEW | 90/—/90 | 2 | 0/0 | 0.00 / — / None | — / 0.01 | None (None) | None | 0 (2+9+0) | 8/0 | 90 | Simon Hooper |
-| Groß (BHA) | v NEW | 90/—/90 | 2 | 0/0 | 0.46 / — / 0.46 | — / 0.19 | 4 (1) | 3 | 7 (1+6+0) | 9/0 | 90 | Simon Hooper |
-| Manzambi (AVL) | @ IPS | 90/—/90 | 9 | 0/1 | 0.19 / — / 0.19 | — / 0.39 | 5 (1) | 2 | 14 (1+6+7) | 39/2 | 90 | Michael Salisbury |
-| Tavernier (BOU) | @ FUL | 90/—/90 | 10 | 1/0 | 0.37 / — / 0.37 | — / 0.2 | 3 (2) | 2 | 5 (1+3+1) | 38/3 | 90 | Stuart Attwell |
-| Rudoni (COV) | @ LEE | 62/—/63 | 2 | 0/0 | 0.00 / — / None | — / 0.02 | None (None) | 1 | 6 (2+4+0) | 10/0 | 62' | Paul Tierney |
-| Rogers (CHE) | @ NFO | 90/—/90 | 2 | 0/0 | 0.12 / — / 0.12 | — / 0.14 | 2 (0) | 2 | 3 (1+2+0) | 10/0 | 90 | Andy Madley |
-| Hill (BOU) [pool] | @ FUL | 90/—/90 | 4 | 0/0 | 0.00 / — / None | — / 0.02 | None (None) | 0 | 15 (13+4+2) | 10/0 | 90 | Stuart Attwell |
-| Ajer (BRE) [pool] | @ MUN | 90/—/90 | 14 | 1/0 | 0.66 / — / 0.66 | — / None | 1 (1) | 0 | 10 (9+3+1) | 37/0 | 90 | Robert Jones |
-| Muharemović (LEE) [pool] | v COV | 90/—/90 | 8 | 0/0 | 0.07 / — / 0.07 | — / 0.01 | 2 (0) | 0 | 17 (16+6+1) | 30/0 | 90 | Paul Tierney |
-| Havertz (ARS) [pool] | v MCI | 90/—/90 | 8 | 1/0 | 0.61 / — / 0.61 | — / 0.01 | 3 (1) | 0 | 2 (2+0+0) | 30/2 | 90 | John Brooks |
-| Evanilson (BOU) [pool] | @ FUL | 84/—/85 | 7 | 0/1 | 0.04 / — / 0.04 | — / 0.16 | 1 (0) | 2 | 2 (0+1+1) | 26/2 | 84' | Stuart Attwell |
-| N.Jackson (AVL) [pool] | @ IPS | 82/—/83 | 2 | 0/0 | 0.31 / — / 0.31 | — / 0.02 | 3 (2) | 1 | 5 (1+3+1) | 16/0 | 82' | Michael Salisbury |
-| Calvert-Lewin (LEE) [pool] | v COV | 76/—/77 | 7 | 1/0 | 0.49 / — / 0.49 | — / 0.31 | 2 (2) | 2 | 4 (1+3+0) | 43/1 | 76' | Paul Tierney |
-| Wissa (NEW) [pool] | @ BHA | 23/—/23 | 0 | 0/0 | 0.00 / — / None | — / None | None (None) | 0 | 3 (0+1+2) | 1/0 | 23' | Simon Hooper |
-| Kelleher (BRE) [pool] | @ MUN | 90/—/90 | 7 | 0/0 | 0.00 / — / None | — / None | None (None) | None | 0 (0+11+0) | 36/0 | 90 | Robert Jones |
-| Tzolakis (HUL) [pool] | @ CRY | 90/—/90 | 1 | 0/0 | 0.00 / — / None | — / None | None (None) | 1 | 0 (4+14+0) | 10/0 | 90 | Jarred Gillett |
-| Palmer (CHE) [pool] | @ NFO | 90/—/90 | 2 | 0/0 | 0.00 / — / None | — / 0.03 | None (None) | 1 | 6 (1+5+0) | 16/0 | 90 | Andy Madley |
-| Wirtz (LIV) [pool] | @ EVE | 88/—/89 | 7 | 0/1 | 0.31 / — / 0.31 | — / 0.23 | 4 (2) | 4 | 9 (3+5+1) | 32/2 | 88' | Michael Oliver |
-| Szoboszlai (LIV) [pool] | @ EVE | 90/—/90 | 10 | 1/0 | 0.07 / — / 0.06 | — / 0.21 | 1 (1) | 5 | 7 (2+4+1) | 42/3 | 90 | Michael Oliver |
-| Cherki (MCI) [pool] | @ ARS | 0/—/— | 0 | 0/0 | 0.00 / — / — | — / — | — (—) | — | 0 (0+0+0) | 0/0 | DNP | — |
-| Barnes (NEW) [pool] | @ BHA | 90/—/90 | 9 | 1/0 | 0.79 / — / 0.79 | — / 0.07 | 1 (1) | 0 | 4 (0+4+0) | 23/1 | 90 | Simon Hooper |
-| Gibbs-White (NFO) [pool] | v CHE | 90/—/90 | 13 | 2/0 | 1.01 / — / 1.01 | — / 0.06 | 5 (2) | 1 | 4 (2+2+0) | 39/1 | 90 | Andy Madley |
+| Jacquet (LIV) | v SUN | 90/—/— | 4 | 0/0 | 0.30 / — / — | — / — | — (—) | — | 10 (9+3+1) | 12/0 | 90 | — |
+| De Cuyper (BHA) | @ BOU | 69/—/— | 5 | 0/0 | 0.02 / — / — | — / — | — (—) | — | 4 (1+2+3) | 21/0 | 69' | — |
+| Van Hecke (TOT) | v FUL | 45/—/— | 0 | 0/0 | 0.02 / — / — | — / — | — (—) | — | 2 (2+5+0) | 3/0 | 45' | — |
+| Konsa (ARS) | @ BRE | 0/—/— | 0 | 0/0 | 0.00 / — / — | — / — | — (—) | — | 0 (0+0+0) | 0/0 | DNP | — |
+| Bogle (LEE) | @ MCI | 0/—/— | 0 | 0/0 | 0.00 / — / — | — / — | — (—) | — | 0 (0+0+0) | 0/0 | DNP | — |
+| Haaland (MCI) | v LEE | 90/—/— | 8 | 1/0 | 0.57 / — / — | — / — | — (—) | — | 8 (4+4+0) | 35/2 | 90 | — |
+| Isak (LIV) | v SUN | 90/—/— | 2 | 0/0 | 0.60 / — / — | — / — | — (—) | — | 3 (2+1+0) | 2/0 | 90 | — |
+| Barry (EVE) | @ AVL | 81/—/— | 5 | 0/1 | 0.86 / — / — | — / — | — (—) | — | 1 (0+1+0) | 11/0 | 81' | — |
+| Verbruggen (BHA) | @ BOU | 90/—/— | 10 | 0/0 | 0.00 / — / — | — / — | — (—) | — | 0 (1+9+0) | 37/3 | 90 | — |
+| Trafford (LEE) | @ MCI | 90/—/— | 1 | 0/0 | 0.00 / — / — | — / — | — (—) | — | 0 (1+7+0) | 5/0 | 90 | — |
+| Rogers (CHE) | v CRY | 90/—/— | 2 | 0/0 | 0.17 / — / — | — / — | — (—) | — | 3 (0+2+1) | 22/0 | 90 | — |
+| Tavernier (BOU) | v BHA | 28/—/— | 1 | 0/0 | 0.00 / — / — | — / — | — (—) | — | 0 (0+0+0) | 5/0 | 28' | — |
+| Rudoni (COV) | v IPS | 90/—/— | 10 | 0/1 | 0.17 / — / — | — / — | — (—) | — | 13 (6+6+1) | 40/2 | 90 | — |
+| Manzambi (AVL) | v EVE | 84/—/— | 2 | 0/0 | 0.37 / — / — | — / — | — (—) | — | 2 (0+2+0) | 7/0 | 84' | — |
+| Groß (BHA) | @ BOU | 90/—/— | 3 | 0/0 | 0.09 / — / — | — / — | — (—) | — | 11 (1+4+6) | 23/0 | 90 | — |
+| Calafiori (ARS) [pool] | @ BRE | 0/—/— | 0 | 0/0 | 0.00 / — / — | — / — | — (—) | — | 0 (0+0+0) | 0/0 | DNP | — |
+| Hill (BOU) [pool] | v BHA | 90/—/— | 8 | 0/0 | 0.00 / — / — | — / — | — (—) | — | 20 (18+5+2) | 30/0 | 90 | — |
+| Ajer (BRE) [pool] | v ARS | 90/—/— | 2 | 0/0 | 0.00 / — / — | — / — | — (—) | — | 4 (3+2+1) | 8/0 | 90 | — |
+| Muharemović (LEE) [pool] | @ MCI | 90/—/— | 1 | 0/0 | 0.13 / — / — | — / — | — (—) | — | 7 (5+5+2) | 7/0 | 90 | — |
+| Silva (BOU) [pool] | v BHA | 90/—/— | 9 | 0/0 | 0.00 / — / — | — / — | — (—) | — | 18 (16+8+2) | 33/1 | 90 | — |
+| Evanilson (BOU) [pool] | v BHA | 78/—/— | 2 | 0/0 | 0.10 / — / — | — / — | — (—) | — | 4 (2+2+0) | 5/0 | 78' | — |
+| N.Jackson (AVL) [pool] | v EVE | 73/—/— | 2 | 0/0 | 0.18 / — / — | — / — | — (—) | — | 2 (0+1+1) | 6/0 | 73' | — |
+| Calvert-Lewin (LEE) [pool] | @ MCI | 90/—/— | 2 | 0/0 | 0.00 / — / — | — / — | — (—) | — | 3 (0+3+0) | 7/0 | 90 | — |
+| Wissa (NEW) [pool] | v MUN | 24/—/— | 1 | 0/0 | 0.07 / — / — | — / — | — (—) | — | 2 (0+1+1) | 5/0 | 24' | — |
+| Kinsky (TOT) [pool] | v FUL | 90/—/— | 3 | 0/0 | 0.00 / — / — | — / — | — (—) | — | 0 (2+6+0) | 15/0 | 90 | — |
+| Tzolakis (HUL) [pool] | v NFO | 90/—/— | 3 | 0/0 | 0.00 / — / — | — / — | — (—) | — | 0 (2+11+0) | 13/0 | 90 | — |
+| Palmer (CHE) [pool] | v CRY | 90/—/— | 2 | 0/0 | 0.13 / — / — | — / — | — (—) | — | 3 (0+2+1) | 28/0 | 90 | — |
+| Wirtz (LIV) [pool] | v SUN | 90/—/— | 10 | 1/0 | 0.23 / — / — | — / — | — (—) | — | 8 (1+6+1) | 48/3 | 90 | — |
+| Szoboszlai (LIV) [pool] | v SUN | 90/—/— | 2 | 0/0 | 0.19 / — / — | — / — | — (—) | — | 6 (1+4+1) | 16/0 | 90 | — |
+| Cherki (MCI) [pool] | v LEE | 0/—/— | 0 | 0/0 | 0.00 / — / — | — / — | — (—) | — | 0 (0+0+0) | 0/0 | DNP | — |
+| Barnes (NEW) [pool] | v MUN | 90/—/— | 15 | 2/0 | 1.26 / — / — | — / — | — (—) | — | 4 (0+4+0) | 58/3 | 90 | — |
+| Gibbs-White (NFO) [pool] | @ HUL | 90/—/— | 8 | 0/1 | 0.53 / — / — | — / — | — (—) | — | 4 (0+4+0) | 32/3 | 90 | — |
 
 ## Consistency flags
 
-- Minutes disagree: [('Barry', {'fpl': 90, 'understat': None, 'fotmob': 89}), ('Rudoni', {'fpl': 62, 'understat': None, 'fotmob': 63}), ('Evanilson', {'fpl': 84, 'understat': None, 'fotmob': 85}), ('N.Jackson', {'fpl': 82, 'understat': None, 'fotmob': 83}), ('Calvert-Lewin', {'fpl': 76, 'understat': None, 'fotmob': 77}), ('Wirtz', {'fpl': 88, 'understat': None, 'fotmob': 89})]
+- Minutes disagree: none
 - xG models differ by >0.25: none
 - FPL points vs FotMob fantasy points: all equal
 
 ## Team level
 
-- NFO: Understat xG None goals None (A v None); FotMob ref Andy Madley; Expected goals (xG) ['1.36', '1.19']; Expected goals (xG) [None, None]; Expected goals (xG) ['1.36', '1.19']; xG open play ['0.52', '1.00']
-- CHE: Understat xG None goals None (A v None); FotMob ref Andy Madley; Expected goals (xG) ['1.36', '1.19']; Expected goals (xG) [None, None]; Expected goals (xG) ['1.36', '1.19']; xG open play ['0.52', '1.00']
-- LEE: Understat xG None goals None (A v None); FotMob ref Paul Tierney; Expected goals (xG) ['2.82', '0.58']; Expected goals (xG) [None, None]; Expected goals (xG) ['2.82', '0.58']; xG open play ['1.93', '0.28']
-- COV: Understat xG None goals None (A v None); FotMob ref Paul Tierney; Expected goals (xG) ['2.82', '0.58']; Expected goals (xG) [None, None]; Expected goals (xG) ['2.82', '0.58']; xG open play ['1.93', '0.28']
-- BRE: Understat xG None goals None (A v None); FotMob ref Robert Jones; Expected goals (xG) ['2.39', '2.43']; Expected goals (xG) [None, None]; Expected goals (xG) ['2.39', '2.43']; xG open play ['1.37', '1.71']
-- AVL: Understat xG None goals None (A v None); FotMob ref Michael Salisbury; Expected goals (xG) ['0.83', '2.21']; Expected goals (xG) [None, None]; Expected goals (xG) ['0.83', '2.21']; xG open play ['0.63', '1.56']
-- EVE: Understat xG None goals None (A v None); FotMob ref Michael Oliver; Expected goals (xG) ['0.71', '1.59']; Expected goals (xG) [None, None]; Expected goals (xG) ['0.71', '1.59']; xG open play ['0.34', '1.37']
-- LIV: Understat xG None goals None (A v None); FotMob ref Michael Oliver; Expected goals (xG) ['0.71', '1.59']; Expected goals (xG) [None, None]; Expected goals (xG) ['0.71', '1.59']; xG open play ['0.34', '1.37']
-- BHA: Understat xG None goals None (A v None); FotMob ref Simon Hooper; Expected goals (xG) ['1.73', '1.00']; Expected goals (xG) [None, None]; Expected goals (xG) ['1.73', '1.00']; xG open play ['1.45', '0.08']
-- NEW: Understat xG None goals None (A v None); FotMob ref Simon Hooper; Expected goals (xG) ['1.73', '1.00']; Expected goals (xG) [None, None]; Expected goals (xG) ['1.73', '1.00']; xG open play ['1.45', '0.08']
-- HUL: Understat xG None goals None (A v None); FotMob ref Jarred Gillett; Expected goals (xG) ['1.14', '1.28']; Expected goals (xG) [None, None]; Expected goals (xG) ['1.14', '1.28']; xG open play ['0.66', '1.05']
-- BOU: Understat xG None goals None (A v None); FotMob ref Stuart Attwell; Expected goals (xG) ['1.60', '1.85']; Expected goals (xG) [None, None]; Expected goals (xG) ['1.60', '1.85']; xG open play ['0.31', '1.67']
-- TOT: Understat xG None goals None (A v None); FotMob ref Peter Bankes; Expected goals (xG) ['0.71', '1.40']; Expected goals (xG) [None, None]; Expected goals (xG) ['0.71', '1.40']; xG open play ['0.44', '1.26']
-- ARS: Understat xG None goals None (A v None); FotMob ref John Brooks; Expected goals (xG) ['1.95', '1.04']; Expected goals (xG) [None, None]; Expected goals (xG) ['1.95', '1.04']; xG open play ['1.79', '0.81']
-- MCI: Understat xG None goals None (A v None); FotMob ref John Brooks; Expected goals (xG) ['1.95', '1.04']; Expected goals (xG) [None, None]; Expected goals (xG) ['1.95', '1.04']; xG open play ['1.79', '0.81']
-- MUN: Understat xG None goals None (A v None); FotMob ref None; 
+- COV: Understat xG None goals None (A v None); FotMob ref None; 
 - IPS: Understat xG None goals None (A v None); FotMob ref None; 
-- SUN: Understat xG None goals None (A v None); FotMob ref None; 
-- FUL: Understat xG None goals None (A v None); FotMob ref None; 
+- HUL: Understat xG None goals None (A v None); FotMob ref None; 
+- NFO: Understat xG None goals None (A v None); FotMob ref None; 
+- CHE: Understat xG None goals None (A v None); FotMob ref None; 
 - CRY: Understat xG None goals None (A v None); FotMob ref None; 
+- MCI: Understat xG None goals None (A v None); FotMob ref None; 
+- LEE: Understat xG None goals None (A v None); FotMob ref None; 
+- LIV: Understat xG None goals None (A v None); FotMob ref None; 
+- SUN: Understat xG None goals None (A v None); FotMob ref None; 
+- AVL: Understat xG None goals None (A v None); FotMob ref None; 
+- EVE: Understat xG None goals None (A v None); FotMob ref None; 
+- NEW: Understat xG None goals None (A v None); FotMob ref None; 
+- MUN: Understat xG None goals None (A v None); FotMob ref None; 
+- BRE: Understat xG None goals None (A v None); FotMob ref None; 
+- ARS: Understat xG None goals None (A v None); FotMob ref None; 
+- BOU: Understat xG None goals None (A v None); FotMob ref None; 
+- BHA: Understat xG None goals None (A v None); FotMob ref None; 
+- TOT: Understat xG None goals None (A v None); FotMob ref None; 
+- FUL: Understat xG None goals None (A v None); FotMob ref None; 
 
 ## Coverage C1–C19
 
 | # | Status | Source | Note |
 |---|---|---|---|
 | C1 | OK | event/N/live minutes | official FPL minutes |
-| C2 | PARTIAL | Understat (0/30) + FotMob/Opta (30/30) | SofaScore minutes are browser-only |
-| C3 | OK | FotMob events (sub minute, injuredPlayerOut flag) | the REASON (tactical/game state) is a MID-cadence report item |
+| C2 | MISSING | Understat (0/28) + FotMob/Opta (0/28) | SofaScore minutes are browser-only |
+| C3 | MISSING | FotMob events (sub minute, injuredPlayerOut flag) | the REASON (tactical/game state) is a MID-cadence report item |
 | C4 | OK | live minutes/starts + bootstrap status/news | why-absent text = FPL news; empty news → check reports |
 | C5 | PARTIAL | derived across GWs | needs a per-club regular-starter baseline — not yet computed |
 | C6 | OK | event/N/live total_points |  |
 | C7 | OK | event/N/live |  |
 | C8 | OK | event/N/live bonus + bps | final after data_checked |
 | C9 | OK | event/N/live defensive_contribution, CBI, recoveries, tackles |  |
-| C10 | OK | FPL saves; goals prevented needs xGOT faced (FotMob/SofaScore GK stats) | GK-only |
+| C10 | MISSING | FPL saves; goals prevented needs xGOT faced (FotMob/SofaScore GK stats) | GK-only |
 | C11 | PARTIAL | FPL own xG/xA/xGI + Understat + FotMob(Opta) | three models; FotMob and SofaScore share the Opta feed — count them as ONE provider |
-| C12 | OK | FotMob total/on-target shots, big chances; Understat shots |  |
-| C13 | PARTIAL | PitchAPI advanced/players (30/30 matched, 10/10 matches) — SCA, GCA, xT (possession value), progressive passes/carries, carries into box, take-ons, xG chain/build-up, xAG; team PPDA/field tilt | free key in secret PITCHAPI_KEY; zone-14 and deep completions not provided; NULL = MISSING: xAG / xG chain / xG build-up empty for 5/10 matches (BHA v NEW, IPS v AVL, LEE v COV, NFO v CHE, MUN v BRE) — re-pulled automatically by later runs (late-field refresh); PL id resolved from /v1/leagues: l_4WFCIZ |
+| C12 | MISSING | FotMob total/on-target shots, big chances; Understat shots |  |
+| C13 | PARTIAL | PitchAPI advanced/players (28/28 matched, 10/10 matches) — SCA, GCA, xT (possession value), progressive passes/carries, carries into box, take-ons, xG chain/build-up, xAG; team PPDA/field tilt | free key in secret PITCHAPI_KEY; zone-14 and deep completions not provided; NULL = MISSING: xAG / xG chain / xG build-up empty for 1/10 matches (HUL v NFO) — re-pulled automatically by later runs (late-field refresh); PL id resolved from /v1/leagues: l_4WFCIZ |
 | C14 | OK | event/N/live cards |  |
-| C15 | PARTIAL | Understat shot list (X, Y, xG, result, situation, body, last action) + FotMob shotmap (xGOT) |  |
+| C15 | MISSING | Understat shot list (X, Y, xG, result, situation, body, last action) + FotMob shotmap (xGOT) |  |
 | C16 | MISSING | SofaScore /event/{id}/player/{pid}/heatmap — browser only | not scriptable; attended POST step or device-bound task |
 | C17 | OK | fixtures/?event=N (opponent, venue) | archetype comes from the team profile (F5) |
-| C18 | OK | FotMob tackles/interceptions/clearances/blocks/aerials/recoveries |  |
-| C19 | PARTIAL | FotMob accurate crosses, dribbles, passes into final third | through balls, progressive carries, offsides per player: SofaScore (browser) or FBref (blocked) |
+| C18 | MISSING | FotMob tackles/interceptions/clearances/blocks/aerials/recoveries |  |
+| C19 | MISSING | FotMob accurate crosses, dribbles, passes into final third | through balls, progressive carries, offsides per player: SofaScore (browser) or FBref (blocked) |
