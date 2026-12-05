@@ -6091,5 +6091,23 @@
 "second_name": "Jones",
 "team": "SUN",
 "pos": 2
+},
+{
+"id": 678,
+"code": 462491,
+"web_name": "Chambers",
+"first_name": "Luke",
+"second_name": "Chambers",
+"team": "LIV",
+"pos": 2
+},
+{
+"id": 679,
+"code": 595085,
+"web_name": "McDonnell",
+"first_name": "Grady",
+"second_name": "McDonnell",
+"team": "NFO",
+"pos": 3
 }
 ]
