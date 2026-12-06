@@ -1,6 +1,6 @@
 {
  "gw": 13,
- "generated_utc": "2026-12-05T23:50:44Z",
+ "generated_utc": "2026-12-06T15:15:57Z",
  "players": {
   "Brandon Thomas-Asante (COV)": {
    "match_id": "m_2auuWk",
@@ -27242,6 +27242,30 @@
    "take_ons": 0,
    "take_ons_won": 0
   },
+  "Barry (EVE)": {
+   "match_id": "m_0clzxH",
+   "name": "Thierno Barry",
+   "match_score": 2,
+   "min": 81,
+   "sca": 1,
+   "gca": 1,
+   "sca_breakdown": {
+    "shot": 1
+   },
+   "chances_created": 1,
+   "xag": 0.3168,
+   "xg_chain": 1.8588,
+   "xg_buildup": 0.427,
+   "xt_off": -0.5391,
+   "xt_def": 0.0035,
+   "prog_passes": 0,
+   "passes_into_box": 0,
+   "key_passes": 1,
+   "prog_carries": 1,
+   "carries_into_box": 0,
+   "take_ons": 0,
+   "take_ons_won": 0
+  },
   "Ajayi (HUL)": {
    "match_id": "m_1mNrnL",
    "name": "Semi Ajayi",
@@ -29542,6 +29566,6 @@
  "late_missing": [
   "m_1mNrnL"
  ],
- "late_tries": 2,
+ "late_tries": 3,
  "us_tries": 0
 }
