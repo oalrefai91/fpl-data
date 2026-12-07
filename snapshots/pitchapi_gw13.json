@@ -1,6 +1,6 @@
 {
  "gw": 13,
- "generated_utc": "2026-12-06T23:55:53Z",
+ "generated_utc": "2026-12-07T18:29:16Z",
  "players": {
   "Brandon Thomas-Asante (COV)": {
    "match_id": "m_2auuWk",
@@ -27147,26 +27147,24 @@
    "take_ons": 1,
    "take_ons_won": 0
   },
-  "Kelleher (BRE)": {
+  "Ajer (BRE)": {
    "match_id": "m_32EZEH",
-   "name": "Caoimhín Kelleher",
+   "name": "Kristoffer Ajer",
    "match_score": 2,
    "min": 94,
-   "sca": 1,
+   "sca": 0,
    "gca": 0,
-   "sca_breakdown": {
-    "pass_live": 1
-   },
+   "sca_breakdown": {},
    "chances_created": 0,
    "xag": 0,
-   "xg_chain": 0.1537,
-   "xg_buildup": 0.1537,
-   "xt_off": 0.0458,
-   "xt_def": -0.2065,
-   "prog_passes": 1,
+   "xg_chain": 0.4975,
+   "xg_buildup": 0.4975,
+   "xt_off": 0.0251,
+   "xt_def": -0.0287,
+   "prog_passes": 2,
    "passes_into_box": 0,
    "key_passes": 0,
-   "prog_carries": 0,
+   "prog_carries": 1,
    "carries_into_box": 0,
    "take_ons": 0,
    "take_ons_won": 0
@@ -27241,30 +27239,6 @@
    "carries_into_box": 0,
    "take_ons": 0,
    "take_ons_won": 0
-  },
-  "Ajayi (HUL)": {
-   "match_id": "m_1mNrnL",
-   "name": "Semi Ajayi",
-   "match_score": 2,
-   "min": 95,
-   "sca": 2,
-   "gca": 0,
-   "sca_breakdown": {
-    "shot": 2
-   },
-   "chances_created": 0,
-   "xag": null,
-   "xg_chain": null,
-   "xg_buildup": null,
-   "xt_off": -0.0031,
-   "xt_def": 0.0675,
-   "prog_passes": 0,
-   "passes_into_box": 0,
-   "key_passes": 0,
-   "prog_carries": 0,
-   "carries_into_box": 0,
-   "take_ons": 2,
-   "take_ons_won": 1
   },
   "McBurnie (HUL)": {
    "match_id": "m_1mNrnL",
@@ -27485,6 +27459,28 @@
    "carries_into_box": 4,
    "take_ons": 5,
    "take_ons_won": 2
+  },
+  "Kinsky (TOT)": {
+   "match_id": "m_1sGD9w",
+   "name": "Antonín Kinský",
+   "match_score": 2,
+   "min": 94,
+   "sca": 0,
+   "gca": 0,
+   "sca_breakdown": {},
+   "chances_created": 0,
+   "xag": 0,
+   "xg_chain": 0.0125,
+   "xg_buildup": 0.0125,
+   "xt_off": 0.017,
+   "xt_def": 0.073,
+   "prog_passes": 0,
+   "passes_into_box": 0,
+   "key_passes": 0,
+   "prog_carries": 0,
+   "carries_into_box": 0,
+   "take_ons": 0,
+   "take_ons_won": 0
   },
   "Vuskovic (BHA)": {
    "match_id": "m_2q2SV8",
@@ -29542,6 +29538,6 @@
  "late_missing": [
   "m_1mNrnL"
  ],
- "late_tries": 4,
+ "late_tries": 5,
  "us_tries": 0
 }
