@@ -1,6 +1,6 @@
 {
  "gw": 13,
- "generated_utc": "2026-12-09T19:58:47Z",
+ "generated_utc": "2026-12-10T21:58:35Z",
  "players": {
   "Brandon Thomas-Asante (COV)": {
    "match_id": "m_2auuWk",
@@ -29540,6 +29540,6 @@
  "late_missing": [
   "m_1mNrnL"
  ],
- "late_tries": 8,
+ "late_tries": 9,
  "us_tries": 0
 }
