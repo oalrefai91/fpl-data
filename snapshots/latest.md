@@ -1,4 +1,4 @@
-# PRE snapshot — GW15 (generated 2026-12-10T21:58:04Z, live)
+# PRE snapshot — GW15 (generated 2026-12-11T22:53:17Z, live)
 
 ## ⛔ GATE: HOLD — 2 item(s) need a decision before the model runs
 
@@ -17,61 +17,61 @@ The selection model must not run while verdict is HOLD. Each gate item needs an 
 | A2 | EXPECTED — READ-FIRST | DERIVED | attended session reads free transfers and chips from /en/transfers; DERIVED here is the fallback — not a question |
 | A8 | EXPECTED — ATTENDED READ | MISSING | LiveFPL Safety Score / Template Rating are read in the browser pane by the attended session; never scriptable — not a question |
 
-Freshness: snapshot 2026-12-10T21:58:04Z, 39.5 h to deadline, in PRE window = True; cohort data = GW14.
+Freshness: snapshot 2026-12-11T22:53:17Z, 14.6 h to deadline, in PRE window = True; cohort data = GW14.
 
-Deadline **2026-12-12T13:30:00Z** — 39.5 h away. Last GW14: finished=True, data_checked=True.
+Deadline **2026-12-12T13:30:00Z** — 14.6 h away. Last GW14: finished=True, data_checked=True.
 Overall rank **691,895**, total 844, last GW 61 (GW rank 1,765,251). Team value 103.9m, bank 3.9m, free transfers **5** (DERIVED, cap 5). Chips this half: wildcard used GW7, freehit available, bboost available, 3xc available
 
 ## Owned 15
 
 | # | Player | Pos | £ | Bought | Sell |Status | Price Δ% (proj tonight) | Net tr. | Own% | EO top10k GW-1 → [PROJECTED] | C% top10k | C% my band | Last GW |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Trafford | GKP LEE | 5.2 | 5.1 | 5.1 | a | -9.2 (-9.5) | -18,651 | 10.1 | 22.6 → 22.23 [PROJ] | 0.02 | 0.0 | 2 pts / 90' / bps 4 |
-| 2 | Konsa | DEF ARS | 4.8 | 4.5 | 4.6 | a | -82.5 (-84.2) | -57,108 | 21.5 | 7.83 → 7.65 [PROJ] | 0.0 | 0.0 | 3 pts / 90' / bps 15 |
-| 3 | Bogle | DEF LEE | 4.9 | 4.7 | 4.8 | a | -0.5 (-0.5) | -13,021 | 11.7 | 10.01 → 9.91 [PROJ] | 0.08 | 0.1 | 2 pts / 90' / bps 13 |
-| 4 | De Cuyper | DEF BHA | 5.7 | 4.5 | 5.1 | a | 10.9 (11.2) | +49,824 | 52.5 | 59.07 → 59.56 [PROJ] | 0.06 | 0.0 | 6 pts / 67' / bps 14 |
-| 5 | Tavernier | MID BOU | 7.0 | 6.6 | 6.8 | a | -44.3 (-46.1) | -77,797 | 37.5 | 90.01 → 88.37 [PROJ] | 5.51 | 4.1 | 2 pts / 75' / bps 22 |
-| 6 | Manzambi | MID AVL | 6.3 | 5.9 | 6.1 | a | -23.5 (-24.0) | -36,850 | 9.1 | 22.11 → 21.32 [PROJ] | 0.21 | 0.9 | 1 pts / 45' / bps 8 |
-| 7 | Rudoni (V) | MID COV | 5.1 | 4.9 | 5.0 | a | 14.6 (14.9) | +66,016 | 4.1 | 6.85 → 7.82 [PROJ] | 0.18 | 0.0 | 8 pts / 90' / bps 32 |
-| 8 | Groß | MID BHA | 6.4 | 5.9 | 6.1 | a | -93.8 (-94.3) | -26,724 | 47.9 | 45.34 → 45.12 [PROJ] | 0.02 | 0.3 | 3 pts / 90' / bps 17 |
-| 9 | Isak | FWD LIV | 9.4 | 9.0 | 9.2 | a | -3.1 (-3.2) | -63,758 | 28.9 | 21.2 → 20.79 [PROJ] | 0.7 | 2.6 | 2 pts / 63' / bps 14 |
-| 10 | Calvert-Lewin (C) | FWD LEE | 6.3 | 6.1 | 6.2 | a | 18.9 (19.5) | +202,567 | 24.5 | 78.8 → 84.51 [PROJ] | 26.75 | 13.0 | 13 pts / 90' / bps 53 |
-| 11 | Haaland | FWD MCI | 15.8 | 15.5 | 15.6 | a | 5.4 (5.7) | +51,356 | 77.1 | 133.76 → 134.54 [PROJ] | 37.15 | 50.6 | 6 pts / 90' / bps 19 |
-| 12 | Verbruggen | GKP BHA | 4.8 | 4.5 | 4.6 | a | 96.4 (97.1) | +58,754 | 26.9 | 28.16 → 28.7 [PROJ] | 0.0 | 0.0 | 9 pts / 90' / bps 31 |
-| 13 | Jacquet | DEF LIV | 5.2 | 5.2 | 5.2 | a | 40.6 (41.0) | +9,440 | 7.4 | 7.3 → 7.38 [PROJ] | 0.01 | 0.0 | 1 pts / 90' / bps 4 |
-| 14 | Rogers | MID CHE | 8.0 | 7.9 | 7.9 | a | -20.0 (-20.6) | -243,505 | 42.6 | 12.27 → 11.65 [PROJ] | 0.02 | 0.5 | 3 pts / 90' / bps 17 |
-| 15 | Van Hecke | DEF TOT | 5.3 | 5.1 | 5.2 | a | 17.8 (18.4) | +25,492 | 24.3 | 4.29 → 4.33 [PROJ] | 0.0 | 0.0 | 2 pts / 90' / bps 10 |
+| 1 | Trafford | GKP LEE | 5.2 | 5.1 | 5.1 | a | -16.1 (-16.7) | -27,292 | 10.0 | 22.6 → 22.06 [PROJ] | 0.02 | 0.0 | 2 pts / 90' / bps 4 |
+| 2 | Konsa | DEF ARS | 4.8 | 4.5 | 4.6 | a | -122.9 (-128.2) | -110,609 | 20.9 | 7.83 → 7.47 [PROJ] | 0.0 | 0.0 | 3 pts / 90' / bps 15 |
+| 3 | Bogle | DEF LEE | 4.9 | 4.7 | 4.8 | a | -6.2 (-6.7) | -20,649 | 11.5 | 10.01 → 9.85 [PROJ] | 0.08 | 0.1 | 2 pts / 90' / bps 13 |
+| 4 | De Cuyper | DEF BHA | 5.7 | 4.5 | 5.1 | a | 18.0 (18.6) | +75,864 | 52.7 | 59.07 → 59.82 [PROJ] | 0.06 | 0.0 | 6 pts / 67' / bps 14 |
+| 5 | Tavernier | MID BOU | 7.0 | 6.6 | 6.8 | a | -85.9 (-89.7) | -132,778 | 36.7 | 90.01 → 87.15 [PROJ] | 5.51 | 4.1 | 2 pts / 75' / bps 22 |
+| 6 | Manzambi | MID AVL | 6.3 | 5.9 | 6.1 | a | -33.9 (-34.9) | -48,377 | 9.0 | 22.11 → 21.07 [PROJ] | 0.21 | 0.9 | 1 pts / 45' / bps 8 |
+| 7 | Rudoni (V) | MID COV | 5.1 | 4.9 | 5.0 | a | 22.9 (23.7) | +98,459 | 4.4 | 6.85 → 8.19 [PROJ] | 0.18 | 0.0 | 8 pts / 90' / bps 32 |
+| 8 | Groß | MID BHA | 6.4 | 5.9 | 6.1 | a | -105.6 (-106.8) | -43,611 | 47.6 | 45.34 → 44.98 [PROJ] | 0.02 | 0.3 | 3 pts / 90' / bps 17 |
+| 9 | Isak | FWD LIV | 9.4 | 9.0 | 9.2 | a | -5.7 (-5.9) | -80,318 | 28.7 | 21.2 → 20.68 [PROJ] | 0.7 | 2.6 | 2 pts / 63' / bps 14 |
+| 10 | Calvert-Lewin (C) | FWD LEE | 6.3 | 6.1 | 6.2 | a | 29.9 (30.8) | +243,095 | 24.7 | 78.8 → 85.6 [PROJ] | 26.75 | 13.0 | 13 pts / 90' / bps 53 |
+| 11 | Haaland | FWD MCI | 15.8 | 15.5 | 15.6 | a | 10.3 (10.7) | +69,144 | 77.3 | 133.76 → 134.81 [PROJ] | 37.15 | 50.6 | 6 pts / 90' / bps 19 |
+| 12 | Verbruggen | GKP BHA | 4.8 | 4.5 | 4.6 | a | 110.0 (111.3) | +80,164 | 27.1 | 28.16 → 28.89 [PROJ] | 0.0 | 0.0 | 9 pts / 90' / bps 31 |
+| 13 | Jacquet | DEF LIV | 5.2 | 5.2 | 5.2 | a | 48.6 (49.6) | +20,922 | 7.5 | 7.3 → 7.48 [PROJ] | 0.01 | 0.0 | 1 pts / 90' / bps 4 |
+| 14 | Rogers | MID CHE | 8.0 | 7.9 | 7.9 | a | -33.6 (-34.8) | -358,628 | 41.4 | 12.27 → 11.34 [PROJ] | 0.02 | 0.5 | 3 pts / 90' / bps 17 |
+| 15 | Van Hecke | DEF TOT | 5.3 | 5.1 | 5.2 | a | 32.7 (34.0) | +44,054 | 24.5 | 4.29 → 4.36 [PROJ] | 0.0 | 0.0 | 2 pts / 90' / bps 10 |
 
 ## Buying pool (21 players — watchlist + top transfers-in + top form per position + top-10k EO ≥ threshold; edit pool.json)
 
 | Player | Pos | £ | Status | Price Δ% (proj) | Net tr. | Own% | EO top10k | Form | Pts | Why in pool | Next 3 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Hill (BOU) | DEF | 5.8 | a | 70.8 (70.6) | -2,576 | 9.4 | 30.79 | 6.8 | 69 | top form in position | @ARS(5), vCOV(2), @TOT(3) |
-| Ajer (BRE) | DEF | 4.6 | a | 49.3 (50.6) | +59,897 | 5.5 | 0.23 | 6.0 | 66 | top form in position | @FUL(3), vNEW(3), @IPS(2) |
-| Silva (BOU) | DEF | 5.2 | a | 25.8 (25.6) | -5,243 | 6.2 | 59.26 | 5.5 | 62 | top form in position; top-10k EO 59.3% | @ARS(5), vCOV(2), @TOT(3) |
-| Muharemović (LEE) | DEF | 5.3 | a | 42.1 (42.1) | +19,770 | 11.6 | 73.51 | 3.8 | 71 | top-10k EO 73.5% | @LIV(4), vFUL(2), @AVL(3) |
-| Vuskovic (BHA) | DEF | 5.4 | a | 76.5 (77.8) | +85,732 | 12.4 | 13.59 | 3.8 | 85 | top net transfers in | vEVE(3), vIPS(2), @FUL(3) |
-| Calafiori (ARS) | DEF | 5.6 | a | -1.4 (-1.6) | -100,689 | 41.4 | 12.55 | 0.8 | 60 | manual/watchlist | vBOU(3), vMUN(3), @CRY(2) |
-| McBurnie (HUL) | FWD | 5.6 | a | -0.5 (-0.5) | +32,398 | 3.3 | 0.02 | 7.8 | 69 | top form in position | vTOT(3), @MCI(5), vLIV(4) |
-| Mateta (CRY) | FWD | 6.3 | a | 19.5 (21.0) | +68,575 | 1.9 | 0.02 | 5.0 | 23 | top net transfers in | vMUN(3), @SUN(3), vARS(4) |
-| Evanilson (BOU) | FWD | 6.8 | a | -43.3 (-45.0) | -71,464 | 31.4 | 41.93 | 4.2 | 78 | top-10k EO 41.9% | @ARS(5), vCOV(2), @TOT(3) |
-| N.Jackson (AVL) | FWD | 7.1 | a | -11.3 (-11.7) | -212,319 | 32.8 | 69.01 | 1.8 | 61 | top-10k EO 69.0% | @COV(2), @CHE(4), vLEE(3) |
-| Wissa (NEW) | FWD | 5.8 | a | -69.9 (-70.1) | -15,519 | 6.3 | 0.01 | 0.5 | 24 | manual/watchlist | @IPS(2), @BRE(4), vMCI(4) |
-| Tzolakis (HUL) | GKP | 4.7 | a | 48.2 (48.4) | +15,799 | 14.3 | 0.25 | 6.2 | 74 | top form in position | vTOT(3), @MCI(5), vLIV(4) |
-| Kelleher (BRE) | GKP | 5.0 | a | 32.2 (32.3) | +10,360 | 5.9 | 0.2 | 5.2 | 56 | top form in position | @FUL(3), vNEW(3), @IPS(2) |
-| Wirtz (LIV) | MID | 8.0 | a | 29.7 (31.0) | +218,843 | 34.0 | 79.22 | 8.2 | 79 | top net transfers in; top form in position; top-10k EO 79.2% | vLEE(3), vTOT(3), @HUL(2) |
-| Barnes (NEW) | MID | 6.4 | a | 54.5 (55.9) | +264,977 | 22.2 | 66.06 | 8.2 | 77 | top net transfers in; top form in position; top-10k EO 66.1% | @IPS(2), @BRE(4), vMCI(4) |
-| Gibbs-White (NFO) | MID | 8.0 | a | 12.5 (13.6) | +125,256 | 14.6 | 32.77 | 6.5 | 65 | top net transfers in | @SUN(3), vEVE(3), @MUN(3) |
-| Szoboszlai (LIV) | MID | 6.9 | a | 4.7 (4.8) | +24,158 | 17.8 | 7.86 | 5.8 | 52 | manual/watchlist | vLEE(3), vTOT(3), @HUL(2) |
-| B.Fernandes (MUN) | MID | 11.6 | a | 47.7 (49.2) | +116,562 | 20.9 | 27.29 | 5.8 | 68 | top net transfers in | @CRY(2), @ARS(5), vNFO(3) |
-| Cunha (MUN) | MID | 7.7 | a | 88.1 (89.4) | +114,868 | 6.1 | 0.07 | 4.2 | 62 | top net transfers in | @CRY(2), @ARS(5), vNFO(3) |
-| Palmer (CHE) | MID | 9.5 | a | -17.2 (-17.8) | -86,542 | 17.6 | 3.85 | 2.8 | 58 | manual/watchlist (Palmer) | @MCI(5), vAVL(3), @COV(2) |
-| Cherki (MCI) | MID | 7.5 | a | -15.3 (-15.8) | -143,690 | 21.1 | 0.14 | 0.5 | 56 | manual/watchlist | vCHE(4), vHUL(2), @NEW(3) |
+| Hill (BOU) | DEF | 5.8 | a | 65.9 (65.5) | -7,988 | 9.3 | 30.79 | 6.8 | 69 | top form in position | @ARS(5), vCOV(2), @TOT(3) |
+| Ajer (BRE) | DEF | 4.6 | a | 79.7 (83.1) | +102,355 | 5.9 | 0.23 | 6.0 | 66 | top form in position | @FUL(3), vNEW(3), @IPS(2) |
+| Silva (BOU) | DEF | 5.2 | a | 21.8 (21.5) | -9,436 | 6.1 | 59.26 | 5.5 | 62 | top form in position; top-10k EO 59.3% | @ARS(5), vCOV(2), @TOT(3) |
+| Muharemović (LEE) | DEF | 5.3 | a | 40.8 (40.7) | +19,484 | 11.5 | 73.51 | 3.8 | 71 | top-10k EO 73.5% | @LIV(4), vFUL(2), @AVL(3) |
+| Vuskovic (BHA) | DEF | 5.4 | a | 104.0 (106.9) | +122,676 | 12.8 | 13.59 | 3.8 | 85 | top net transfers in | vEVE(3), vIPS(2), @FUL(3) |
+| Calafiori (ARS) | DEF | 5.6 | a | -5.6 (-5.9) | -140,006 | 40.9 | 12.55 | 0.8 | 60 | manual/watchlist | vBOU(3), vMUN(3), @CRY(2) |
+| McBurnie (HUL) | FWD | 5.6 | a | -0.5 (-0.5) | +45,150 | 3.5 | 0.02 | 7.8 | 69 | top form in position | vTOT(3), @MCI(5), vLIV(4) |
+| Mateta (CRY) | FWD | 6.3 | a | 52.5 (55.7) | +111,783 | 2.4 | 0.02 | 5.0 | 23 | top net transfers in | vMUN(3), @SUN(3), vARS(4) |
+| Evanilson (BOU) | FWD | 6.8 | a | -82.0 (-85.5) | -123,029 | 30.7 | 41.93 | 4.2 | 78 | top-10k EO 41.9% | @ARS(5), vCOV(2), @TOT(3) |
+| N.Jackson (AVL) | FWD | 7.1 | a | -19.9 (-20.6) | -272,736 | 32.2 | 69.01 | 1.8 | 61 | top-10k EO 69.0% | @COV(2), @CHE(4), vLEE(3) |
+| Wissa (NEW) | FWD | 5.8 | a | -75.8 (-76.3) | -20,045 | 6.3 | 0.01 | 0.5 | 24 | manual/watchlist | @IPS(2), @BRE(4), vMCI(4) |
+| Tzolakis (HUL) | GKP | 4.7 | a | 49.9 (50.0) | +19,227 | 14.3 | 0.25 | 6.2 | 74 | top form in position | vTOT(3), @MCI(5), vLIV(4) |
+| Kelleher (BRE) | GKP | 5.0 | a | 35.5 (35.7) | +14,993 | 6.0 | 0.2 | 5.2 | 56 | top form in position | @FUL(3), vNEW(3), @IPS(2) |
+| Wirtz (LIV) | MID | 8.0 | a | 57.1 (59.7) | +315,421 | 34.9 | 79.22 | 8.2 | 79 | top net transfers in; top form in position; top-10k EO 79.2% | vLEE(3), vTOT(3), @HUL(2) |
+| Barnes (NEW) | MID | 6.4 | a | 86.6 (89.6) | +378,328 | 23.4 | 66.06 | 8.2 | 77 | top net transfers in; top form in position; top-10k EO 66.1% | @IPS(2), @BRE(4), vMCI(4) |
+| Gibbs-White (NFO) | MID | 8.0 | a | 36.1 (38.5) | +208,902 | 15.5 | 32.77 | 6.5 | 65 | top net transfers in | @SUN(3), vEVE(3), @MUN(3) |
+| Szoboszlai (LIV) | MID | 6.9 | a | 6.7 (6.9) | +30,998 | 17.8 | 7.86 | 5.8 | 52 | manual/watchlist | vLEE(3), vTOT(3), @HUL(2) |
+| B.Fernandes (MUN) | MID | 11.6 | a | 80.2 (82.9) | +159,096 | 21.6 | 27.29 | 5.8 | 68 | top net transfers in | @CRY(2), @ARS(5), vNFO(3) |
+| Cunha (MUN) | MID | 7.7 | a | 120.4 (123.4) | +156,265 | 6.6 | 0.07 | 4.2 | 62 | top net transfers in | @CRY(2), @ARS(5), vNFO(3) |
+| Palmer (CHE) | MID | 9.5 | a | -29.1 (-30.2) | -128,609 | 17.1 | 3.85 | 2.8 | 58 | manual/watchlist (Palmer) | @MCI(5), vAVL(3), @COV(2) |
+| Cherki (MCI) | MID | 7.5 | a | -26.4 (-27.4) | -190,889 | 20.6 | 0.14 | 0.5 | 56 | manual/watchlist | vCHE(4), vHUL(2), @NEW(3) |
 
 ## Market flow (net transfers this GW, all players)
 
-In: Barnes (NEW) +264,977, Wirtz (LIV) +218,843, Calvert-Lewin (LEE) +202,567, Gibbs-White (NFO) +125,256, B.Fernandes (MUN) +116,562, Cunha (MUN) +114,868, Vuskovic (BHA) +85,732, Mateta (CRY) +68,575
-Out: Rogers (CHE) -243,505, N.Jackson (AVL) -212,319, Cherki (MCI) -143,690, Barcola (LIV) -107,208, Calafiori (ARS) -100,689, Palmer (CHE) -86,542, Tavernier (BOU) -77,797, Evanilson (BOU) -71,464
+In: Barnes (NEW) +378,328, Wirtz (LIV) +315,421, Calvert-Lewin (LEE) +243,095, Gibbs-White (NFO) +208,902, B.Fernandes (MUN) +159,096, Cunha (MUN) +156,265, Vuskovic (BHA) +122,676, Mateta (CRY) +111,783
+Out: Rogers (CHE) -358,628, N.Jackson (AVL) -272,736, Cherki (MCI) -190,889, Calafiori (ARS) -140,006, Barcola (LIV) -138,654, Tavernier (BOU) -132,778, Palmer (CHE) -128,609, Evanilson (BOU) -123,029
 
 ## Next fixtures
 
@@ -105,14 +105,14 @@ DGW/BGW next 6: none
 | MCI | GW15 v CHE (4), GW16 v HUL (2), GW17 @ NEW (3), GW18 @ EVE (3), GW19 v TOT (3), GW20 @ LEE (3) | — | 6.9 d (PL) | 1 |
 | TOT | GW15 @ HUL (2), GW16 @ LIV (4), GW17 v BOU (3), GW18 v BHA (4), GW19 @ MCI (5), GW20 @ FUL (3) | — | 8.1 d (PL) | 0 |
 
-Weather at kick-off (Open-Meteo): FUL v BRE 6.7°C, rain 14%, wind 2.9 (gust 5.0) km/h; IPS v NEW 5.0°C, rain 0%, wind 6.5 (gust 12.2) km/h; LIV v LEE 6.1°C, rain 51%, wind 11.9 (gust 24.1) km/h; MCI v CHE 5.9°C, rain 65%, wind 6.8 (gust 14.0) km/h **WET**; ARS v BOU 8.1°C, rain 0%, wind 11.5 (gust 23.4) km/h; BHA v EVE 7.9°C, rain 0%, wind 13.7 (gust 25.6) km/h; SUN v NFO 8.0°C, rain 5%, wind 20.2 (gust 31.3) km/h; COV v AVL 7.4°C, rain 5%, wind 13.7 (gust 24.8) km/h; CRY v MUN 7.6°C, rain 3%, wind 13.3 (gust 26.6) km/h; HUL v TOT 12.5°C, rain 25%, wind 19.1 (gust 35.6) km/h
+Weather at kick-off (Open-Meteo): FUL v BRE 8.3°C, rain 12%, wind 6.8 (gust 14.0) km/h; IPS v NEW 6.0°C, rain 2%, wind 7.2 (gust 14.4) km/h; LIV v LEE 9.8°C, rain 92%, wind 11.9 (gust 24.1) km/h **WET**; MCI v CHE 9.5°C, rain 86%, wind 14.8 (gust 30.2) km/h **WET**; ARS v BOU 9.4°C, rain 1%, wind 13.0 (gust 27.4) km/h; BHA v EVE 8.4°C, rain 0%, wind 14.0 (gust 26.6) km/h; SUN v NFO 8.7°C, rain 10%, wind 14.8 (gust 29.2) km/h; COV v AVL 6.8°C, rain 2%, wind 10.4 (gust 20.9) km/h; CRY v MUN 6.5°C, rain 0%, wind 10.1 (gust 20.9) km/h; HUL v TOT 11.7°C, rain 15%, wind 17.6 (gust 32.4) km/h
 Referees this season (football-data.co.uk, POST): M Oliver 11 m, 3.09 Y/m, 3 R; S Barrott 10 m, 2.8 Y/m, 1 R; C Kavanagh 10 m, 4.3 Y/m, 4 R; J Gillett 9 m, 4.89 Y/m, 0 R; J Brooks 9 m, 5.33 Y/m, 4 R; D England 8 m, 3.88 Y/m, 0 R
 Appointments for this GW: FotMob fixtures not read this run — attended browser-fill routine (browser-fill.md, FotMob referee).
 
 ## Team news (G2/G4 — RotoWire predicted XI + injury tags vs FPL flags)
 
 Owned players on the page: Jeremy Jacquet (LIV): predicted XI; FPL a 100; Alexander Isak (LIV): predicted XI; FPL a 100; James Trafford (LEE): predicted XI; FPL a; Jayden Bogle (LEE): predicted XI; FPL a 100; Dominic Calvert-Lewin (LEE): predicted XI; FPL a 100; Erling Haaland (MCI): predicted XI; FPL a 100; Morgan Rogers (CHE): predicted XI; FPL a; Bart Verbruggen (BHA): predicted XI; FPL a; Pascal Gross (BHA): predicted XI; FPL a; Maxim De Cuyper (BHA): predicted XI; FPL a; Marcus Tavernier (BOU): predicted XI; FPL a; Jack Rudoni (COV): predicted XI; FPL a 100; Johan Manzambi (AVL): predicted XI; FPL a 100; Jan Paul van Hecke (TOT): predicted XI; FPL a 100
-Disagreements RotoWire vs FPL: Wissa (NEW) — RotoWire QUES, FPL available (tracked player); King (FUL) — RotoWire OUT, FPL d 75% (FPL news: Ankle injury - 75% chance of playing); Martinez (MUN) — RotoWire OUT, FPL d 75% (FPL news: Unspecified injury - 75% chance of playing)
+Disagreements RotoWire vs FPL: Wissa (NEW) — RotoWire QUES, FPL available (tracked player); Alderete (SUN) — RotoWire OUT, FPL d 75% (FPL news: Illness - 75% chance of playing); Tzimas (BHA) — RotoWire OUT, FPL d 50% (FPL news: Lack of match fitness - 50% chance of playing)
 Line-up status per side: LIV Predicted; LEE Predicted; IPS Predicted; NEW Predicted; FUL Predicted; BRE Predicted; MCI Predicted; CHE Predicted; SUN Predicted; NFO Predicted; BHA Predicted; EVE Predicted; ARS Predicted; BOU Predicted; COV Predicted; AVL Predicted; CRY Predicted; MUN Predicted; HUL Predicted; TOT Predicted
 
 ## Coverage A1–A11, B1–B10, G2, G4
@@ -147,93 +147,93 @@ Line-up status per side: LIV Predicted; LEE Predicted; IPS Predicted; NEW Predic
 
 - top10k_json_vs_games_idx1_max_abs_pp: 0.07
 - elite_json_minus_top10k_pp_top10_players: {'Haaland': -13.0, 'Tavernier': -7.0, 'Wirtz': -21.0, 'Calvert-Lewin': 25.0, 'Muharemović': 6.0, 'N.Jackson': -9.8, 'Barnes': -1.7, 'Silva': 12.4, 'De Cuyper': -11.5, 'Groß': -6.8}
-- elite_json_last_modified: Thu, 10 Dec 2026 21:35:33 GMT
-- top10k_json_last_modified: Thu, 10 Dec 2026 21:35:44 GMT
+- elite_json_last_modified: Fri, 11 Dec 2026 22:35:34 GMT
+- top10k_json_last_modified: Fri, 11 Dec 2026 22:35:44 GMT
 
 ## Fetch log
 
-- 200 1822271B 105ms https://fantasy.premierleague.com/api/bootstrap-static/
-- 200 438275B 32ms https://fantasy.premierleague.com/api/fixtures/
-- 401 0B 408ms https://www.fotmob.com/api/data/leagues?id=42&season=2026%2F2027
-- 401 0B 168ms https://www.fotmob.com/api/data/leagues?id=73&season=2026%2F2027
-- 401 0B 161ms https://www.fotmob.com/api/data/leagues?id=10216&season=2026%2F2027
-- 401 0B 175ms https://www.fotmob.com/api/data/leagues?id=133&season=2026%2F2027
-- 401 0B 171ms https://www.fotmob.com/api/data/leagues?id=132&season=2026%2F2027
-- 401 0B 161ms https://www.fotmob.com/api/data/leagues?id=10611&season=2026%2F2027
-- 401 0B 159ms https://www.fotmob.com/api/data/leagues?id=10613&season=2026%2F2027
-- 401 0B 165ms https://www.fotmob.com/api/data/leagues?id=10615&season=2026%2F2027
-- 200 3969B 197ms https://fantasy.premierleague.com/api/entry/6048651/history/
+- 200 1823386B 186ms https://fantasy.premierleague.com/api/bootstrap-static/
+- 200 438275B 54ms https://fantasy.premierleague.com/api/fixtures/
+- 401 0B 264ms https://www.fotmob.com/api/data/leagues?id=42&season=2026%2F2027
+- 401 0B 229ms https://www.fotmob.com/api/data/leagues?id=73&season=2026%2F2027
+- 401 0B 249ms https://www.fotmob.com/api/data/leagues?id=10216&season=2026%2F2027
+- 401 0B 219ms https://www.fotmob.com/api/data/leagues?id=133&season=2026%2F2027
+- 401 0B 217ms https://www.fotmob.com/api/data/leagues?id=132&season=2026%2F2027
+- 401 0B 260ms https://www.fotmob.com/api/data/leagues?id=10611&season=2026%2F2027
+- 401 0B 452ms https://www.fotmob.com/api/data/leagues?id=10613&season=2026%2F2027
+- 401 0B 225ms https://www.fotmob.com/api/data/leagues?id=10615&season=2026%2F2027
+- 200 3969B 187ms https://fantasy.premierleague.com/api/entry/6048651/history/
 - 200 514349B 41ms https://fantasy.premierleague.com/api/event/14/live/
-- 200 1867B 162ms https://fantasy.premierleague.com/api/entry/6048651/event/14/picks/
-- 200 16641B 182ms https://fantasy.premierleague.com/api/entry/6048651/
-- 200 3969B 32ms https://fantasy.premierleague.com/api/entry/6048651/history/
-- 200 1867B 34ms https://fantasy.premierleague.com/api/entry/6048651/event/14/picks/
-- 200 3140B 163ms https://fantasy.premierleague.com/api/entry/6048651/transfers/
-- 200 3112B 31ms https://fantasy.premierleague.com/api/fixtures/?event=15
-- 200 514349B 29ms https://fantasy.premierleague.com/api/event/14/live/
-- 200 18614B 32ms https://fantasy.premierleague.com/api/element-summary/385/
-- 200 21012B 29ms https://fantasy.premierleague.com/api/element-summary/31/
-- 200 18658B 29ms https://fantasy.premierleague.com/api/element-summary/330/
-- 200 17481B 32ms https://fantasy.premierleague.com/api/element-summary/115/
-- 200 19266B 37ms https://fantasy.premierleague.com/api/element-summary/68/
-- 200 16812B 33ms https://fantasy.premierleague.com/api/element-summary/53/
-- 200 16821B 34ms https://fantasy.premierleague.com/api/element-summary/183/
-- 200 22229B 33ms https://fantasy.premierleague.com/api/element-summary/124/
-- 200 19296B 31ms https://fantasy.premierleague.com/api/element-summary/379/
-- 200 22845B 31ms https://fantasy.premierleague.com/api/element-summary/346/
-- 200 19337B 31ms https://fantasy.premierleague.com/api/element-summary/411/
-- 200 18643B 34ms https://fantasy.premierleague.com/api/element-summary/109/
-- 200 16866B 32ms https://fantasy.premierleague.com/api/element-summary/362/
-- 200 18686B 32ms https://fantasy.premierleague.com/api/element-summary/40/
-- 200 19270B 62ms https://fantasy.premierleague.com/api/element-summary/112/
-- 200 8539B 313ms https://livefpl.us/top10k.json
-- 200 8201B 234ms https://livefpl.us/elite.json
-- 200 25059B 237ms https://livefpl.us/locals_14.json
-- 200 52519B 240ms https://livefpl.us/api/games.json
-- 200 12423B 227ms https://livefpl.us/players.json
-- 200 18033B 39ms https://fantasy.premierleague.com/api/element-summary/8/
-- 200 19158B 31ms https://fantasy.premierleague.com/api/element-summary/60/
-- 200 18057B 32ms https://fantasy.premierleague.com/api/element-summary/79/
-- 200 20906B 29ms https://fantasy.premierleague.com/api/element-summary/82/
-- 200 19790B 29ms https://fantasy.premierleague.com/api/element-summary/87/
-- 200 21038B 31ms https://fantasy.premierleague.com/api/element-summary/154/
-- 200 18641B 31ms https://fantasy.premierleague.com/api/element-summary/166/
-- 200 20347B 30ms https://fantasy.premierleague.com/api/element-summary/223/
-- 200 19805B 31ms https://fantasy.premierleague.com/api/element-summary/295/
-- 200 16878B 32ms https://fantasy.premierleague.com/api/element-summary/334/
-- 200 17507B 32ms https://fantasy.premierleague.com/api/element-summary/366/
-- 200 18699B 33ms https://fantasy.premierleague.com/api/element-summary/368/
-- 200 17506B 36ms https://fantasy.premierleague.com/api/element-summary/399/
-- 200 21139B 35ms https://fantasy.premierleague.com/api/element-summary/426/
-- 200 19265B 32ms https://fantasy.premierleague.com/api/element-summary/428/
+- 200 1867B 183ms https://fantasy.premierleague.com/api/entry/6048651/event/14/picks/
+- 200 16641B 281ms https://fantasy.premierleague.com/api/entry/6048651/
+- 200 3969B 41ms https://fantasy.premierleague.com/api/entry/6048651/history/
+- 200 1867B 49ms https://fantasy.premierleague.com/api/entry/6048651/event/14/picks/
+- 200 3140B 180ms https://fantasy.premierleague.com/api/entry/6048651/transfers/
+- 200 3112B 51ms https://fantasy.premierleague.com/api/fixtures/?event=15
+- 200 514349B 56ms https://fantasy.premierleague.com/api/event/14/live/
+- 200 18614B 54ms https://fantasy.premierleague.com/api/element-summary/385/
+- 200 21012B 55ms https://fantasy.premierleague.com/api/element-summary/31/
+- 200 18658B 42ms https://fantasy.premierleague.com/api/element-summary/330/
+- 200 17481B 187ms https://fantasy.premierleague.com/api/element-summary/115/
+- 200 19266B 38ms https://fantasy.premierleague.com/api/element-summary/68/
+- 200 16812B 44ms https://fantasy.premierleague.com/api/element-summary/53/
+- 200 16821B 51ms https://fantasy.premierleague.com/api/element-summary/183/
+- 200 22229B 50ms https://fantasy.premierleague.com/api/element-summary/124/
+- 200 19296B 48ms https://fantasy.premierleague.com/api/element-summary/379/
+- 200 22845B 41ms https://fantasy.premierleague.com/api/element-summary/346/
+- 200 19337B 49ms https://fantasy.premierleague.com/api/element-summary/411/
+- 200 18643B 49ms https://fantasy.premierleague.com/api/element-summary/109/
+- 200 16866B 40ms https://fantasy.premierleague.com/api/element-summary/362/
+- 200 18686B 40ms https://fantasy.premierleague.com/api/element-summary/40/
+- 200 19270B 41ms https://fantasy.premierleague.com/api/element-summary/112/
+- 200 8539B 249ms https://livefpl.us/top10k.json
+- 200 8201B 206ms https://livefpl.us/elite.json
+- 200 25059B 202ms https://livefpl.us/locals_14.json
+- 200 52519B 201ms https://livefpl.us/api/games.json
+- 200 12423B 198ms https://livefpl.us/players.json
+- 200 18033B 40ms https://fantasy.premierleague.com/api/element-summary/8/
+- 200 19158B 41ms https://fantasy.premierleague.com/api/element-summary/60/
+- 200 18057B 52ms https://fantasy.premierleague.com/api/element-summary/79/
+- 200 20906B 183ms https://fantasy.premierleague.com/api/element-summary/82/
+- 200 19790B 43ms https://fantasy.premierleague.com/api/element-summary/87/
+- 200 21038B 39ms https://fantasy.premierleague.com/api/element-summary/154/
+- 200 18641B 40ms https://fantasy.premierleague.com/api/element-summary/166/
+- 200 20347B 41ms https://fantasy.premierleague.com/api/element-summary/223/
+- 200 19805B 40ms https://fantasy.premierleague.com/api/element-summary/295/
+- 200 16878B 50ms https://fantasy.premierleague.com/api/element-summary/334/
+- 200 17507B 39ms https://fantasy.premierleague.com/api/element-summary/366/
+- 200 18699B 46ms https://fantasy.premierleague.com/api/element-summary/368/
+- 200 17506B 53ms https://fantasy.premierleague.com/api/element-summary/399/
+- 200 21139B 39ms https://fantasy.premierleague.com/api/element-summary/426/
+- 200 19265B 40ms https://fantasy.premierleague.com/api/element-summary/428/
 - 200 22213B 39ms https://fantasy.premierleague.com/api/element-summary/453/
-- 200 19839B 30ms https://fantasy.premierleague.com/api/element-summary/464/
-- 200 21645B 36ms https://fantasy.premierleague.com/api/element-summary/480/
+- 200 19839B 56ms https://fantasy.premierleague.com/api/element-summary/464/
+- 200 21645B 42ms https://fantasy.premierleague.com/api/element-summary/480/
 - 200 17438B 41ms https://fantasy.premierleague.com/api/element-summary/504/
-- 200 16832B 31ms https://fantasy.premierleague.com/api/element-summary/566/
-- 200 16893B 30ms https://fantasy.premierleague.com/api/element-summary/572/
-- 200 438275B 32ms https://fantasy.premierleague.com/api/fixtures/
-- 401 0B 161ms https://www.fotmob.com/api/data/leagues?id=42&season=2026%2F2027
-- 401 0B 160ms https://www.fotmob.com/api/data/leagues?id=73&season=2026%2F2027
-- 401 0B 159ms https://www.fotmob.com/api/data/leagues?id=10216&season=2026%2F2027
-- 401 0B 156ms https://www.fotmob.com/api/data/leagues?id=133&season=2026%2F2027
-- 401 0B 160ms https://www.fotmob.com/api/data/leagues?id=132&season=2026%2F2027
-- 401 0B 169ms https://www.fotmob.com/api/data/leagues?id=10611&season=2026%2F2027
-- 401 0B 157ms https://www.fotmob.com/api/data/leagues?id=10613&season=2026%2F2027
-- 401 0B 163ms https://www.fotmob.com/api/data/leagues?id=10615&season=2026%2F2027
-- 200 1395B 35ms https://api.open-meteo.com/v1/forecast?latitude=51.475&longitude=-0.2217&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-12&end_date=2026-12-12
-- 200 1400B 28ms https://api.open-meteo.com/v1/forecast?latitude=52.0549&longitude=1.1447&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-12&end_date=2026-12-12
-- 200 1418B 31ms https://api.open-meteo.com/v1/forecast?latitude=53.4308&longitude=-2.9608&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-12&end_date=2026-12-12
-- 200 1393B 26ms https://api.open-meteo.com/v1/forecast?latitude=53.4831&longitude=-2.2004&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-12&end_date=2026-12-12
-- 200 1429B 29ms https://api.open-meteo.com/v1/forecast?latitude=51.5549&longitude=-0.1084&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-13&end_date=2026-12-13
-- 200 1426B 27ms https://api.open-meteo.com/v1/forecast?latitude=50.8616&longitude=-0.0837&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-13&end_date=2026-12-13
-- 200 1427B 27ms https://api.open-meteo.com/v1/forecast?latitude=54.9144&longitude=-1.3882&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-13&end_date=2026-12-13
-- 200 1419B 27ms https://api.open-meteo.com/v1/forecast?latitude=52.4481&longitude=-1.4956&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-13&end_date=2026-12-13
-- 200 1428B 32ms https://api.open-meteo.com/v1/forecast?latitude=51.3983&longitude=-0.0855&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-13&end_date=2026-12-13
-- 200 1450B 28ms https://api.open-meteo.com/v1/forecast?latitude=53.7466&longitude=-0.3677&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-14&end_date=2026-12-14
-- 200 68534B 1418ms https://football-data.co.uk/mmz4281/2627/E0.csv
-- 200 203436B 1579ms https://football-data.co.uk/mmz4281/2526/E0.csv
-- 200 294388B 1756ms https://football-data.co.uk/mmz4281/2526/E1.csv
-- 200 116962B 1544ms https://football-data.co.uk/mmz4281/2627/E1.csv
-- 401 0B 180ms https://www.fotmob.com/api/data/leagues?id=47&season=2026%2F2027
-- 200 476058B 225ms https://www.rotowire.com/soccer/lineups.php
+- 200 16832B 46ms https://fantasy.premierleague.com/api/element-summary/566/
+- 200 16893B 40ms https://fantasy.premierleague.com/api/element-summary/572/
+- 200 438275B 44ms https://fantasy.premierleague.com/api/fixtures/
+- 401 0B 419ms https://www.fotmob.com/api/data/leagues?id=42&season=2026%2F2027
+- 401 0B 213ms https://www.fotmob.com/api/data/leagues?id=73&season=2026%2F2027
+- 401 0B 415ms https://www.fotmob.com/api/data/leagues?id=10216&season=2026%2F2027
+- 401 0B 409ms https://www.fotmob.com/api/data/leagues?id=133&season=2026%2F2027
+- 401 0B 423ms https://www.fotmob.com/api/data/leagues?id=132&season=2026%2F2027
+- 401 0B 234ms https://www.fotmob.com/api/data/leagues?id=10611&season=2026%2F2027
+- 401 0B 260ms https://www.fotmob.com/api/data/leagues?id=10613&season=2026%2F2027
+- 401 0B 230ms https://www.fotmob.com/api/data/leagues?id=10615&season=2026%2F2027
+- 200 1395B 155ms https://api.open-meteo.com/v1/forecast?latitude=51.475&longitude=-0.2217&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-12&end_date=2026-12-12
+- 200 1407B 137ms https://api.open-meteo.com/v1/forecast?latitude=52.0549&longitude=1.1447&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-12&end_date=2026-12-12
+- 200 1420B 142ms https://api.open-meteo.com/v1/forecast?latitude=53.4308&longitude=-2.9608&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-12&end_date=2026-12-12
+- 200 1399B 135ms https://api.open-meteo.com/v1/forecast?latitude=53.4831&longitude=-2.2004&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-12&end_date=2026-12-12
+- 200 1418B 138ms https://api.open-meteo.com/v1/forecast?latitude=51.5549&longitude=-0.1084&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-13&end_date=2026-12-13
+- 200 1423B 127ms https://api.open-meteo.com/v1/forecast?latitude=50.8616&longitude=-0.0837&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-13&end_date=2026-12-13
+- 200 1424B 135ms https://api.open-meteo.com/v1/forecast?latitude=54.9144&longitude=-1.3882&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-13&end_date=2026-12-13
+- 200 1415B 137ms https://api.open-meteo.com/v1/forecast?latitude=52.4481&longitude=-1.4956&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-13&end_date=2026-12-13
+- 200 1419B 129ms https://api.open-meteo.com/v1/forecast?latitude=51.3983&longitude=-0.0855&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-13&end_date=2026-12-13
+- 200 1448B 128ms https://api.open-meteo.com/v1/forecast?latitude=53.7466&longitude=-0.3677&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-14&end_date=2026-12-14
+- 200 68534B 1459ms https://football-data.co.uk/mmz4281/2627/E0.csv
+- 200 203436B 1576ms https://football-data.co.uk/mmz4281/2526/E0.csv
+- 200 294388B 1564ms https://football-data.co.uk/mmz4281/2526/E1.csv
+- 200 116962B 1318ms https://football-data.co.uk/mmz4281/2627/E1.csv
+- 401 0B 215ms https://www.fotmob.com/api/data/leagues?id=47&season=2026%2F2027
+- 200 477454B 276ms https://www.rotowire.com/soccer/lineups.php
