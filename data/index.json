@@ -1,737 +1,741 @@
 {
  "files": {
   "data/players/arsenal-calafiori.md": {
-   "bytes": 11786,
-   "sha256": "3e69363ebc231be0d77c4aa7c6b5b9ce7b3a77d2a377a165cf1bf849b904a26e"
+   "bytes": 12079,
+   "sha256": "7153e042f21bdde0914b6e6622c13d41c1051d73321913a7ed93e6a7af685cee"
   },
   "data/players/arsenal-gabriel.md": {
-   "bytes": 11327,
-   "sha256": "de27dd5c6a593bcd3e34790a09887d84d9b8c89e349545b0d07d6a0ceab80331"
+   "bytes": 11558,
+   "sha256": "54480996c6123613dbad4cf72c29d33e4e63765c1bc3708467178a2151e903ab"
   },
   "data/players/arsenal-havertz.md": {
-   "bytes": 12341,
-   "sha256": "e7224a6dc56ff52ccb3df7e0f707972913d59a3eab059f51030aa06cd2d6a9fc"
+   "bytes": 12668,
+   "sha256": "0133694c3a2f6485fb5432535d1bf34503cdee1bd64554d4a5a37548ffadbff4"
   },
   "data/players/arsenal-konsa.md": {
-   "bytes": 10509,
-   "sha256": "3542bf7a37153de364f5882b7502ef1349fc1bfcaf829104dadb95272a8fa62c"
+   "bytes": 10606,
+   "sha256": "c2dad6284c4706bd55f4bda3cbe5b4b36768fcee184a94116ebe275e4a85e9aa"
   },
   "data/players/arsenal-lewis-skelly.md": {
-   "bytes": 10955,
-   "sha256": "d9fc32137bcfbc123358ef4594ff23c6a5ac69d06ed40df8c59f791a2e8e1e04"
+   "bytes": 10962,
+   "sha256": "f3d909ad875b813486349ee362e5e66031f188b3028ecb269890c7b6aeddd618"
   },
   "data/players/arsenal-madueke.md": {
-   "bytes": 11087,
-   "sha256": "a34174bf6fe61be1449548a1287b748dff9eedf05914b950a20bd1e0bc0649a6"
+   "bytes": 11271,
+   "sha256": "91219ce71051bbaf5a1301d252bb110a132add1983908a281c485d76c7ae3ab0"
   },
   "data/players/arsenal-odegaard.md": {
-   "bytes": 12467,
-   "sha256": "bfd3d539ea2192dfb3dcc5d92861623c49b1ee1054113dcc57835a8f25027005"
+   "bytes": 12610,
+   "sha256": "664b1f85359719d6af472e0885f51a8de5be111aba89746c0b0d3fca3bd8f4d6"
   },
   "data/players/arsenal-raya.md": {
-   "bytes": 11752,
-   "sha256": "8a392b6033ece153d950a43d0629d59ad4944d60de1c13de1546b0c795bd6a40"
+   "bytes": 12048,
+   "sha256": "7869d85aed6dd4a1b326f70c6fcc37bf1c8c0d503498d610b359cf9ab3f4f5a8"
   },
   "data/players/arsenal-rice.md": {
-   "bytes": 11391,
-   "sha256": "6e5f014407022f71ce9e661d050abb2d3dd8c0930b1aea5098f899f52c513ed9"
+   "bytes": 11594,
+   "sha256": "3144adcd2bd1bded21bdea4bec6f247d5c76a3cd09808c5f25ca0e2c2cde087b"
   },
   "data/players/arsenal-saka.md": {
-   "bytes": 10739,
-   "sha256": "c177602674561c061b06402b43fcaaa3e73f4dd093193e6725d615de53c4952d"
+   "bytes": 10840,
+   "sha256": "9d03479d345de73ce71606169cd12d443eb5de5170d7fe9d11cc22be3ae2318a"
   },
   "data/players/arsenal-timber.md": {
-   "bytes": 10174,
-   "sha256": "89c9483ee8957dd5f9e1159d217fba23a72329736f792bbc1b5a50972a7b96de"
+   "bytes": 10235,
+   "sha256": "5b02d7b5894432cd9a1fa86410539fa534173950e2a7026cca817099ccfa2976"
   },
   "data/players/arsenal-tzolis.md": {
-   "bytes": 10888,
-   "sha256": "77f7392f737279c6b572ed292cd06102ee79df8f74647a6b652fe05125b10248"
+   "bytes": 11185,
+   "sha256": "398af6ea8f409fa318dd53580918fb8881ae793ea243a90cde36cb940855b8e9"
   },
   "data/players/arsenal-white.md": {
-   "bytes": 10171,
-   "sha256": "cff51bcf17f53a1146a663939402cf281e931b6d71666f42cbce7308f298a9da"
+   "bytes": 10423,
+   "sha256": "6744326a0644f9450476cf70c89258c204c2ec574f986d55f94bf1ad809e1940"
   },
   "data/players/aston-villa-alysson.md": {
-   "bytes": 9633,
-   "sha256": "7bf7d57240589597b457d90d12a5a354acbbbbe669f5b6e529a838b02258f7ab"
+   "bytes": 10064,
+   "sha256": "25ed9177b0d36e59e2e97ea384d4a44993614c13717cddfb9bfed026ff0d9356"
   },
   "data/players/aston-villa-manzambi.md": {
-   "bytes": 12276,
-   "sha256": "fef343876d412c49d75bc8a2e8b7679a7373c7a681c5d2d1e8bd7746aab2645d"
+   "bytes": 12585,
+   "sha256": "0ee1d5e70c73668d22e09ebcae294a6301bb2e1b4d132b9b692fe4b374bb7186"
   },
   "data/players/aston-villa-mcginn.md": {
-   "bytes": 11785,
-   "sha256": "9f10d44b33afbd3251c0320282a80584b8145867f42d33c7a5058732701658eb"
+   "bytes": 12175,
+   "sha256": "61a993686907cfb6c1ee7cf9226a20a1f0828f2747db7d20f864e28c82fc115e"
   },
   "data/players/aston-villa-njackson.md": {
-   "bytes": 12635,
-   "sha256": "d1aee3996571d27d80ad9d9127926b15548e37837013bdc927e14eb3deba5c41"
+   "bytes": 12856,
+   "sha256": "6a66e7b7714806b37a27ae3cdcb84a6c3b1ee14dc2ee7e7b63a3e86ada8736a8"
   },
   "data/players/aston-villa-suzuki.md": {
-   "bytes": 11342,
-   "sha256": "7f7bc857a9f55c9ff586a11cb81cacb9b3150742dbfd3c31d1f38be191695ecf"
+   "bytes": 11668,
+   "sha256": "c56bdc827fbfdd4dc5b5d35fe51cb03c3a0e5f279fb4e3d819e187ba9146e255"
   },
   "data/players/bournemouth-christie.md": {
-   "bytes": 11518,
-   "sha256": "efcdfb6c1200029c04bc7623a5cbfddb87bb7e4cb8e09eabf7bc6d22f8effa98"
+   "bytes": 11710,
+   "sha256": "2c382686d25a4b6c5adf685e75d6fc3bfde85e1a3d221aa445af4e42cf93cd9e"
   },
   "data/players/bournemouth-cook.md": {
-   "bytes": 10599,
-   "sha256": "00c44898f58e58b612078f8aca711051fa23adc6f980f47882a7edaa02c663c3"
+   "bytes": 10685,
+   "sha256": "b9707733cab4833d607b5af9ff9e416b4c3393ae4b17638661d5a37652b62c52"
   },
   "data/players/bournemouth-evanilson.md": {
-   "bytes": 12682,
-   "sha256": "bf66c26341fe0d9d1af6b81ce42b74cb5ff1b7e367141d2fb70540941e381b14"
+   "bytes": 12970,
+   "sha256": "593529bd6e8fe1cd3cdcf3e121e5a2a012a7c79dd441fec3c98bf9763bd32cf0"
   },
   "data/players/bournemouth-hill.md": {
-   "bytes": 10581,
-   "sha256": "795293bc4b084607cb75550de7529ba3a5e903c79e0d89f67856b719233e623c"
+   "bytes": 10816,
+   "sha256": "52ae9527d0348b5ac6dcf2364d2066d28ee798e4864236cb5d3dc8fd9baa9494"
   },
   "data/players/bournemouth-kluivert.md": {
-   "bytes": 11728,
-   "sha256": "3b737ebc55414d084ab21abd4c482d5d8e2dbc99507ababfc90e1632942b4999"
+   "bytes": 12050,
+   "sha256": "21fb5a2d74e912d98deb51ac917843d7a3b0b389ff7824658240587f27a22e20"
   },
   "data/players/bournemouth-petrovic.md": {
-   "bytes": 11444,
-   "sha256": "ec73b6c2178517cd2430b7284ee764a5af1fc14bc1e08783a71139b87a12f44c"
+   "bytes": 11770,
+   "sha256": "2838841b5d0ba3a53d7369b8313cfc24660e0cf06c334b4be79d8ca0a7bcfbb0"
   },
   "data/players/bournemouth-scott.md": {
-   "bytes": 10611,
-   "sha256": "dbed34b3de2f7c237c374ea55d390a26a88980c751c43ab6b665e98f783e5cb2"
+   "bytes": 10831,
+   "sha256": "d92725b404ec1cd602a94f23d85d38822b217a32b21f96012fb8344a9c61a299"
   },
   "data/players/bournemouth-silva.md": {
-   "bytes": 11209,
-   "sha256": "4f5adf1a6d91db98995b949e74e4245be5d66ecdfcc0080fc37b91419bf1691f"
+   "bytes": 11421,
+   "sha256": "0d466ca64bb80496f04a348fac63dd449c217f39984a52218d84e94dc605872e"
   },
   "data/players/bournemouth-smith.md": {
-   "bytes": 11160,
-   "sha256": "bba6391f1e47003bfe431bfd724fad744c34e0520899c0045af95498bd40810f"
+   "bytes": 11418,
+   "sha256": "e85e6fb5cf8cc88355d7b858515870328eca1a9df56ff151da9661f4a3785696"
   },
   "data/players/bournemouth-tavernier.md": {
-   "bytes": 12288,
-   "sha256": "3d7ce9e672137141f4b8ebed799833cf7cdc89a0e166445e27d5663217ce60f8"
+   "bytes": 12552,
+   "sha256": "d17dae37716ff70d0d11db42c57861d0f80c85af03706ecb57daac33204c8c62"
   },
   "data/players/bournemouth-truffert.md": {
-   "bytes": 11408,
-   "sha256": "241bf1614e53c78065b743b0063464a20d0792c10548eaff2e5fcd6ad1603def"
+   "bytes": 11606,
+   "sha256": "8c210ba9f1b1a4c59ce63390c840b29c1931eca7fc2036e7fa52e47309b3c98d"
   },
   "data/players/brentford-ajer.md": {
-   "bytes": 10937,
-   "sha256": "af88d37fc99a38ddfe0ee5c5db2ea0f90e85c03fa99ffd337e117b19e91c308d"
+   "bytes": 11051,
+   "sha256": "963ad56043cb7d8b519f9bc19379000f3240603559b84fd0cfcac0e3aad1919a"
   },
   "data/players/brentford-collins.md": {
-   "bytes": 9301,
-   "sha256": "1054461d2aef5cbc5fb0d61640e7d37f818d2c92245cb5a4042c23417124a1f5"
+   "bytes": 9340,
+   "sha256": "c4a552105c6d28532b384f1acdf29611009bb90e867f256103d29a42879c1ac4"
   },
   "data/players/brentford-janelt.md": {
-   "bytes": 10444,
-   "sha256": "b7aa4a52b9127f37fbbec90f0d863bd6dba27872255bda2e8964a5688cf6ff11"
+   "bytes": 10811,
+   "sha256": "1c73a2cc67b14c01b4c61e97af2ede6911c583159e9ca349ce7f213a7c6b4218"
   },
   "data/players/brentford-kayode.md": {
-   "bytes": 11442,
-   "sha256": "50db584edfee115106305d5fc0bfd6820e62411fbf3312f90966d625b5aaacb2"
+   "bytes": 11616,
+   "sha256": "da54540ad2505ca92dfe9412796b91538c243a97336cefb16ba94ddfe8199183"
   },
   "data/players/brentford-kelleher.md": {
-   "bytes": 11268,
-   "sha256": "b4443ca85ba85d23ad955b2e2c859816d15caa0ffca5eb4f25f0de7f294cbc8d"
+   "bytes": 11473,
+   "sha256": "3781e58e3497ac2b35f88f8dbf407e8c255f481273dfa3fec36d593a7cd85a77"
   },
   "data/players/brentford-lewis-potter.md": {
-   "bytes": 11835,
-   "sha256": "b5bfdf619c11fa1195d4f5e9026d89f5dca77bc3d1a552cd3240bcf2d6ad4af7"
+   "bytes": 12048,
+   "sha256": "958059867873a323746d205ec6485706c2e08eb0419cf17830aa6cd80e4df362"
   },
   "data/players/brentford-ouattara.md": {
-   "bytes": 11750,
-   "sha256": "2bd196e2a47326092e5ffb5baa2c8ba6c8dddc69173af4358c6c8cd4a48be2a1"
+   "bytes": 11963,
+   "sha256": "61d5632379ecf5058533789d47ec988bd33d4d5ede88ba1734c04636e7de4c58"
   },
   "data/players/brentford-sangare.md": {
-   "bytes": 11190,
-   "sha256": "eb893a1af93fcf396e2f0e1bc71b84f04dc116c9edb33473e45002810b3ae148"
+   "bytes": 11363,
+   "sha256": "6123d5a520e00d58e488b415007e86815f4c31e088d13ca1574ae609d1340409"
   },
   "data/players/brentford-schade.md": {
-   "bytes": 12007,
-   "sha256": "1a5b449443badeab6e93f4cd52c7c19f2c42665a5390a99ecd26e9da878736b9"
+   "bytes": 12165,
+   "sha256": "59b38a4cad9de4de6cde137c1a41d46bfc4f423e021151ba256ea2ff29f8d201"
   },
   "data/players/brentford-thiago.md": {
-   "bytes": 11206,
-   "sha256": "b9461c99b7a966ccb8287cc0b3d93a4b8b05de1484d827b9d6e7dae37379cc94"
+   "bytes": 11370,
+   "sha256": "b86b08cadd426fffbec220caeb0a0f4425d80b92c95e6797d26bd5883c7d4afd"
   },
   "data/players/brighton-ayari.md": {
-   "bytes": 12686,
-   "sha256": "19212058936f9df694d8cd1ff4fa007454eab6006b87ce887a7df83813d7554b"
+   "bytes": 12885,
+   "sha256": "914e404c0f314dd4fad7dadb38132c51d8700e27e44e624af9ac36fc7f28ab98"
   },
   "data/players/brighton-boscagli.md": {
-   "bytes": 11340,
-   "sha256": "5591cebb54ebbc8980d8b6d09d5d3220e4ac792706e0b341e29b107ec51967e9"
+   "bytes": 11657,
+   "sha256": "35120888e0e3bd91f19958c83b9674f5b116d8cb870897dd2c3d955eaa7a702e"
   },
   "data/players/brighton-de-cuyper.md": {
-   "bytes": 12406,
-   "sha256": "d9f37f3dfadb185f75441b0dbe40c9fc95483cbdcb3721e44605318e45def995"
+   "bytes": 12612,
+   "sha256": "8f1f04721858601c0f2df62d206b40e4a3afa52e5a84a3c729a124b3094144d5"
   },
   "data/players/brighton-dunk.md": {
-   "bytes": 10385,
-   "sha256": "d0a7be22ff4b0c4ed106c05d896fade28a5359b18911341a1ada7a6b8b34b2c5"
+   "bytes": 10475,
+   "sha256": "906c82e19017fd580008c491f14df3586bc5670c4c6e1a287dd5732b6394d7bd"
   },
   "data/players/brighton-gomez.md": {
-   "bytes": 13097,
-   "sha256": "1120cf43cbca6fd376edf97ba988dbcce6ea4b4d71315ec694c63a07470f230e"
+   "bytes": 13369,
+   "sha256": "c12545dab627a203a72dd1c3ef2f76ef4fb18d0f2ffddf54f1e8d2e389694353"
   },
   "data/players/brighton-gross.md": {
-   "bytes": 12079,
-   "sha256": "46f4c1bb2532cd066ba8065418f76de65da443b45c85bd2d984b153c9ba7d284"
+   "bytes": 12261,
+   "sha256": "291acfa287c70aed52725940a76c6fd8e14dc546a0e83ad069be1418efac8880"
   },
   "data/players/brighton-hinshelwood.md": {
-   "bytes": 10187,
-   "sha256": "c5ec431d68cb5cd7c091133a3829890900d069588a224d5a4484a29bfb4899b7"
+   "bytes": 10470,
+   "sha256": "81155fbb94afc50e46d7747db6774b4bb6ee2b5a167da8a5c4f8b462dd041aa9"
   },
   "data/players/brighton-kostoulas.md": {
-   "bytes": 13226,
-   "sha256": "6d35e78111a134c7c640ae38cedf2ee9384f21059fca95764d98648f27940579"
+   "bytes": 13545,
+   "sha256": "f6231a3b87192161a680e4e2c3ade16d33fab4171987b6158d3c3383ac7ce684"
   },
   "data/players/brighton-verbruggen.md": {
-   "bytes": 11758,
-   "sha256": "0677791c3b750dbe5a13ae1199844ebe57c39ae343b1206f1b2ed4c686aa0218"
+   "bytes": 12085,
+   "sha256": "f99a94bb1436017fbf09049826dd520111e8cbca91f2a5d144094e8c499da4b4"
   },
   "data/players/brighton-vuskovic.md": {
-   "bytes": 12328,
-   "sha256": "edeefbc56e6dcbe82d2d8e20023a776baa7d2d5c80fd887d8b18072e77587296"
+   "bytes": 12579,
+   "sha256": "55fb2c573d3c9b5eaed3e26bc7bbf7b9c1063a57e444cc3b83a25d631d1de23b"
   },
   "data/players/chelsea-joao-pedro.md": {
-   "bytes": 10318,
-   "sha256": "8d5064a40e31a336f56186afd9b97f83f6ee37a1aa36f41cc4f33a7001d7efe2"
+   "bytes": 10359,
+   "sha256": "03179ccd4f1b83a4c50b79d00d972597bd68ccad8d46a05381da787c4828b98e"
   },
   "data/players/chelsea-martinez.md": {
-   "bytes": 10499,
-   "sha256": "672d2c9c41c64026bc62f4df891aeab15c686f52ef193bde96a25940f20886f9"
+   "bytes": 10750,
+   "sha256": "b1f58585190cbf78cbe05909dc1361cfe2c7b1fd07490359dd86f404efb2425c"
   },
   "data/players/chelsea-neto.md": {
-   "bytes": 12418,
-   "sha256": "89a073a9cfdc6495dd196abd95533376cdccadfbab5fe3f4248da3b2e3412f56"
+   "bytes": 12579,
+   "sha256": "67ce02c32299df7cf443b1c3073e879637377f0e7b9f2d7f3336fb829870ca01"
   },
   "data/players/chelsea-palmer.md": {
-   "bytes": 12381,
-   "sha256": "8a6d9d554606d9791bb6149330e55093dbd9da4ce86b298b4859aeb136864a1d"
+   "bytes": 12545,
+   "sha256": "13ecae2ac8827517781093f50c5a95ba9daaedcd5537d53cff621c34322281ef"
   },
   "data/players/chelsea-rogers.md": {
-   "bytes": 12012,
-   "sha256": "89d2344feb38a5379df73439aa2a35c31202b9994b29ddae0446eb02264fdf07"
+   "bytes": 12187,
+   "sha256": "4e443d5c48dc452cc1ae9cb87cc0e3d95204d508be4d238379711817c89fcbf8"
   },
   "data/players/coventry-ewijk.md": {
-   "bytes": 10146,
-   "sha256": "a053ebe3f4afa678c3a0ca6ef4ee2e7b608aa86aa0914c7515c5fa4ce2629c82"
+   "bytes": 10311,
+   "sha256": "b660194d8bc95d776350d2016de3533d58b517b95dc7f52125026de11966d056"
   },
   "data/players/coventry-gboho.md": {
-   "bytes": 8763,
-   "sha256": "f521fdde5f3e6195b7cb2ee4e1edf9bb3c011362e881dc1740653389237a1907"
+   "bytes": 9089,
+   "sha256": "9d7da823ef2c5faec3dd1bd7168f5778c63aa80cf60fd09b97c4936ff51d0d51"
   },
   "data/players/coventry-rudoni.md": {
-   "bytes": 11490,
-   "sha256": "7b08cc6fb2d338216e9dde5c3c285fb6fc0e3768bea65a98ac517ed57d52a866"
+   "bytes": 11649,
+   "sha256": "e47f4788d413f8ce38eec2f8d1d1a8eef641ce78c3e06a5e6131df857287212b"
   },
   "data/players/coventry-rushworth.md": {
-   "bytes": 10946,
-   "sha256": "30d92a533d8d487db7483856ad75a5a515010c765864be514725e83b910df062"
+   "bytes": 11229,
+   "sha256": "81921be05c8d514af169bf8610af5e2498eebd4ebddbe336b52d0fff809fe8b9"
   },
   "data/players/coventry-thomas-asante.md": {
-   "bytes": 11593,
-   "sha256": "1a1b30f232614d43a0ba8365f4d32a9c8fcf8e3e136c255320ecead1738ce6e7"
+   "bytes": 11796,
+   "sha256": "4d45c7fa310743fbffe2cf78e0ccf8c56ce9f963d6a2f1db9e30e81336b8ac7e"
   },
   "data/players/coventry-thomas.md": {
-   "bytes": 11127,
-   "sha256": "e6fdc0bd494e8fe5070ab8b2be3a8c856dcc8f8f6e4e3a5c573b2bd75dab7e75"
+   "bytes": 11290,
+   "sha256": "e2a99a5c1647c0a75262d022784e7de3a539088dda33fe053322d6b0668bee08"
   },
   "data/players/crystal-palace-ahanor.md": {
-   "bytes": 8722,
-   "sha256": "1a11122d7c2f5acd28720bb885531268333832a33f839d1e651919c823c04d9b"
+   "bytes": 8847,
+   "sha256": "4e1827bf1d93d2981a4f9bcf88a2df9316ef5429f3d0c74d8278ac9ff142be1b"
   },
   "data/players/crystal-palace-disasi.md": {
-   "bytes": 10135,
-   "sha256": "06c22785b169157c71e24e94477e3ea9cb4e83b315ffed91f88ec2aa9b46f3c0"
+   "bytes": 10365,
+   "sha256": "95f916d3d366533893bc6b8992afcac8e38c9fc41620d43c257d657402b6dbd1"
   },
   "data/players/crystal-palace-kamada.md": {
-   "bytes": 11658,
-   "sha256": "e76aae4d86be869948b3533b6046c194b2c33dd7eedd5573c831519171b09894"
+   "bytes": 11850,
+   "sha256": "9487a0b0ddabaa864be13d8a54c6dcdb4e5641356e6f9542173c2332110ec099"
   },
   "data/players/crystal-palace-khalaili.md": {
-   "bytes": 11903,
-   "sha256": "1d35ef1df5f58b0479f4b72f413665b24f769df0a526ea30f4edd3399d6bc573"
+   "bytes": 12136,
+   "sha256": "9c911f5979c6bcb338fdba33c706d09ae36892b26f8f2c39fc8b76f30758b245"
+  },
+  "data/players/crystal-palace-mateta.md": {
+   "bytes": 9848,
+   "sha256": "63d4b23258a5c7af8a02f46a3640d0b20dc8a3fe6e8905a750c32c7e96dc3582"
   },
   "data/players/crystal-palace-mitchell.md": {
-   "bytes": 11667,
-   "sha256": "39fc16de8515592cf2e4be042e599217a8dd66150c40ef8367aba043db707bcb"
+   "bytes": 11754,
+   "sha256": "05e7b4f8aca9b87c2960861990c22588b5f42f4428b1138937dd70f6b0ade6f2"
   },
   "data/players/crystal-palace-pino.md": {
-   "bytes": 12163,
-   "sha256": "00871a2254fd1551b13645ce77615163522c04fd8b90df5a5be6dfabbd1f9661"
+   "bytes": 12532,
+   "sha256": "a3dff0714710d2e7a1721b565c049eebfeb2360650c8ad4f307fbdcbf1cd015d"
   },
   "data/players/crystal-palace-richards.md": {
-   "bytes": 11223,
-   "sha256": "b0739593f5146a79f932eb4620423a7e311478fef05c563ea88dbd80da5d67bd"
+   "bytes": 11472,
+   "sha256": "c486b004484307646e87a2ef2b2bdef1dc128db8bbbcb75ceb4257a0aa7862f7"
   },
   "data/players/crystal-palace-strand-larsen.md": {
-   "bytes": 11408,
-   "sha256": "344e883083996e98df3eb8350effd261cb45bad19d26ed772a438f1d92583687"
+   "bytes": 11531,
+   "sha256": "f57b39d806f3904ebbaff65641efb4161714110e04a9d39427e2f2243415e3a2"
   },
   "data/players/everton-barry.md": {
-   "bytes": 12471,
-   "sha256": "7b752e7b7c316d106e6fd7454753727050cc802ab3f07ae2be035d947e34504c"
+   "bytes": 12698,
+   "sha256": "8cc40b3bf66d936b3444cda3a171391ab9a70e76de2daa24ee98fbd3356cf203"
   },
   "data/players/everton-branthwaite.md": {
-   "bytes": 10931,
-   "sha256": "af965d596f3c31486ebab1b54162d33deb062db2c0d2dd6861afa227925ecad9"
+   "bytes": 11083,
+   "sha256": "e7ee42c547e4a843b1c7dec5790a5073af2d00a447c475cd61ade80b0c65e56d"
   },
   "data/players/everton-dewsbury-hall.md": {
-   "bytes": 11905,
-   "sha256": "73d97d66de4a2273b4b6e553cbfb2c09463b46654bd3e062ddaa63836d2b1425"
+   "bytes": 12059,
+   "sha256": "92e34bbebf82c3cd6023f7afa8518b0e50e5a4600014a8f5501cefbfbecd9f7b"
   },
   "data/players/everton-george.md": {
-   "bytes": 11452,
-   "sha256": "2c8add624760589fd4e3dc760653d8a637bc8d725638a531e7ca8b74b7cb06ac"
+   "bytes": 11578,
+   "sha256": "95865970b899a34a07843e2ea6968123e62352948fb5a6d21a7a528a9e68cbcc"
   },
   "data/players/everton-maitland-niles.md": {
-   "bytes": 9740,
-   "sha256": "954b94e7579f442504c3ad2e10e6ab8c445d07c1939c0b5b26e123fa33b25dd9"
+   "bytes": 9785,
+   "sha256": "58791c6d83c614b29b4f877b1eebb01031a20ee58047446fdd8b89c831dfb814"
   },
   "data/players/everton-mykolenko.md": {
-   "bytes": 10572,
-   "sha256": "2064630b9684e06d5c51e8b2d4c389c79f14dbbdd474db3ffca4dc99b61938ff"
+   "bytes": 10940,
+   "sha256": "589d54076f2c8d1218898809247b19ca3c2adee8c3a05b8fd01315f16aa864f8"
   },
   "data/players/everton-pickford.md": {
-   "bytes": 11195,
-   "sha256": "36cf66b41c3fe8dc19c5293c70856a8789e2c396460907f25178284cb078e05d"
+   "bytes": 11454,
+   "sha256": "9ad41f4a5ad544bdc9185f0b9599985e83a52e6aafab0475a93da00d849a03c5"
   },
   "data/players/everton-tarkowski.md": {
-   "bytes": 10014,
-   "sha256": "86d4e22376eadb0d25e4d5e91bef78bbe32578ab06d7d93d3eb8420e778fbad5"
+   "bytes": 10165,
+   "sha256": "6f9dde407022b711fbad0d394d4c95a64e6111cfe9d617753a827f1bd764aea8"
   },
   "data/players/fulham-castagne.md": {
-   "bytes": 11001,
-   "sha256": "88329d00ee355ed45ec46bd630e9fc9f223be184e7c30081dd2031cae09dd841"
+   "bytes": 11076,
+   "sha256": "dcac00fd0b5dbb217c7be51dea6c7283a3014220e54f41a06e1e57436def307c"
   },
   "data/players/fulham-gonzalo.md": {
-   "bytes": 12410,
-   "sha256": "9c424e44dcbab259c88ac913d20f765f6fe825e54e7631a9b5aa583e07ed03d6"
+   "bytes": 12533,
+   "sha256": "c9d2a1a92a83ec9d5a7e9950bbb2a040a6a263f772d27d817404fe8ec6966dfd"
   },
   "data/players/fulham-iwobi.md": {
-   "bytes": 11965,
-   "sha256": "b2b061a8ec9f846c21bcd4d6968554e80f7ac4f033e074fee009d223be82bc60"
+   "bytes": 12409,
+   "sha256": "93b4692ffd64720228e05a6adda5f5bb15858e0b8fe4c0d1c5da736c5b5a8fbf"
   },
   "data/players/fulham-king.md": {
-   "bytes": 12570,
-   "sha256": "6fea6d26b37de2eeb6af7037d2866ba6f9b4ce0d6264324c347ed6782dda8f59"
+   "bytes": 12609,
+   "sha256": "796b21743eeaefafbf1fec4671d4d7e4ceb5096c79a070a0028f881e3f94dca6"
   },
   "data/players/fulham-leno.md": {
-   "bytes": 11073,
-   "sha256": "3c6fd4d6c71281423532ab7b889f55fe2b2cf7e71830af26fd7c036d2fadbc71"
+   "bytes": 11304,
+   "sha256": "c1bdc04962fdf8645d5c6a35f4f7809050bba112a0c108235973b26a3dfb202a"
   },
   "data/players/hull-city-ajayi.md": {
-   "bytes": 11151,
-   "sha256": "20d385b0f9e76defbe53ccef3ed3cc9b5d46fd0159c336d1991a44f3f142fde6"
+   "bytes": 11316,
+   "sha256": "fd93b3ff8bea891c79dfce5fdb157bfcf69e45215a7835fa1906a22b3c64ac48"
   },
   "data/players/hull-city-belloumi.md": {
-   "bytes": 12306,
-   "sha256": "4065df9601a958c7a7b42962e01ae7ab67ac6a8ae8823c0615790f38132d62e7"
+   "bytes": 12815,
+   "sha256": "2b61d9bd377a1153500e5eeb685e013a2640559e4199fbb4f7fd8a342903df9d"
   },
   "data/players/hull-city-egan.md": {
-   "bytes": 10497,
-   "sha256": "d82d436f59438933f221287436bf025f6eb5b0990c419928631f39d1109bd528"
+   "bytes": 10688,
+   "sha256": "1410a165fc89d2740556245b5990ee0ab9743c893426f77362a0c29f1df5ca61"
   },
   "data/players/hull-city-giles.md": {
-   "bytes": 10491,
-   "sha256": "9363294c1a5e651cf5c460b8813ff14beced036d0af0c908caba07344fc59817"
+   "bytes": 10748,
+   "sha256": "5ebd64452fbca0b117e611ae814cc0c35aa8f8553cb6cd2b09a3c4ebdb1d497e"
   },
   "data/players/hull-city-mcburnie.md": {
-   "bytes": 10133,
-   "sha256": "0ae14c019c59296a5e70b03eab3a1f8fc386d066b0623464992346a76258504e"
+   "bytes": 10271,
+   "sha256": "84ef2edde89c5bd09d23b7cc0301a90dbdfec9f060a4b2dedaf213a11d5cee07"
   },
   "data/players/hull-city-mendy.md": {
-   "bytes": 10812,
-   "sha256": "74f9b5ddfbc3a2d8c8ed47fb63b39bca09544c65656b8cd7197579d7b983f83f"
+   "bytes": 11026,
+   "sha256": "6fc2397bf8d00540f19038e9618e4d484980d7087d1440f87512b13d8abfe58d"
   },
   "data/players/hull-city-slater.md": {
-   "bytes": 10902,
-   "sha256": "948b1bd4c0988bb4462d99f384cef780eb323751fcdff792ccf360a55b841eaa"
+   "bytes": 11079,
+   "sha256": "a317dbde7bdc31341858cd5bae4d56970bf90ed39e958d22842ddda95111693f"
   },
   "data/players/hull-city-tzolakis.md": {
-   "bytes": 11365,
-   "sha256": "46dda74666385f45d48cfc964dc8094f0e335406ac48fac5591f30713ee8941f"
+   "bytes": 11609,
+   "sha256": "402d78d6dff0ece5ef3fd1e8bb8b90e873afab8551f78d21f856fd6b3b1866bf"
   },
   "data/players/ipswich-davis.md": {
-   "bytes": 10820,
-   "sha256": "6cc662ded4538c7848c82913e35abb0bd0f828afef53480dbb6f994ac29a8161"
+   "bytes": 10992,
+   "sha256": "5cc7892ee05f859ae0e960d4361534a52fb5f44b77ee207f2455369799d082bd"
   },
   "data/players/ipswich-diop.md": {
-   "bytes": 10560,
-   "sha256": "4669eabbb5080dc42ecfb06dc28ad57aac2d7755a0ce32b49bfba587e3b7e507"
+   "bytes": 10882,
+   "sha256": "80782ea1511ce4f3f23ad7a7e8cb77a22240de697df1ab681f23607362f1b731"
   },
   "data/players/ipswich-emersonn.md": {
-   "bytes": 11965,
-   "sha256": "844f2cbbf33d130850b01d2505a16616b4954f4a363cf6f1e16f96cd44e1e497"
+   "bytes": 12187,
+   "sha256": "c3a4aac9a8efdfd6948b7cdb4bcda8a94646b251c24463af14ee0c4a73219b36"
   },
   "data/players/ipswich-enciso.md": {
-   "bytes": 12737,
-   "sha256": "a339b7ff02995e2d44332c717238d353167819d1e0596a7499d61f3bde89c255"
+   "bytes": 12963,
+   "sha256": "3f3570cd49f152832d9d5e2bc0f51a86038dcf9714ea2644da62617f17ead58a"
   },
   "data/players/ipswich-flemming.md": {
-   "bytes": 10395,
-   "sha256": "24d7556538cc279fc7f815540c52131da6797a7769e12de85e249e4a46651638"
+   "bytes": 10515,
+   "sha256": "01280f9487042f8240b495eddf6c69a586f5f1635c4f1aa3921cd8769d2918fc"
   },
   "data/players/ipswich-greaves.md": {
-   "bytes": 9200,
-   "sha256": "68c2ab2b12baa4b8a85727207712d4dab2e1a25263cb89d159f00d17bbae7af5"
+   "bytes": 9403,
+   "sha256": "a5965dcbe9efd48ded218c68c53a6b5adbc8c46974ca7aa25d257270885866d6"
   },
   "data/players/ipswich-oshea.md": {
-   "bytes": 10789,
-   "sha256": "25ecfb9263e5d227932f3a5d36de4ec8ac2886fccf6e3be56797e93568d7516d"
+   "bytes": 11075,
+   "sha256": "35627ab5de236d803b42d409375df4d74bc333379b4ad6b18daef03b48d2924b"
   },
   "data/players/ipswich-walton.md": {
-   "bytes": 10012,
-   "sha256": "55c3f07347187ce50d39ab1dec3faf51e41302937507e5706829e35e91c80a60"
+   "bytes": 10274,
+   "sha256": "c7bdf8d8c61b553ffd3964737f5feb19dc7d54f4ed629f2e533c861b1a502960"
   },
   "data/players/leeds-aaronson.md": {
-   "bytes": 10214,
-   "sha256": "96c6ffa435e321b80e52244c56e86e029e4bf15a5596af2876684cf0c417bc16"
+   "bytes": 10330,
+   "sha256": "a5fe6fb564057d7f7d2a4a130f1612e8216d877a79339d132182564dbefee73e"
   },
   "data/players/leeds-bogle.md": {
-   "bytes": 11273,
-   "sha256": "39fdfdd0f84843d2129c21373d39a1d2e0d10f1676b9b176d873c313d3ceed1d"
+   "bytes": 11467,
+   "sha256": "9cddcf3828fd0592ba956453b4b73f4698979ecf35dbff60d9386aa6130c1eaf"
   },
   "data/players/leeds-calvert-lewin.md": {
-   "bytes": 11609,
-   "sha256": "87038f975fe48aa71d9c94270e1f127031793c30fc4d745c033a3de2872f40d5"
+   "bytes": 11786,
+   "sha256": "caf73110da9313019b24daf0be7903891dbc8319df61f0f25ffb7286f683ad0c"
   },
   "data/players/leeds-elvedi.md": {
-   "bytes": 10417,
-   "sha256": "913ce03052fdd27a7ff5283054a1a794ebfbd6ec14c256d1dd8cd131f7ef4bc5"
+   "bytes": 10583,
+   "sha256": "56ba304a2acc31c2089f26cd94f4d65f99a1faa1e2af6e3dda53fc9f4d78f3df"
   },
   "data/players/leeds-gudmundsson.md": {
-   "bytes": 10619,
-   "sha256": "8a88d852188945304dc0698ad0a2c481a75ff0681fe21f4572ab0d20a8c9ac07"
+   "bytes": 10808,
+   "sha256": "1b773120cb004c7fac94238e901e2b3cf10bc827c1f445b4f310097a2ef45407"
   },
   "data/players/leeds-justin.md": {
-   "bytes": 11244,
-   "sha256": "22aa640c77056fca1b090a229e55cc50b9ef70fbc39827f1190f8f79bbac358d"
+   "bytes": 11386,
+   "sha256": "d20948a78c29c7e2916545479f80342fec587b9514ac89931246e9448bf3215d"
   },
   "data/players/leeds-muharemovic.md": {
-   "bytes": 10997,
-   "sha256": "bcdbaea9c9a0e479b8642347dde0af033c47c53591ae2c4b4fa09c0dbc637fde"
+   "bytes": 11175,
+   "sha256": "179415302274bba8d9ce03640615b66ca57c26539b3a5a8da37ba69488c16366"
   },
   "data/players/leeds-okafor.md": {
-   "bytes": 11357,
-   "sha256": "80ac82571251339a13e4842243020413aeb13418645586918995e94a42590687"
+   "bytes": 11402,
+   "sha256": "2efe6a0a6a92ad78688240c127c30289289cfaf75e9c0305bceb2245f86db12d"
   },
   "data/players/leeds-stach.md": {
-   "bytes": 11054,
-   "sha256": "c01e5cc9ab1b61195ec3c442f9af5a0277698f4befe2efc763bea89a09992f3e"
+   "bytes": 11093,
+   "sha256": "20477c61859ea80467a002a2cf525ec40f1a9f7a027ab29d6fe298c7b7aa2885"
   },
   "data/players/leeds-trafford.md": {
-   "bytes": 11236,
-   "sha256": "b159f74ba0dd914c5c362eb07dd0213624099faa9905b6a11cdc77bbfbf3c29d"
+   "bytes": 11453,
+   "sha256": "25377f166130ef72ea5ed1d7e130e3481c7e3cdc9d38c820e20c3db546bce229"
   },
   "data/players/liverpool-alisson.md": {
-   "bytes": 10298,
-   "sha256": "929fca0f32c17b005e609107eeb71db2b333dd912ff963344080efe795af6ed1"
+   "bytes": 10602,
+   "sha256": "e5cfca5f4af97828f448b18dc45da822854f231d89fa7e3bc63b26666088284b"
   },
   "data/players/liverpool-araujo.md": {
-   "bytes": 11595,
-   "sha256": "3e07ca0cb20b32fa7327742cab93c1b8c7686974665b2972ebe38a2487cc33b4"
+   "bytes": 11803,
+   "sha256": "fbb12e808b73e65568210ff3bac2b84cc4f5794a92f83bfab5431b2c3e0b7cc2"
   },
   "data/players/liverpool-barcola.md": {
-   "bytes": 11813,
-   "sha256": "be2ad9a38399f694480bb2da755778c2772b203e6a3261c647cb7277a95b2ece"
+   "bytes": 11768,
+   "sha256": "59685326a357ba6ce28e358884e7dd67f86946b09df0ed5fa03108d5d94c7a27"
   },
   "data/players/liverpool-gakpo.md": {
-   "bytes": 11496,
-   "sha256": "d1ad1e5101deb1cc95b04acddb356fb1e2cb9d701ec0648a5a0fea8b0b6f147a"
+   "bytes": 11649,
+   "sha256": "f67e6562598324c8735ce8c8593de8e28159e07b2c71d983ad6ed4f04fcefc31"
   },
   "data/players/liverpool-isak.md": {
-   "bytes": 12451,
-   "sha256": "727594fa8a63a0f08454c783b244a3774a082e02f4c73e7cd0e02a68015bb501"
+   "bytes": 12763,
+   "sha256": "e4372bd02aa2c1d3f69ad47503ee73d2957f6ab2809141fa36df6c4e8f36b0ad"
   },
   "data/players/liverpool-jacquet.md": {
-   "bytes": 11296,
-   "sha256": "5322796b98154a83fe9764b58cac3e4acdbf97059e5cf7e72cbfe7073ed2337b"
+   "bytes": 11675,
+   "sha256": "53672ad524d2314c619754e3484fe0c8895837273f31380de9fd116f82cce9f8"
   },
   "data/players/liverpool-szoboszlai.md": {
-   "bytes": 11966,
-   "sha256": "880438e55bba6d9a8dae466047cb8e04199d92350442527c11c81018f9e568b3"
+   "bytes": 12170,
+   "sha256": "0918fcaf6e999564d973fdcb4668fc62f0bb7e9db9563660be14ad859da3bb49"
   },
   "data/players/liverpool-van-dijk.md": {
-   "bytes": 10943,
-   "sha256": "d8903adf68082806c2b479a281b7897e6344a4c9df181ba58941db1e464eee5f"
+   "bytes": 11081,
+   "sha256": "644c0874a63a6bad8b7e0ad10a21296999a30762766071a3b1895bca2ecf572d"
   },
   "data/players/liverpool-wirtz.md": {
-   "bytes": 12396,
-   "sha256": "a76e516c2ef17f0c9f1f0ece449aadf3ed4d352a3005a0b7276299b80a24c92b"
+   "bytes": 12605,
+   "sha256": "b6bc46532da8abf5d68bb785e13516141f8483373620f799ebe1c9a26f051ef9"
   },
   "data/players/man-city-anderson.md": {
-   "bytes": 11221,
-   "sha256": "52cbd7a27a24a1711fe02fd02ac050d1e32e51d843599f54b8756285f40207cb"
+   "bytes": 11441,
+   "sha256": "43af1d111759801f8bba041aaf809f7bd81fe5ddde3f9bf4f99c8d4c5cca5c3c"
   },
   "data/players/man-city-cherki.md": {
-   "bytes": 11659,
-   "sha256": "3a1b1cddca390cc38396ded227342d0a75aa19ccf23c11f6c518b86e4d9fc2a3"
+   "bytes": 11888,
+   "sha256": "f00395a1115a075b64658dd59b0509e76a5dd112eaf6ed7da0f261c54bc13185"
   },
   "data/players/man-city-doku.md": {
-   "bytes": 10862,
-   "sha256": "f2f3ec3bf7ff0ad8c811babbcb92a2a0f72b883f9ea36693266b4c2ba587cae0"
+   "bytes": 11109,
+   "sha256": "db41ff6f0c1ad57558c2ae4f93e1c59cffffa92b3d56e3d207d1025415d220e0"
   },
   "data/players/man-city-donnarumma.md": {
-   "bytes": 11669,
-   "sha256": "5b17faf8a27e6b4bd953ece0851060115fd10199a2ff1bf8b9443dd3ee212351"
+   "bytes": 11979,
+   "sha256": "3e3ea82e76acdd413e7115ef879baeb986897a410d2207206ff24ec36b93c775"
   },
   "data/players/man-city-foden.md": {
-   "bytes": 11207,
-   "sha256": "f357ea816e186b5824b6e899721030c4a7cf5e14ea1dea7c277bf4796baabab1"
+   "bytes": 11307,
+   "sha256": "84bf266bfea26c706657183dfcdbd84be1c4e68e4f0d8019137216d4092492d8"
   },
   "data/players/man-city-guehi.md": {
-   "bytes": 11238,
-   "sha256": "b9c53962441590fd9b6e4f4d2a4b3e524fb5fcfe25f46c656d11aa46f9fdd7a1"
+   "bytes": 11392,
+   "sha256": "3195b43bbc6317760af334edcc7cfe6a281a24b7ef3bb9725084dfccbe986cbb"
   },
   "data/players/man-city-gvardiol.md": {
-   "bytes": 11658,
-   "sha256": "8e0d4894625acaf8d0dd67b22e61315bca29ba2a2a0d06ba7bd48a939d82fd5e"
+   "bytes": 11878,
+   "sha256": "64593b7e9df0591c714de7bbefa1ff1dd6c8f5ad8cc05b02b5d3bb8a602e0303"
   },
   "data/players/man-city-haaland.md": {
-   "bytes": 12833,
-   "sha256": "33ba3e31a206c5a84c47cea0472a6ec2ae8fb54e990ebffe40cf1bd5dc46c164"
+   "bytes": 13085,
+   "sha256": "7b5ca17c1942c2371eba66f5fc8d927fa428e2affb98911774035bebdc7dc2b1"
   },
   "data/players/man-city-ndiaye.md": {
-   "bytes": 12242,
-   "sha256": "558d281684f0f7a6c1e1aa40c8edcc90c5529942b7ad9415320939dd5fde425b"
+   "bytes": 12444,
+   "sha256": "b275780e2350d675d7394e8f5704a46b2788d80e0fbb883488c734992311671b"
   },
   "data/players/man-city-oreilly.md": {
-   "bytes": 11492,
-   "sha256": "03dd2db8eec8dc38a8dd4cd6fbe9ac0f7d9faf6c4ae9e41340dbd8379a0ff150"
+   "bytes": 11567,
+   "sha256": "0bae86f02069a31c2e05523c54ffaad06b1d94431cd5e47b949d1a1ab617394e"
   },
   "data/players/man-city-semenyo.md": {
-   "bytes": 10465,
-   "sha256": "8a98bf0eb149698164ee3fd49905d10f62b0043eaca8cca3af42d1693740e412"
+   "bytes": 10877,
+   "sha256": "50d1bd43fe17ce0d0011aeb795c06e8f73ef698115d953108f7fecea2de4874e"
   },
   "data/players/man-united-cunha.md": {
-   "bytes": 12556,
-   "sha256": "4c87e32d2a9ab9a8bc5a9eef08448496f67ac6296da5c42b148fbbb51a794b5c"
+   "bytes": 12743,
+   "sha256": "1b350ee4ed8cdd26775c273a1e38ae925c5da15c2c97cba1ca8492d29a301ee5"
   },
   "data/players/man-united-fernandes.md": {
-   "bytes": 12045,
-   "sha256": "c995d339677641c603dfbd3eaffa7ab9684440c1ae5a579adea2ad9fcfcb3d67"
+   "bytes": 12270,
+   "sha256": "017167890714090daa759aed25530ddd96ecce7cfc28c6c6f41b2fb525bd3de4"
   },
   "data/players/man-united-mbeumo.md": {
-   "bytes": 12843,
-   "sha256": "a79989646a57109f56f36702f34e7aab6357587f703476e8304bba0976e78d56"
+   "bytes": 13108,
+   "sha256": "55fe343f881d58d77a5c42f6f01fb94712421c0b48ac28dd4b60aedff35e2ff5"
   },
   "data/players/man-united-shaw.md": {
-   "bytes": 10254,
-   "sha256": "560dd1402408ce954955fbb0b6d01f4ddca4a621cb8fc1e74d015de85504cd42"
+   "bytes": 10316,
+   "sha256": "092f2cc1f86c73a67f0d1df817d12f9c1e5b4e5a9a5b69e708003168818f0c34"
   },
   "data/players/newcastle-barnes.md": {
-   "bytes": 11795,
-   "sha256": "91ae04715f4347d17d780a6c5eff822fd5e33ea109f2f4f67111b8f3f7bfa14c"
+   "bytes": 12040,
+   "sha256": "a8edb47ce911a1983bf8eb3bd227a2fbff1fac3bfd0f950c1a94bc03e8a04689"
   },
   "data/players/newcastle-dedic.md": {
-   "bytes": 11201,
-   "sha256": "7a47dccfd24756ce166713ad20fb51486b9b9d626efb77ee0582a3184948bcca"
+   "bytes": 11170,
+   "sha256": "1e916b447b2bbe2a759647acff3d289c5b24d28e69673d9cf63abf1c5ddc35ad"
   },
   "data/players/newcastle-elanga.md": {
-   "bytes": 10577,
-   "sha256": "53d45048b1de9a05e81d26b6b949ad999063e1fc00ccc792f3b6307a6c27b5ed"
+   "bytes": 10653,
+   "sha256": "2c9d37aed99139b83230d7b18dccc3f59afbe7542a073532320b0312834e6c90"
   },
   "data/players/newcastle-hall.md": {
-   "bytes": 11337,
-   "sha256": "04ee823a924d5ddf7a4b804f57a1d486aa6481492c8cb63b9ad3ca58b26f2852"
+   "bytes": 11487,
+   "sha256": "a8e1041d8c3b292dce58d33b208e51f556abb48ab06180c0bb687f8dd6554c2a"
   },
   "data/players/newcastle-hornicek.md": {
-   "bytes": 11386,
-   "sha256": "cae8cd805e764cb227ed587e303a925ccf94f7f587203b75ad38e885c446d028"
+   "bytes": 11630,
+   "sha256": "fac495ae9b6f4cbed022d8ec1b747efceed86fd419e56f67b7227b76af787ddf"
   },
   "data/players/newcastle-willock.md": {
-   "bytes": 11943,
-   "sha256": "9e1bf073e37e3c37a615963b1d29b824df1dd22f48e1cdb98c6af8c42ed706f8"
+   "bytes": 12059,
+   "sha256": "7058e8dbc638cf5d0ec34762e509ab1052abf390cf2672b8bcf8a49b39f132a9"
   },
   "data/players/newcastle-wissa.md": {
-   "bytes": 11985,
-   "sha256": "1ed6f53d3a0c545361d6215391e622db83199102d92e02823ee8a4b3e49c2a24"
+   "bytes": 12175,
+   "sha256": "061dbcbac5732f1d3987b15ef783ef3010bf3a9d58ecba5721e48165f94eb247"
   },
   "data/players/nottm-forest-delap.md": {
-   "bytes": 11868,
-   "sha256": "960cac543580151eb27e422b79fd8dd5a0f346c5176606a5b8bc4ba9afe7d0a0"
+   "bytes": 12096,
+   "sha256": "388e8a350cadda8bc651b6ada9a8fe27e3644d1d2ad2d7ec41d538abb02d3153"
   },
   "data/players/nottm-forest-gibbs-white.md": {
-   "bytes": 11290,
-   "sha256": "9de3ba51389ce43bd06230585c3ff37d20bfc98830b3320bbe4d96f993018a4b"
+   "bytes": 11473,
+   "sha256": "4a7a66ace2daeb2befa406ec7bef9a3207b7ec13df493cf4cf5e71777de2934e"
   },
   "data/players/nottm-forest-igor-jesus.md": {
-   "bytes": 10757,
-   "sha256": "67b37e3781d5e105daba9febdb16f8053451acccbd5aabdf43abb275a1f25b0d"
+   "bytes": 10832,
+   "sha256": "8c6c907c3daac08719f4b5af83be49ee67767d611e87cf0e9f44f2525323344a"
   },
   "data/players/nottm-forest-mcatee.md": {
-   "bytes": 11525,
-   "sha256": "d44a8f50cb6e162ec179a35d9e6e0326c28a40febec6c672a548d5eb811416fd"
+   "bytes": 11561,
+   "sha256": "efe1bcda351dd6ab8b98ad03dcc15f4a189acecf0de8b9e50f2f8911fceb6079"
   },
   "data/players/nottm-forest-munoz.md": {
-   "bytes": 11075,
-   "sha256": "161407666e6d3693055b47d0b17f9028d24f5980dab8d03471f5bcc89661fcea"
+   "bytes": 11258,
+   "sha256": "94f4abb9d8853825ea3b8e27905e11c6399232c29c591fd94a7846f2411a833e"
   },
   "data/players/nottm-forest-murillo.md": {
-   "bytes": 11591,
-   "sha256": "90e4f1163571ef92c350224071d6e6f3d25177d08e292b4f58bfbe1562e31447"
+   "bytes": 11900,
+   "sha256": "e9a473c4a758286d43363de418bad3d200c88213aa70cde3f1ca68fbe619eda6"
   },
   "data/players/nottm-forest-ndoye.md": {
-   "bytes": 12580,
-   "sha256": "35092572daec1794b4f71de839dbb2e0fdaf98c629b44616bb941787a838d483"
+   "bytes": 12872,
+   "sha256": "8ded2925ed65ba13cbd8d5adb1167cefb5750d8854e6cdb9b8fe411ec5d81897"
   },
   "data/players/nottm-forest-neco-williams.md": {
-   "bytes": 11904,
-   "sha256": "f2d48a0d34a19d056d12ee46ac298360c767594ec5477cf3e9c332ab45680dd1"
+   "bytes": 12034,
+   "sha256": "22009cfc86cd06bf953a17c88a15d71e087fd5a79f42c078613229a0aa2f709a"
   },
   "data/players/nottm-forest-schlager.md": {
-   "bytes": 11169,
-   "sha256": "f9ed01e4dd73e08c11e8b9f111404a99b2ed65c55fc2ae9a8413a5967b5789b6"
+   "bytes": 11291,
+   "sha256": "2fef6b46868ea4d903c6d1e6793839b01c5e40f8d0a9d3fe44901764ccdae472"
   },
   "data/players/sunderland-brobbey.md": {
-   "bytes": 10771,
-   "sha256": "a0a75ec58cd75788ef62d01a9f49bbe910a1674f70d79546859b2abaa89407e4"
+   "bytes": 11071,
+   "sha256": "7c715409b85809d4b7bd0b7a3b86895fad44e5bdb7c3595b66138f85e61b516d"
   },
   "data/players/sunderland-fee.md": {
-   "bytes": 11827,
-   "sha256": "2f374ca1a7673c6cf23e0de0d8bf5d931b1c1aedcafe15f756d6bb5f9aeec4a1"
+   "bytes": 11920,
+   "sha256": "d0faa326c5a1a79b037004ac4c43d49e4c959399cd3a889eed21aec0c6ed8207"
   },
   "data/players/sunderland-hume.md": {
-   "bytes": 11225,
-   "sha256": "fb57ed8b04620025948dbd4b952d1af38693f342ccd60c4367d0c528fa1ab39a"
+   "bytes": 11450,
+   "sha256": "03419f5cabbb8c614c4a15a055236b67ad428d17e8ecfcc476064f625f1e4f51"
   },
   "data/players/sunderland-nien.md": {
-   "bytes": 10310,
-   "sha256": "a2ea3e7c7fbc70c4ede753e4992376d7c02a8de34db5fac02e9eb3b5bca3266e"
+   "bytes": 10525,
+   "sha256": "d11638d01a7b3996c885bb6c33d2655e0dc63d3bce7c21c677c3b4deb89b0895"
   },
   "data/players/tottenham-bergvall.md": {
-   "bytes": 9472,
-   "sha256": "ccfd1746e6abe13dabc4c28d170bd9e9a2fd2261c74e9f7b8ca6bb9c071694ad"
+   "bytes": 9503,
+   "sha256": "3fe3c0af379c193e4695226f612f60f38d0115828a01455549e88c8784ec292f"
   },
   "data/players/tottenham-dubravka.md": {
-   "bytes": 4053,
-   "sha256": "705454f8d201bf23727550e5a3a9d95a544e89a66c636e74c17cc4fdc3315839"
+   "bytes": 4090,
+   "sha256": "15a7f9c2378ae9d8949b4ee67d07add61bf4256b2cc7d067b1b259ad63a318e6"
   },
   "data/players/tottenham-gallagher.md": {
-   "bytes": 10636,
-   "sha256": "1b07505e83682cfd22d8d45f0a842bafdcbe14f34f867b39b9648e1df63981b9"
+   "bytes": 10665,
+   "sha256": "59f82f684b182212c05b876921a7dbe465490046fb952a335e2ac61bd05f6f9c"
   },
   "data/players/tottenham-kinsky.md": {
-   "bytes": 11303,
-   "sha256": "e14fcd63bbaf86e5a21d1c297861f3ce1251f3ba5de97c46fa5a3570f3b24191"
+   "bytes": 11582,
+   "sha256": "96ca919ddcf88ab4e23c441ace56d458fd3b4b2524eb776a3fcdf9a5e58c11da"
   },
   "data/players/tottenham-kudus.md": {
-   "bytes": 11448,
-   "sha256": "163b12eecd5e3d5fdd30139e54c336dae2648f0147b08224e5b99a4847a1fa94"
+   "bytes": 11425,
+   "sha256": "ee214d552421a8d99bf5669a88d54eb0faf08e7504b3365fadfb0e8431cbe5b4"
   },
   "data/players/tottenham-maddison.md": {
-   "bytes": 9866,
-   "sha256": "8783a61ac2852e00b33635a4dee7a42fee30c8cb2aa68e89a5d62787968fb065"
+   "bytes": 10102,
+   "sha256": "2b30367224832060e9114eeeb85cd29fa2574a9f25d32ca8615de6789da8c9e6"
   },
   "data/players/tottenham-marmoush.md": {
-   "bytes": 11932,
-   "sha256": "9af272bc2f3df1cb0054df4c9c4738de599080345c479d9d16b82248ec9f93e8"
+   "bytes": 12111,
+   "sha256": "c9a52a3853a97052f7455f372340d1d4366d9b671d5b9fc6b0ef911a06307ee3"
   },
   "data/players/tottenham-porro.md": {
-   "bytes": 10486,
-   "sha256": "d7a512b90601e686a974f1dbe70cb849d1c385718f23f0026f739ce42a3e1e27"
+   "bytes": 10684,
+   "sha256": "b0c622cefdd7d7eafdbfa6aa85eb4083bea07266d093e31babfba94e887556f5"
   },
   "data/players/tottenham-robertson.md": {
-   "bytes": 11259,
-   "sha256": "f702f95a2f144f1f373fd9e3a4256d98cf76d3897d8e4c10adecd217af5a4b8e"
+   "bytes": 11513,
+   "sha256": "ede99901b46171edba5c5b87875edb44dcf0411d790881cb865cac8037a89f34"
   },
   "data/players/tottenham-solanke.md": {
-   "bytes": 11406,
-   "sha256": "a8712e07a5ca4318c1a2383bb0c309ebf9b32a1f16cff3f322f0bc0e4163fef0"
+   "bytes": 11563,
+   "sha256": "8de6adf2d5de8137a2fe178b9ce8ced51e6472591ebbff9c35bfb269463fe365"
   },
   "data/players/tottenham-tel.md": {
-   "bytes": 10053,
-   "sha256": "ae3624af85fcab62392da530efabbca560b0e42f9559e95093c8b228d4a1aa34"
+   "bytes": 10186,
+   "sha256": "202df42f69797e7bd9fdec41ff55c601a2eddf7b3a1082f3fd97ddaa88768079"
   },
   "data/players/tottenham-van-hecke.md": {
-   "bytes": 11032,
-   "sha256": "691bdda3450b789b7a8e0c97b99092a21bb8a4b9e844f1c90f495fb1b7f0cc55"
+   "bytes": 11146,
+   "sha256": "7b951931c73d2e0fe56d9bc98d51e2784bbf5e03f181e5b790cb77e0a447bf5f"
   },
   "data/teams/arsenal.md": {
-   "bytes": 28217,
-   "sha256": "49582f8c45c13b9e7053755c58db9c30810f5b6458dab077e86dcdaa0241abe2"
+   "bytes": 28902,
+   "sha256": "e4c7d05742b1b07c0f6913a18fe219958846f1670f1f9b1b4a3be8636a94974c"
   },
   "data/teams/aston-villa.md": {
-   "bytes": 30560,
-   "sha256": "36e1a16774104e778943a8f04e4320eaa9351876b61a7563c2666e6f60d6e340"
+   "bytes": 31788,
+   "sha256": "9269d995f10d203c4f98d5bfcb3c876141e406c0248342e5cffde724b0b538dc"
   },
   "data/teams/bournemouth.md": {
-   "bytes": 25801,
-   "sha256": "6d6cd613ba85c623783d0e52e49795361640c6939417c98634d0b80e952ebdc0"
+   "bytes": 27470,
+   "sha256": "ade23b5616374f74160886c312317ade010e05cc1d66c16b15d25ce50e96e956"
   },
   "data/teams/brentford.md": {
-   "bytes": 27897,
-   "sha256": "e7dc88a8cb6d5aff6c947a7fb85ab4bf93d237cc7d02953d0146fd23e78bdbf4"
+   "bytes": 27646,
+   "sha256": "a354b700c75541ff3cf477053bbf021ea13f9089d266d0e5aedaa60f52cf870c"
   },
   "data/teams/brighton.md": {
-   "bytes": 25215,
-   "sha256": "c45c0134c01f8c5bc42e19c4324fda62fc6a16e7070db43d9109962379161a94"
+   "bytes": 26660,
+   "sha256": "cc3ef69efe781b15440a261a9867cecd649f51800c0a15141388471a44191d3a"
   },
   "data/teams/chelsea.md": {
-   "bytes": 31024,
-   "sha256": "f69323c539c2bdae4377a2a2816556a1a5fef22462889f2276c427c29272da6a"
+   "bytes": 31814,
+   "sha256": "a939296f002639828384ef16d56bf79ee1fcb0d409a29f043fd7ac7c99373591"
   },
   "data/teams/coventry.md": {
-   "bytes": 29057,
-   "sha256": "5c1dd532f569bf04de1baeef89706a1e0b949e8a83a11e44f314c86b046241b1"
+   "bytes": 30919,
+   "sha256": "8e68112604ad77971806644fe65274f328d460084b0aa80357b7204a1f961a05"
   },
   "data/teams/crystal-palace.md": {
-   "bytes": 32956,
-   "sha256": "2ffd725735cd5751544925b4e93df437ff306d4d235145317fe2768c0898a188"
+   "bytes": 31825,
+   "sha256": "184a4e4f6b334f19de72e8a486e1d6af74008179888db558323ee2d8146c224d"
   },
   "data/teams/everton.md": {
-   "bytes": 27734,
-   "sha256": "2534b6262a46c90484e3056ef6baaf51f5caccda62123a0cdb2f785d71985453"
+   "bytes": 28968,
+   "sha256": "1cbc8ec9585672c72e2bb58b9fad27c9335e8b852dcade2b94a763cdd2fac3f0"
   },
   "data/teams/fulham.md": {
-   "bytes": 28496,
-   "sha256": "4fff494edac3f7043dbf160ac56a4a6cf247d68fc93d322bc44feae0454a7c1f"
+   "bytes": 28325,
+   "sha256": "2c5e33f616413b4ff4c92bb6828c79aff8e9c285ab50f67d756e7d12dcd3de6a"
   },
   "data/teams/hull-city.md": {
-   "bytes": 28247,
-   "sha256": "5f587d5d3d9896583a25855a370a5cbbbdaf747522dc9d444de8e8466e22fa2e"
+   "bytes": 27293,
+   "sha256": "68bcffdcd3c2c15b9587937e362541ca3afc1e0096fa40541287fbc89b9a9133"
   },
   "data/teams/ipswich.md": {
-   "bytes": 27872,
-   "sha256": "2ed9e6227e1a1e8d2091a5de21169d3c597e39107c37cbdd7d742d273b61fa7c"
+   "bytes": 27686,
+   "sha256": "a5fc0d8d157e358842363fb981ca49c10fcee191390795837c764d094762bf62"
   },
   "data/teams/leeds.md": {
-   "bytes": 27836,
-   "sha256": "fb73b7bd775b78e73cc6e322eeb7723f6f812757e1ed6af4a99a0ca13638935a"
+   "bytes": 26337,
+   "sha256": "c55f9e7fa3db57edefc015817ff6e93fe0311c618ffffd9ff8c41e3b2a6e1992"
   },
   "data/teams/liverpool.md": {
-   "bytes": 29002,
-   "sha256": "9256aef1e2414afbcd8d5b8adc6dce2ebe29ee21ad7c7a19ce78f330af0562c0"
+   "bytes": 27863,
+   "sha256": "a8a3a080f262d4f6c83a27c2952fc04cbfa74e5b46fc05ef1aa5998e248a5221"
   },
   "data/teams/man-city.md": {
-   "bytes": 27636,
-   "sha256": "d24688c59c0b2550097b5c9361a84b40a06e844f7c07d1a4c0a3f0f76448b240"
+   "bytes": 28717,
+   "sha256": "fdf7e0ac85a50771f7966aa549cb133c87df0001619a104c290503bbbd41048f"
   },
   "data/teams/man-united.md": {
-   "bytes": 33698,
-   "sha256": "258fb38ca5ce0c553348d358aafccc7f056a208ad7ec81382f428eac6793a5b1"
+   "bytes": 33199,
+   "sha256": "9b5f6145a6c0d92b7490ab58d711741323303f7eba6e9db6d1d86d55464b6729"
   },
   "data/teams/newcastle.md": {
-   "bytes": 26509,
-   "sha256": "2deec5be411b7e0a9754fbe876209d5060f1011c16a516c5606808ed0624facd"
+   "bytes": 27504,
+   "sha256": "1b71ca34c6595b48910e7c5f7007313895184b236ec751d1ee9c368af3ca4485"
   },
   "data/teams/nottm-forest.md": {
-   "bytes": 27260,
-   "sha256": "714d90453b0ea419ffd00176bd17065872f195aea3f19954933557a344fd35ee"
+   "bytes": 27568,
+   "sha256": "80bbe099723bb5372e5d07c62130243c4f23ad4daa1d4fd2e52af48b08490c94"
   },
   "data/teams/sunderland.md": {
-   "bytes": 28337,
-   "sha256": "48262cb4c60bee2ef63f9859ee633e69438770c05898e9b2589335dd537cfe13"
+   "bytes": 29090,
+   "sha256": "c50cd26408b70eeafa3c10a2e05f4102a375295bb28147ea9bd2709c2956ecb9"
   },
   "data/teams/tottenham.md": {
-   "bytes": 28032,
-   "sha256": "d2c6624c7aa9535b28282138e740a188fd01caaf94016d3e87bedd99976a4f93"
+   "bytes": 28954,
+   "sha256": "f9bf72a1912fb2c547cb31185b4a7df95f2b78eecc93b155c127d848798c042f"
   }
  },
- "updated_utc": "2026-12-08T10:35:44Z"
+ "updated_utc": "2026-12-15T09:43:09Z"
 }

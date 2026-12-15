@@ -1,10 +1,10 @@
 # Martin Dúbravka (Tottenham Hotspur) — data doc
-*Feeder-written (2026-12-08 07:42 UTC); do not edit. Narrative: `profiles/players/tottenham-dubravka.md`. Detailed rows keep the last 6 matches (FX-17).*
+*Feeder-written (2026-12-15 07:41 UTC); do not edit. Narrative: `profiles/players/tottenham-dubravka.md`. Detailed rows keep the last 6 matches (FX-17).*
 
 <!-- AUTO:START — machine-written from SofaScore + FPL; do not edit inside the markers -->
-## Data block (SofaScore, fetched 2026-12-08 07:42 UTC)
+## Data block (SofaScore, fetched 2026-12-15 07:41 UTC)
 **Martin Dúbravka** · Tottenham Hotspur · G · shirt 39 · 190 cm · Right foot · market value €0m · SofaScore: https://www.sofascore.com/football/player/martin-dubravka/42209
-**FPL:** £3.8 · 13.2% owned · status a · pens — corners #— FKs #— · price Δ -3.4% · net transfers -3,191 · GW1 0 pts/0' (BPS 0, DC 0, xGI 0) · GW2 0 pts/0' (BPS 0, DC 0, xGI 0) · GW3 0 pts/0' (BPS 0, DC 0, xGI 0) · GW4 0 pts/0' (BPS 0, DC 0, xGI 0) · GW5 0 pts/0' (BPS 0, DC 0, xGI 0) · GW6 0 pts/0' (BPS 0, DC 0, xGI 0) · GW7 0 pts/0' (BPS 0, DC 0, xGI 0) · GW8 0 pts/0' (BPS 0, DC 0, xGI 0) · GW9 0 pts/0' (BPS 0, DC 0, xGI 0) · GW10 0 pts/0' (BPS 0, DC 0, xGI 0) · GW11 0 pts/0' (BPS 0, DC 0, xGI 0) · GW12 0 pts/0' (BPS 0, DC 0, xGI 0) · GW13 0 pts/0' (BPS 0, DC 0, xGI 0) · GW14 0 pts/0' (BPS 0, DC 0, xGI 0)
+**FPL:** £3.8 · 13% owned · status a · pens — corners #— FKs #— · price Δ -13.6% · net transfers -7,637 · GW1 0 pts/0' (BPS 0, DC 0, xGI 0) · GW2 0 pts/0' (BPS 0, DC 0, xGI 0) · GW3 0 pts/0' (BPS 0, DC 0, xGI 0) · GW4 0 pts/0' (BPS 0, DC 0, xGI 0) · GW5 0 pts/0' (BPS 0, DC 0, xGI 0) · GW6 0 pts/0' (BPS 0, DC 0, xGI 0) · GW7 0 pts/0' (BPS 0, DC 0, xGI 0) · GW8 0 pts/0' (BPS 0, DC 0, xGI 0) · GW9 0 pts/0' (BPS 0, DC 0, xGI 0) · GW10 0 pts/0' (BPS 0, DC 0, xGI 0) · GW11 0 pts/0' (BPS 0, DC 0, xGI 0) · GW12 0 pts/0' (BPS 0, DC 0, xGI 0) · GW13 0 pts/0' (BPS 0, DC 0, xGI 0) · GW14 0 pts/0' (BPS 0, DC 0, xGI 0) · GW15 0 pts/0' (BPS 0, DC 0, xGI 0)
 **International:** Slovakia (61 caps) · NOT in latest announced squad [FRESH — squad changed since the last pull] · window ? (): 03-26 a Türkiye, 03-29 h Azerbaijan, 06-12 h San Marino, 06-15 a Loser Belgium-Germany · window so far: 0 min in 0 apps (13/11 Slovakia v Faroe Islands 2-2: not in matchday squad; 16/11 Kazakhstan v Slovakia 2-2: not in matchday squad) · fetched 2026-12-08. Note only — no Minutes-tier or score effect; surface in XI, sell and buy lines.
 **Goalkeeping (C10):** no season stats
 **Shot list (C15, Understat):** no shots recorded in GWs 1, 2, 3, 4, 5, 6, 7, 8
