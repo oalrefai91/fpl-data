@@ -1,6 +1,6 @@
 {
  "gw": 15,
- "generated_utc": "2026-12-16T16:42:29Z",
+ "generated_utc": "2026-12-16T23:45:49Z",
  "players": {
   "Matias Fernandez-Pardo (NEW)": {
    "match_id": "m_3jkanD",
@@ -29060,6 +29060,6 @@
   "m_3jkanD",
   "m_4XztkO"
  ],
- "late_tries": 1,
+ "late_tries": 2,
  "us_tries": 0
 }
