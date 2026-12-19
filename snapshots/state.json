@@ -2,9 +2,9 @@
  "source": "FPL bootstrap-static events (runner, every run)",
  "last_finished_gw": 15,
  "last_finished_flag_gw": 15,
- "current_gw": 15,
- "next_gw": 16,
- "next_deadline_utc": "2026-12-19T11:00:00Z",
+ "current_gw": 16,
+ "next_gw": 17,
+ "next_deadline_utc": "2026-12-26T11:00:00Z",
  "rule": "POST tasks: expected POST GW = last_finished_gw (finished + data_checked). If last_finished_flag_gw is higher, FPL has not checked the data yet \u2014 wait.",
  "club_last_match": {
   "ARS": {
@@ -23,14 +23,14 @@
    "opp": "EVE"
   },
   "BOU": {
-   "utc": "2026-12-13T14:00:00Z",
+   "utc": "2026-12-19T15:00:00Z",
    "comp": "PL",
-   "opp": "ARS"
+   "opp": "COV"
   },
   "BRE": {
-   "utc": "2026-12-12T15:00:00Z",
+   "utc": "2026-12-19T12:30:00Z",
    "comp": "PL",
-   "opp": "FUL"
+   "opp": "NEW"
   },
   "CHE": {
    "utc": "2026-12-12T17:30:00Z",
@@ -38,9 +38,9 @@
    "opp": "MCI"
   },
   "COV": {
-   "utc": "2026-12-13T16:30:00Z",
+   "utc": "2026-12-19T15:00:00Z",
    "comp": "PL",
-   "opp": "AVL"
+   "opp": "BOU"
   },
   "CRY": {
    "utc": "2026-12-13T19:00:00Z",
@@ -53,14 +53,14 @@
    "opp": "BHA"
   },
   "FUL": {
-   "utc": "2026-12-12T15:00:00Z",
+   "utc": "2026-12-19T15:00:00Z",
    "comp": "PL",
-   "opp": "BRE"
+   "opp": "LEE"
   },
   "HUL": {
-   "utc": "2026-12-14T20:00:00Z",
+   "utc": "2026-12-19T15:00:00Z",
    "comp": "PL",
-   "opp": "TOT"
+   "opp": "MCI"
   },
   "IPS": {
    "utc": "2026-12-12T15:00:00Z",
@@ -68,9 +68,9 @@
    "opp": "NEW"
   },
   "LEE": {
-   "utc": "2026-12-12T15:00:00Z",
+   "utc": "2026-12-19T15:00:00Z",
    "comp": "PL",
-   "opp": "LIV"
+   "opp": "FUL"
   },
   "LIV": {
    "utc": "2026-12-12T15:00:00Z",
@@ -78,9 +78,9 @@
    "opp": "LEE"
   },
   "MCI": {
-   "utc": "2026-12-12T17:30:00Z",
+   "utc": "2026-12-19T15:00:00Z",
    "comp": "PL",
-   "opp": "CHE"
+   "opp": "HUL"
   },
   "MUN": {
    "utc": "2026-12-13T19:00:00Z",
@@ -88,9 +88,9 @@
    "opp": "CRY"
   },
   "NEW": {
-   "utc": "2026-12-12T15:00:00Z",
+   "utc": "2026-12-19T12:30:00Z",
    "comp": "PL",
-   "opp": "IPS"
+   "opp": "BRE"
   },
   "NFO": {
    "utc": "2026-12-13T14:00:00Z",
