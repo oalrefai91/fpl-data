@@ -1,6 +1,6 @@
 {
  "gw": 15,
- "generated_utc": "2026-12-20T11:39:27Z",
+ "generated_utc": "2026-12-20T16:50:45Z",
  "players": {
   "Matias Fernandez-Pardo (NEW)": {
    "match_id": "m_3jkanD",
@@ -26827,27 +26827,30 @@
    "take_ons": 1,
    "take_ons_won": 0
   },
-  "Mateta (CRY)": {
-   "match_id": "m_19lbOW",
-   "name": "Jean-Philippe Mateta",
-   "match_score": 3,
-   "min": 96,
-   "sca": 0,
-   "gca": 0,
-   "sca_breakdown": {},
+  "N.Jackson (AVL)": {
+   "match_id": "m_3IC4zT",
+   "name": "Nicolas Jackson",
+   "match_score": 2,
+   "min": 93,
+   "sca": 2,
+   "gca": 1,
+   "sca_breakdown": {
+    "pass_live": 1,
+    "shot": 1
+   },
    "chances_created": 0,
    "xag": 0,
-   "xg_chain": 1.7641,
-   "xg_buildup": 0.1519,
-   "xt_off": 1.1333,
-   "xt_def": -0.0029,
-   "prog_passes": 0,
+   "xg_chain": 2.9634,
+   "xg_buildup": 1.8859,
+   "xt_off": 1.6374,
+   "xt_def": -0.0047,
+   "prog_passes": 1,
    "passes_into_box": 0,
    "key_passes": 0,
-   "prog_carries": 1,
+   "prog_carries": 2,
    "carries_into_box": 0,
    "take_ons": 2,
-   "take_ons_won": 0
+   "take_ons_won": 1
   },
   "Muharemović (LEE)": {
    "match_id": "m_2VR7KU",
@@ -29105,6 +29108,6 @@
   "m_3jkanD",
   "m_4XztkO"
  ],
- "late_tries": 11,
+ "late_tries": 12,
  "us_tries": 0
 }
