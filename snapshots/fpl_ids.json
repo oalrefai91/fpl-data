@@ -6145,5 +6145,32 @@
 "second_name": "Armer",
 "team": "MUN",
 "pos": 2
+},
+{
+"id": 684,
+"code": 606713,
+"web_name": "Munro",
+"first_name": "Reece",
+"second_name": "Munro",
+"team": "MUN",
+"pos": 2
+},
+{
+"id": 685,
+"code": 570929,
+"web_name": "Whittaker",
+"first_name": "Jack",
+"second_name": "Whittaker",
+"team": "SUN",
+"pos": 3
+},
+{
+"id": 686,
+"code": 697694,
+"web_name": "Benetton",
+"first_name": "Lucca",
+"second_name": "Benetton",
+"team": "CRY",
+"pos": 1
 }
 ]
