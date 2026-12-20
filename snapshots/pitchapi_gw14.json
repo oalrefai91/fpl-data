@@ -1,8 +1,8 @@
 {
  "gw": 14,
- "generated_utc": "2026-12-19T20:53:46Z",
+ "generated_utc": "2026-12-20T11:39:41Z",
  "players": {
-  "Estevao (CHE)": {
+  "Estêvão (CHE)": {
    "match_id": "m_2nz4Kg",
    "team": "CHE",
    "min": 13,
@@ -25,7 +25,7 @@
    "raw": {
     "player": {
      "id": "p_0noAr9",
-     "name": "Estevao",
+     "name": "Estêvão",
      "shirt_number": 41
     },
     "team_id": "t_4R934X",
@@ -27361,30 +27361,6 @@
    "take_ons": 3,
    "take_ons_won": 1
   },
-  "N.Jackson (AVL)": {
-   "match_id": "m_0SwdA8",
-   "name": "Nicolas Jackson",
-   "match_score": 2,
-   "min": 59,
-   "sca": 2,
-   "gca": 0,
-   "sca_breakdown": {
-    "pass_live": 2
-   },
-   "chances_created": 1,
-   "xag": null,
-   "xg_chain": null,
-   "xg_buildup": null,
-   "xt_off": -0.0538,
-   "xt_def": -0.0043,
-   "prog_passes": 0,
-   "passes_into_box": 0,
-   "key_passes": 1,
-   "prog_carries": 0,
-   "carries_into_box": 0,
-   "take_ons": 0,
-   "take_ons_won": 0
-  },
   "Mateta (CRY)": {
    "match_id": "m_0SwdA8",
    "name": "Jean-Philippe Mateta",
@@ -29619,6 +29595,6 @@
   "m_2fT1u0",
   "m_2nz4Kg"
  ],
- "late_tries": 19,
+ "late_tries": 20,
  "us_tries": 0
 }
