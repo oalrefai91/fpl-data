@@ -1,6 +1,6 @@
 {
  "gw": 15,
- "generated_utc": "2026-12-20T21:06:15Z",
+ "generated_utc": "2026-12-21T14:15:46Z",
  "players": {
   "Keane Lewis-Potter (BRE)": {
    "match_id": "m_4XztkO",
@@ -26923,31 +26923,6 @@
    "take_ons": 3,
    "take_ons_won": 1
   },
-  "Gakpo (LIV)": {
-   "match_id": "m_2VR7KU",
-   "name": "Cody Gakpo",
-   "match_score": 2,
-   "min": 93,
-   "sca": 6,
-   "gca": 0,
-   "sca_breakdown": {
-    "pass_live": 5,
-    "take_on": 1
-   },
-   "chances_created": 3,
-   "xag": null,
-   "xg_chain": null,
-   "xg_buildup": null,
-   "xt_off": 0.0041,
-   "xt_def": 0.0102,
-   "prog_passes": 2,
-   "passes_into_box": 1,
-   "key_passes": 3,
-   "prog_carries": 5,
-   "carries_into_box": 5,
-   "take_ons": 2,
-   "take_ons_won": 1
-  },
   "Szoboszlai (LIV)": {
    "match_id": "m_2VR7KU",
    "name": "Dominik Szoboszlai",
@@ -29131,6 +29106,6 @@
   "m_3jkanD",
   "m_4XztkO"
  ],
- "late_tries": 13,
+ "late_tries": 14,
  "us_tries": 0
 }
