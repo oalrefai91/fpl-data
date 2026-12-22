@@ -1,6 +1,6 @@
 {
  "gw": 15,
- "generated_utc": "2026-12-22T00:03:52Z",
+ "generated_utc": "2026-12-22T13:30:13Z",
  "players": {
   "Keane Lewis-Potter (BRE)": {
    "match_id": "m_4XztkO",
@@ -26781,6 +26781,31 @@
    "take_ons": 0,
    "take_ons_won": 0
   },
+  "Alysson (AVL)": {
+   "match_id": "m_3IC4zT",
+   "name": "Alysson Edward",
+   "match_score": 2,
+   "min": 19,
+   "sca": 2,
+   "gca": 2,
+   "sca_breakdown": {
+    "take_on": 1,
+    "defensive": 1
+   },
+   "chances_created": 0,
+   "xag": 0,
+   "xg_chain": 0.5774,
+   "xg_buildup": 0.5774,
+   "xt_off": 1.8708,
+   "xt_def": -0.0018,
+   "prog_passes": 0,
+   "passes_into_box": 0,
+   "key_passes": 0,
+   "prog_carries": 2,
+   "carries_into_box": 2,
+   "take_ons": 3,
+   "take_ons_won": 2
+  },
   "Hill (BOU)": {
    "match_id": "m_1f2vOY",
    "name": "James Hill",
@@ -29133,6 +29158,6 @@
   "m_3jkanD",
   "m_4XztkO"
  ],
- "late_tries": 15,
+ "late_tries": 16,
  "us_tries": 0
 }
