@@ -1,6 +1,6 @@
 {
  "gw": 16,
- "generated_utc": "2026-12-22T13:30:50Z",
+ "generated_utc": "2026-12-22T22:44:54Z",
  "players": {
   "Harvey Barnes (NEW)": {
    "match_id": "m_19J23x",
@@ -27508,30 +27508,6 @@
    "take_ons": 1,
    "take_ons_won": 1
   },
-  "Hill (BOU)": {
-   "match_id": "m_1FZZzd",
-   "name": "James Hill",
-   "match_score": 2,
-   "min": 95,
-   "sca": 2,
-   "gca": 1,
-   "sca_breakdown": {
-    "pass_live": 2
-   },
-   "chances_created": 1,
-   "xag": 0.4874,
-   "xg_chain": 1.0207,
-   "xg_buildup": 1.0207,
-   "xt_off": 0.152,
-   "xt_def": 0.0417,
-   "prog_passes": 4,
-   "passes_into_box": 2,
-   "key_passes": 1,
-   "prog_carries": 0,
-   "carries_into_box": 0,
-   "take_ons": 0,
-   "take_ons_won": 0
-  },
   "O.Dango (BRE)": {
    "match_id": "m_19J23x",
    "name": "Dango Ouattara",
@@ -27704,6 +27680,31 @@
    "prog_carries": 1,
    "carries_into_box": 2,
    "take_ons": 2,
+   "take_ons_won": 1
+  },
+  "B.Fernandes (MUN)": {
+   "match_id": "m_16T36B",
+   "name": "Bruno Fernandes",
+   "match_score": 2,
+   "min": 94,
+   "sca": 6,
+   "gca": 1,
+   "sca_breakdown": {
+    "pass_live": 4,
+    "pass_dead": 2
+   },
+   "chances_created": 3,
+   "xag": 0.2678,
+   "xg_chain": 2.2653,
+   "xg_buildup": 1.3649,
+   "xt_off": 0.948,
+   "xt_def": -0.0262,
+   "prog_passes": 8,
+   "passes_into_box": 8,
+   "key_passes": 3,
+   "prog_carries": 2,
+   "carries_into_box": 0,
+   "take_ons": 1,
    "take_ons_won": 1
   },
   "Hall (NEW)": {
@@ -29834,5 +29835,7 @@
    }
   }
  },
- "late_missing": []
+ "late_missing": [],
+ "late_tries": 1,
+ "us_tries": 0
 }
