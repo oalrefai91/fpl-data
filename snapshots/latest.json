@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-25T13:04:30Z",
+ "generated_utc": "2026-12-25T22:29:37Z",
  "mode": "live",
  "readiness": {
   "verdict": "HOLD",
@@ -53,8 +53,8 @@
    }
   ],
   "freshness": {
-   "snapshot_generated_utc": "2026-12-25T13:04:30Z",
-   "hours_to_deadline": 21.9,
+   "snapshot_generated_utc": "2026-12-25T22:29:37Z",
+   "hours_to_deadline": 12.5,
    "cohort_data_gw": 16,
    "cohort_note": "EO/captaincy figures are GW16 actuals used as the GW17 BASELINE (decided 5 Sep 2026; not a question); eo_top10k_projected = transfer-flow projection",
    "in_pre_window": true
@@ -1564,101 +1564,101 @@
    {
     "fixture": "AVL v LEE",
     "kickoff": "2026-12-26T12:30:00Z",
-    "temp_c": 11.9,
-    "precip_prob": 10,
+    "temp_c": 12.0,
+    "precip_prob": 16,
     "precip_mm": 0.0,
-    "wind_kmh": 24.1,
-    "gust_kmh": 50.0,
+    "wind_kmh": 26.6,
+    "gust_kmh": 54.7,
     "flag": "WINDY"
    },
    {
     "fixture": "EVE v SUN",
     "kickoff": "2026-12-26T15:00:00Z",
-    "temp_c": 7.4,
+    "temp_c": 7.1,
     "precip_prob": 100,
-    "precip_mm": 0.5,
-    "wind_kmh": 19.4,
-    "gust_kmh": 36.0,
+    "precip_mm": 1.5,
+    "wind_kmh": 22.0,
+    "gust_kmh": 40.7,
     "flag": "WET"
    },
    {
     "fixture": "FUL v BHA",
     "kickoff": "2026-12-26T15:00:00Z",
     "temp_c": 12.4,
-    "precip_prob": 16,
+    "precip_prob": 20,
     "precip_mm": 0.0,
-    "wind_kmh": 28.4,
-    "gust_kmh": 58.7,
+    "wind_kmh": 26.6,
+    "gust_kmh": 54.4,
     "flag": "WINDY"
    },
    {
     "fixture": "IPS v BRE",
     "kickoff": "2026-12-26T15:00:00Z",
-    "temp_c": 12.0,
+    "temp_c": 12.5,
     "precip_prob": 0,
     "precip_mm": 0.0,
-    "wind_kmh": 30.2,
-    "gust_kmh": 60.5,
+    "wind_kmh": 29.9,
+    "gust_kmh": 59.4,
     "flag": "WINDY"
    },
    {
     "fixture": "TOT v BOU",
     "kickoff": "2026-12-26T15:00:00Z",
-    "temp_c": 12.6,
-    "precip_prob": 6,
-    "precip_mm": 0.0,
-    "wind_kmh": 27.4,
-    "gust_kmh": 56.2,
+    "temp_c": 12.4,
+    "precip_prob": 10,
+    "precip_mm": 0.1,
+    "wind_kmh": 25.9,
+    "gust_kmh": 53.3,
     "flag": "WINDY"
    },
    {
     "fixture": "HUL v LIV",
     "kickoff": "2026-12-26T17:30:00Z",
-    "temp_c": 7.1,
+    "temp_c": 6.6,
     "precip_prob": 100,
-    "precip_mm": 0.2,
-    "wind_kmh": 21.2,
-    "gust_kmh": 42.5,
+    "precip_mm": 0.0,
+    "wind_kmh": 19.1,
+    "gust_kmh": 38.9,
     "flag": "WET"
    },
    {
     "fixture": "NEW v MCI",
     "kickoff": "2026-12-26T20:00:00Z",
-    "temp_c": 4.3,
-    "precip_prob": 9,
-    "precip_mm": 0.1,
-    "wind_kmh": 22.0,
-    "gust_kmh": 43.9,
+    "temp_c": 5.3,
+    "precip_prob": 2,
+    "precip_mm": 0.0,
+    "wind_kmh": 22.3,
+    "gust_kmh": 45.0,
     "flag": ""
    },
    {
     "fixture": "COV v CHE",
     "kickoff": "2026-12-27T14:00:00Z",
-    "temp_c": 7.0,
+    "temp_c": 8.2,
     "precip_prob": 0,
     "precip_mm": 0.0,
-    "wind_kmh": 15.5,
-    "gust_kmh": 28.8,
+    "wind_kmh": 16.2,
+    "gust_kmh": 31.0,
     "flag": ""
    },
    {
     "fixture": "MUN v NFO",
     "kickoff": "2026-12-27T16:30:00Z",
-    "temp_c": 8.7,
-    "precip_prob": 70,
-    "precip_mm": 0.6,
-    "wind_kmh": 16.2,
-    "gust_kmh": 32.4,
+    "temp_c": 10.0,
+    "precip_prob": 64,
+    "precip_mm": 0.2,
+    "wind_kmh": 20.2,
+    "gust_kmh": 41.8,
     "flag": "WET"
    },
    {
     "fixture": "CRY v ARS",
     "kickoff": "2026-12-27T19:00:00Z",
-    "temp_c": 7.2,
+    "temp_c": 9.9,
     "precip_prob": 0,
     "precip_mm": 0.0,
-    "wind_kmh": 15.5,
-    "gust_kmh": 31.0,
+    "wind_kmh": 20.5,
+    "gust_kmh": 42.5,
     "flag": ""
    }
   ],
@@ -7092,30 +7092,30 @@
    "chance_next": null,
    "news": "",
    "news_added": null,
-   "selected_by": 28.8,
-   "price_change_percent": 10.9,
-   "price_change_hourly": 755,
+   "selected_by": 28.9,
+   "price_change_percent": 13.6,
+   "price_change_hourly": 930,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "13.5",
+     "projected_percent": "14.1",
      "likelihood": 1
     },
     {
      "offset": 1,
-     "projected_percent": "19.0",
-     "likelihood": 1
+     "projected_percent": "20.9",
+     "likelihood": 2
     },
     {
      "offset": 2,
-     "projected_percent": "24.5",
+     "projected_percent": "27.7",
      "likelihood": 2
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 105783,
-   "transfers_out_event": 24094,
-   "net_transfers_event": 81689,
+   "transfers_in_event": 120112,
+   "transfers_out_event": 28082,
+   "net_transfers_event": 92030,
    "form": "6.2",
    "total_points": 90,
    "event_points": 8,
@@ -7133,8 +7133,8 @@
    "cap_top10k": 0.0,
    "cap_myband": 0.1,
    "cap_overall": 0.08,
-   "eo_top10k_projected": 46.12,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net +81,689 / owners 3,305,084)",
+   "eo_top10k_projected": 46.26,
+   "eo_projection_basis": "GW16 top10k EO x (1 + net +92,030 / owners 3,317,250)",
    "last_gw": {
     "pts": 8,
     "min": 90,
@@ -7407,13 +7407,13 @@
    "chance_next": null,
    "news": "",
    "news_added": null,
-   "selected_by": 3.0,
-   "price_change_percent": 38.2,
-   "price_change_hourly": 42,
+   "selected_by": 3.1,
+   "price_change_percent": 38.6,
+   "price_change_hourly": 36,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "38.6",
+     "projected_percent": "38.7",
      "likelihood": 2
     },
     {
@@ -7423,14 +7423,14 @@
     },
     {
      "offset": 2,
-     "projected_percent": "40.2",
+     "projected_percent": "40.1",
      "likelihood": 3
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 11627,
-   "transfers_out_event": 7399,
-   "net_transfers_event": 4228,
+   "transfers_in_event": 13216,
+   "transfers_out_event": 8566,
+   "net_transfers_event": 4650,
    "form": "4.6",
    "total_points": 49,
    "event_points": 1,
@@ -7449,7 +7449,7 @@
    "cap_myband": 0.0,
    "cap_overall": 0.0,
    "eo_top10k_projected": 0.14,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net +4,228 / owners 344,279)",
+   "eo_projection_basis": "GW16 top10k EO x (1 + net +4,650 / owners 355,829)",
    "last_gw": {
     "pts": 1,
     "min": 90,
@@ -7723,29 +7723,29 @@
    "news": "",
    "news_added": "2026-11-28T16:30:05.673310Z",
    "selected_by": 12.3,
-   "price_change_percent": 57.4,
-   "price_change_hourly": 128,
+   "price_change_percent": 58.8,
+   "price_change_hourly": 198,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "58.5",
+     "projected_percent": "59.0",
      "likelihood": 3
     },
     {
      "offset": 1,
-     "projected_percent": "61.1",
+     "projected_percent": "63.0",
      "likelihood": 3
     },
     {
      "offset": 2,
-     "projected_percent": "63.6",
+     "projected_percent": "66.9",
      "likelihood": 3
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 44858,
-   "transfers_out_event": 18294,
-   "net_transfers_event": 26564,
+   "transfers_in_event": 50176,
+   "transfers_out_event": 21935,
+   "net_transfers_event": 28241,
    "form": "4.0",
    "total_points": 82,
    "event_points": 7,
@@ -7763,8 +7763,8 @@
    "cap_top10k": 0.0,
    "cap_myband": 0.0,
    "cap_overall": 0.02,
-   "eo_top10k_projected": 2.86,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net +26,564 / owners 1,411,546)",
+   "eo_top10k_projected": 2.87,
+   "eo_projection_basis": "GW16 top10k EO x (1 + net +28,241 / owners 1,411,840)",
    "last_gw": {
     "pts": 7,
     "min": 90,
@@ -8037,30 +8037,30 @@
    "chance_next": null,
    "news": "",
    "news_added": null,
-   "selected_by": 55.4,
-   "price_change_percent": 32.0,
-   "price_change_hourly": 1114,
+   "selected_by": 55.6,
+   "price_change_percent": 36.1,
+   "price_change_hourly": 1563,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "35.8",
+     "projected_percent": "36.9",
      "likelihood": 2
     },
     {
      "offset": 1,
-     "projected_percent": "44.0",
+     "projected_percent": "48.4",
      "likelihood": 3
     },
     {
      "offset": 2,
-     "projected_percent": "52.1",
+     "projected_percent": "59.9",
      "likelihood": 3
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 138503,
-   "transfers_out_event": 10880,
-   "net_transfers_event": 127623,
+   "transfers_in_event": 156140,
+   "transfers_out_event": 12261,
+   "net_transfers_event": 143879,
    "form": "5.8",
    "total_points": 105,
    "event_points": 14,
@@ -8085,8 +8085,8 @@
    "cap_top10k": 3.42,
    "cap_myband": 4.3,
    "cap_overall": 1.58,
-   "eo_top10k_projected": 85.14,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net +127,623 / owners 6,357,697)",
+   "eo_top10k_projected": 85.34,
+   "eo_projection_basis": "GW16 top10k EO x (1 + net +143,879 / owners 6,381,976)",
    "last_gw": {
     "pts": 14,
     "min": 86,
@@ -8359,30 +8359,30 @@
    "chance_next": null,
    "news": "",
    "news_added": null,
-   "selected_by": 20.1,
-   "price_change_percent": 12.3,
-   "price_change_hourly": 871,
+   "selected_by": 20.2,
+   "price_change_percent": 15.6,
+   "price_change_hourly": 1424,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "15.3",
+     "projected_percent": "16.3",
      "likelihood": 1
     },
     {
      "offset": 1,
-     "projected_percent": "21.7",
+     "projected_percent": "26.8",
      "likelihood": 2
     },
     {
      "offset": 2,
-     "projected_percent": "28.0",
+     "projected_percent": "37.3",
      "likelihood": 2
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 142339,
-   "transfers_out_event": 53089,
-   "net_transfers_event": 89250,
+   "transfers_in_event": 162523,
+   "transfers_out_event": 61067,
+   "net_transfers_event": 101456,
    "form": "4.4",
    "total_points": 77,
    "event_points": 2,
@@ -8400,8 +8400,8 @@
    "cap_top10k": 0.31,
    "cap_myband": 0.9,
    "cap_overall": 1.07,
-   "eo_top10k_projected": 19.03,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net +89,250 / owners 2,306,673)",
+   "eo_top10k_projected": 19.12,
+   "eo_projection_basis": "GW16 top10k EO x (1 + net +101,456 / owners 2,318,631)",
    "last_gw": {
     "pts": 2,
     "min": 82,
@@ -8674,30 +8674,30 @@
    "chance_next": null,
    "news": "",
    "news_added": null,
-   "selected_by": 42.4,
-   "price_change_percent": 72.2,
-   "price_change_hourly": 1007,
+   "selected_by": 42.5,
+   "price_change_percent": 82.5,
+   "price_change_hourly": 1853,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "81.5",
+     "projected_percent": "85.1",
      "likelihood": 3
     },
     {
      "offset": 1,
-     "projected_percent": "101.4",
+     "projected_percent": "122.0",
      "likelihood": 5
     },
     {
      "offset": 2,
-     "projected_percent": "121.4",
+     "projected_percent": "159.0",
      "likelihood": 5
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 132012,
-   "transfers_out_event": 83774,
-   "net_transfers_event": 48238,
+   "transfers_in_event": 155847,
+   "transfers_out_event": 94127,
+   "net_transfers_event": 61720,
    "form": "3.8",
    "total_points": 76,
    "event_points": 2,
@@ -8715,8 +8715,8 @@
    "cap_top10k": 0.08,
    "cap_myband": 0.3,
    "cap_overall": 0.97,
-   "eo_top10k_projected": 56.04,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net +48,238 / owners 4,865,819)",
+   "eo_top10k_projected": 56.19,
+   "eo_projection_basis": "GW16 top10k EO x (1 + net +61,720 / owners 4,878,309)",
    "last_gw": {
     "pts": 2,
     "min": 90,
@@ -8990,29 +8990,29 @@
    "news": "",
    "news_added": null,
    "selected_by": 49.9,
-   "price_change_percent": 50.5,
-   "price_change_hourly": 533,
+   "price_change_percent": 55.9,
+   "price_change_hourly": 620,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "55.4",
+     "projected_percent": "56.8",
      "likelihood": 3
     },
     {
      "offset": 1,
-     "projected_percent": "66.0",
+     "projected_percent": "69.1",
      "likelihood": 3
     },
     {
      "offset": 2,
-     "projected_percent": "76.5",
+     "projected_percent": "81.5",
      "likelihood": 3
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 85515,
-   "transfers_out_event": 34510,
-   "net_transfers_event": 51005,
+   "transfers_in_event": 96968,
+   "transfers_out_event": 39598,
+   "net_transfers_event": 57370,
    "form": "5.2",
    "total_points": 100,
    "event_points": 8,
@@ -9037,8 +9037,8 @@
    "cap_top10k": 1.19,
    "cap_myband": 3.4,
    "cap_overall": 2.68,
-   "eo_top10k_projected": 92.64,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net +51,005 / owners 5,726,518)",
+   "eo_top10k_projected": 92.74,
+   "eo_projection_basis": "GW16 top10k EO x (1 + net +57,370 / owners 5,727,709)",
    "last_gw": {
     "pts": 8,
     "min": 90,
@@ -9312,12 +9312,12 @@
    "news": "",
    "news_added": "2026-09-21T13:00:09.022726Z",
    "selected_by": 16.8,
-   "price_change_percent": -18.1,
-   "price_change_hourly": -147,
+   "price_change_percent": -18.9,
+   "price_change_hourly": -138,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "-18.9",
+     "projected_percent": "-19.0",
      "likelihood": -1
     },
     {
@@ -9327,14 +9327,14 @@
     },
     {
      "offset": 2,
-     "projected_percent": "-22.6",
+     "projected_percent": "-22.4",
      "likelihood": -2
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 38725,
-   "transfers_out_event": 53784,
-   "net_transfers_event": -15059,
+   "transfers_in_event": 44265,
+   "transfers_out_event": 61370,
+   "net_transfers_event": -17105,
    "form": "3.4",
    "total_points": 66,
    "event_points": 1,
@@ -9352,8 +9352,8 @@
    "cap_top10k": 0.03,
    "cap_myband": 0.5,
    "cap_overall": 1.26,
-   "eo_top10k_projected": 15.62,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net -15,059 / owners 1,927,966)",
+   "eo_top10k_projected": 15.6,
+   "eo_projection_basis": "GW16 top10k EO x (1 + net -17,105 / owners 1,928,367)",
    "last_gw": {
     "pts": 1,
     "min": 28,
@@ -9626,30 +9626,30 @@
    "chance_next": null,
    "news": "",
    "news_added": null,
-   "selected_by": 33.3,
-   "price_change_percent": -32.7,
-   "price_change_hourly": -5294,
+   "selected_by": 32.5,
+   "price_change_percent": -43.4,
+   "price_change_hourly": -8741,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "-41.6",
+     "projected_percent": "-45.7",
      "likelihood": -3
     },
     {
      "offset": 1,
-     "projected_percent": "-60.8",
+     "projected_percent": "-78.3",
      "likelihood": -3
     },
     {
      "offset": 2,
-     "projected_percent": "-79.9",
-     "likelihood": -3
+     "projected_percent": "-110.9",
+     "likelihood": -5
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 21803,
-   "transfers_out_event": 450090,
-   "net_transfers_event": -428287,
+   "transfers_in_event": 23710,
+   "transfers_out_event": 523676,
+   "net_transfers_event": -499966,
    "form": "3.6",
    "total_points": 84,
    "event_points": 3,
@@ -9674,8 +9674,8 @@
    "cap_top10k": 1.03,
    "cap_myband": 2.5,
    "cap_overall": 1.15,
-   "eo_top10k_projected": 67.71,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net -428,287 / owners 3,821,504)",
+   "eo_top10k_projected": 66.04,
+   "eo_projection_basis": "GW16 top10k EO x (1 + net -499,966 / owners 3,730,471)",
    "last_gw": {
     "pts": 3,
     "min": 80,
@@ -9948,30 +9948,30 @@
    "chance_next": 100,
    "news": "",
    "news_added": "2026-12-17T15:30:05.764040Z",
-   "selected_by": 29.5,
-   "price_change_percent": 55.8,
-   "price_change_hourly": 2513,
+   "selected_by": 29.7,
+   "price_change_percent": 64.8,
+   "price_change_hourly": 3302,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "64.4",
+     "projected_percent": "66.5",
      "likelihood": 3
     },
     {
      "offset": 1,
-     "projected_percent": "82.7",
+     "projected_percent": "90.8",
      "likelihood": 3
     },
     {
      "offset": 2,
-     "projected_percent": "101.1",
+     "projected_percent": "115.1",
      "likelihood": 5
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 434911,
-   "transfers_out_event": 46529,
-   "net_transfers_event": 388382,
+   "transfers_in_event": 476640,
+   "transfers_out_event": 56581,
+   "net_transfers_event": 420059,
    "form": "7.0",
    "total_points": 83,
    "event_points": 11,
@@ -9989,8 +9989,8 @@
    "cap_top10k": 0.22,
    "cap_myband": 0.9,
    "cap_overall": 1.2,
-   "eo_top10k_projected": 69.22,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net +388,382 / owners 3,385,416)",
+   "eo_top10k_projected": 69.75,
+   "eo_projection_basis": "GW16 top10k EO x (1 + net +420,059 / owners 3,409,077)",
    "last_gw": {
     "pts": 11,
     "min": 90,
@@ -10263,30 +10263,30 @@
    "chance_next": 100,
    "news": "",
    "news_added": "2026-10-19T13:00:10.543876Z",
-   "selected_by": 78.8,
-   "price_change_percent": 8.1,
-   "price_change_hourly": 12,
+   "selected_by": 78.7,
+   "price_change_percent": 8.0,
+   "price_change_hourly": 8,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "8.1",
+     "projected_percent": "8.0",
      "likelihood": 1
     },
     {
      "offset": 1,
-     "projected_percent": "8.2",
+     "projected_percent": "8.1",
      "likelihood": 1
     },
     {
      "offset": 2,
-     "projected_percent": "8.3",
+     "projected_percent": "8.2",
      "likelihood": 1
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 67828,
-   "transfers_out_event": 24673,
-   "net_transfers_event": 43155,
+   "transfers_in_event": 73655,
+   "transfers_out_event": 30658,
+   "net_transfers_event": 42997,
    "form": "8.4",
    "total_points": 114,
    "event_points": 13,
@@ -10305,7 +10305,7 @@
    "cap_myband": 73.9,
    "cap_overall": 57.69,
    "eo_top10k_projected": 195.94,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net +43,155 / owners 9,043,079)",
+   "eo_projection_basis": "GW16 top10k EO x (1 + net +42,997 / owners 9,033,481)",
    "last_gw": {
     "pts": 13,
     "min": 90,
@@ -10579,12 +10579,12 @@
    "news": "",
    "news_added": null,
    "selected_by": 11.3,
-   "price_change_percent": 75.7,
-   "price_change_hourly": 132,
+   "price_change_percent": 77.2,
+   "price_change_hourly": 109,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "76.9",
+     "projected_percent": "77.4",
      "likelihood": 3
     },
     {
@@ -10594,14 +10594,14 @@
     },
     {
      "offset": 2,
-     "projected_percent": "82.1",
+     "projected_percent": "81.7",
      "likelihood": 3
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 61632,
-   "transfers_out_event": 19981,
-   "net_transfers_event": 41651,
+   "transfers_in_event": 67880,
+   "transfers_out_event": 23715,
+   "net_transfers_event": 44165,
    "form": "5.4",
    "total_points": 83,
    "event_points": 6,
@@ -10619,8 +10619,8 @@
    "cap_top10k": 0.0,
    "cap_myband": 0.0,
    "cap_overall": 0.05,
-   "eo_top10k_projected": 11.76,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net +41,651 / owners 1,296,786)",
+   "eo_top10k_projected": 11.78,
+   "eo_projection_basis": "GW16 top10k EO x (1 + net +44,165 / owners 1,297,056)",
    "last_gw": {
     "pts": 6,
     "min": 90,
@@ -10893,30 +10893,30 @@
    "chance_next": 100,
    "news": "",
    "news_added": "2026-10-06T00:30:10.323830Z",
-   "selected_by": 9.1,
-   "price_change_percent": 17.0,
-   "price_change_hourly": 1072,
+   "selected_by": 9.3,
+   "price_change_percent": 21.2,
+   "price_change_hourly": 1783,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "20.7",
+     "projected_percent": "22.1",
      "likelihood": 2
     },
     {
      "offset": 1,
-     "projected_percent": "28.5",
+     "projected_percent": "35.2",
      "likelihood": 2
     },
     {
      "offset": 2,
-     "projected_percent": "36.3",
-     "likelihood": 2
+     "projected_percent": "48.3",
+     "likelihood": 3
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 93019,
-   "transfers_out_event": 13764,
-   "net_transfers_event": 79255,
+   "transfers_in_event": 113779,
+   "transfers_out_event": 15874,
+   "net_transfers_event": 97905,
    "form": "4.0",
    "total_points": 70,
    "event_points": 3,
@@ -10934,8 +10934,8 @@
    "cap_top10k": 0.0,
    "cap_myband": 0.0,
    "cap_overall": 0.02,
-   "eo_top10k_projected": 16.62,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net +79,255 / owners 1,044,314)",
+   "eo_top10k_projected": 16.87,
+   "eo_projection_basis": "GW16 top10k EO x (1 + net +97,905 / owners 1,067,488)",
    "last_gw": {
     "pts": 3,
     "min": 90,
@@ -11208,30 +11208,30 @@
    "chance_next": 100,
    "news": "",
    "news_added": "2026-12-12T14:30:05.953302Z",
-   "selected_by": 6.9,
-   "price_change_percent": 48.0,
-   "price_change_hourly": 1083,
+   "selected_by": 7.1,
+   "price_change_percent": 59.5,
+   "price_change_hourly": 1940,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "58.0",
+     "projected_percent": "62.2",
      "likelihood": 3
     },
     {
      "offset": 1,
-     "projected_percent": "79.5",
-     "likelihood": 3
+     "projected_percent": "100.8",
+     "likelihood": 5
     },
     {
      "offset": 2,
-     "projected_percent": "100.9",
+     "projected_percent": "139.5",
      "likelihood": 5
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 97617,
-   "transfers_out_event": 13547,
-   "net_transfers_event": 84070,
+   "transfers_in_event": 117054,
+   "transfers_out_event": 15749,
+   "net_transfers_event": 101305,
    "form": "4.0",
    "total_points": 68,
    "event_points": 2,
@@ -11249,8 +11249,8 @@
    "cap_top10k": 0.0,
    "cap_myband": 0.0,
    "cap_overall": 0.0,
-   "eo_top10k_projected": 2.07,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net +84,070 / owners 791,843)",
+   "eo_top10k_projected": 2.1,
+   "eo_projection_basis": "GW16 top10k EO x (1 + net +101,305 / owners 814,964)",
    "last_gw": {
     "pts": 2,
     "min": 90,
@@ -11523,30 +11523,30 @@
    "chance_next": 100,
    "news": "",
    "news_added": "2026-11-08T14:30:09.097484Z",
-   "selected_by": 10.7,
-   "price_change_percent": 30.3,
-   "price_change_hourly": 3784,
+   "selected_by": 11.3,
+   "price_change_percent": 45.4,
+   "price_change_hourly": 7247,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "43.1",
+     "projected_percent": "49.1",
      "likelihood": 3
     },
     {
      "offset": 1,
-     "projected_percent": "70.8",
-     "likelihood": 3
+     "projected_percent": "102.4",
+     "likelihood": 5
     },
     {
      "offset": 2,
-     "projected_percent": "98.4",
-     "likelihood": 4
+     "projected_percent": "155.7",
+     "likelihood": 5
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 279048,
-   "transfers_out_event": 13772,
-   "net_transfers_event": 265276,
+   "transfers_in_event": 338132,
+   "transfers_out_event": 15883,
+   "net_transfers_event": 322249,
    "form": "3.2",
    "total_points": 46,
    "event_points": 5,
@@ -11571,8 +11571,8 @@
    "cap_top10k": 0.03,
    "cap_myband": 0.0,
    "cap_overall": 0.91,
-   "eo_top10k_projected": 11.18,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net +265,276 / owners 1,227,930)",
+   "eo_top10k_projected": 11.47,
+   "eo_projection_basis": "GW16 top10k EO x (1 + net +322,249 / owners 1,297,056)",
    "last_gw": {
     "pts": 5,
     "min": 80,
@@ -11847,30 +11847,30 @@
    "chance_next": 100,
    "news": "",
    "news_added": "2026-10-24T18:30:08.735545Z",
-   "selected_by": 37.7,
-   "price_change_percent": -13.2,
-   "price_change_hourly": -2035,
+   "selected_by": 37.3,
+   "price_change_percent": -16.7,
+   "price_change_hourly": -3370,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "-16.2",
+     "projected_percent": "-17.5",
      "likelihood": -1
     },
     {
      "offset": 1,
-     "projected_percent": "-22.7",
+     "projected_percent": "-28.5",
      "likelihood": -2
     },
     {
      "offset": 2,
-     "projected_percent": "-29.2",
+     "projected_percent": "-39.4",
      "likelihood": -2
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 21540,
-   "transfers_out_event": 255177,
-   "net_transfers_event": -233637,
+   "transfers_in_event": 24468,
+   "transfers_out_event": 289353,
+   "net_transfers_event": -264885,
    "form": "1.4",
    "total_points": 65,
    "event_points": 0,
@@ -11891,8 +11891,8 @@
    "cap_top10k": 0.01,
    "cap_myband": 0.0,
    "cap_overall": 0.1,
-   "eo_top10k_projected": 14.27,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net -233,637 / owners 4,326,447)"
+   "eo_top10k_projected": 14.15,
+   "eo_projection_basis": "GW16 top10k EO x (1 + net -264,885 / owners 4,281,433)"
   },
   {
    "id": 52,
@@ -12159,30 +12159,30 @@
    "chance_next": 100,
    "news": "",
    "news_added": "2026-09-19T11:30:09.355376Z",
-   "selected_by": 4.0,
-   "price_change_percent": 19.2,
-   "price_change_hourly": 2019,
+   "selected_by": 4.3,
+   "price_change_percent": 26.3,
+   "price_change_hourly": 2823,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "26.1",
+     "projected_percent": "27.8",
      "likelihood": 2
     },
     {
      "offset": 1,
-     "projected_percent": "40.8",
+     "projected_percent": "48.5",
      "likelihood": 3
     },
     {
      "offset": 2,
-     "projected_percent": "55.6",
+     "projected_percent": "69.3",
      "likelihood": 3
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 213280,
-   "transfers_out_event": 8577,
-   "net_transfers_event": 204703,
+   "transfers_in_event": 241570,
+   "transfers_out_event": 9710,
+   "net_transfers_event": 231860,
    "form": "8.4",
    "total_points": 73,
    "event_points": 15,
@@ -12211,8 +12211,8 @@
    "cap_top10k": 0.0,
    "cap_myband": 0.0,
    "cap_overall": 0.0,
-   "eo_top10k_projected": 0.33,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net +204,703 / owners 459,039)"
+   "eo_top10k_projected": 0.34,
+   "eo_projection_basis": "GW16 top10k EO x (1 + net +231,860 / owners 493,570)"
   },
   {
    "id": 95,
@@ -12479,30 +12479,30 @@
    "chance_next": null,
    "news": "",
    "news_added": null,
-   "selected_by": 5.1,
-   "price_change_percent": 21.3,
-   "price_change_hourly": 2918,
+   "selected_by": 5.6,
+   "price_change_percent": 32.3,
+   "price_change_hourly": 5118,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "31.2",
+     "projected_percent": "34.9",
      "likelihood": 2
     },
     {
      "offset": 1,
-     "projected_percent": "52.6",
+     "projected_percent": "72.5",
      "likelihood": 3
     },
     {
      "offset": 2,
-     "projected_percent": "73.9",
-     "likelihood": 3
+     "projected_percent": "110.2",
+     "likelihood": 5
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 214506,
-   "transfers_out_event": 7527,
-   "net_transfers_event": 206979,
+   "transfers_in_event": 258415,
+   "transfers_out_event": 8973,
+   "net_transfers_event": 249442,
    "form": "7.8",
    "total_points": 68,
    "event_points": 7,
@@ -12524,8 +12524,8 @@
    "cap_top10k": 0.0,
    "cap_myband": 0.0,
    "cap_overall": 0.03,
-   "eo_top10k_projected": 3.29,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net +206,979 / owners 585,275)"
+   "eo_top10k_projected": 3.37,
+   "eo_projection_basis": "GW16 top10k EO x (1 + net +249,442 / owners 642,788)"
   },
   {
    "id": 127,
@@ -12792,30 +12792,30 @@
    "chance_next": null,
    "news": "",
    "news_added": null,
-   "selected_by": 6.3,
-   "price_change_percent": 7.1,
-   "price_change_hourly": 1388,
+   "selected_by": 6.5,
+   "price_change_percent": 11.8,
+   "price_change_hourly": 1894,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "11.8",
+     "projected_percent": "12.7",
      "likelihood": 1
     },
     {
      "offset": 1,
-     "projected_percent": "21.9",
+     "projected_percent": "26.7",
      "likelihood": 2
     },
     {
      "offset": 2,
-     "projected_percent": "32.1",
-     "likelihood": 2
+     "projected_percent": "40.6",
+     "likelihood": 3
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 153698,
-   "transfers_out_event": 8307,
-   "net_transfers_event": 145391,
+   "transfers_in_event": 174189,
+   "transfers_out_event": 9683,
+   "net_transfers_event": 164506,
    "form": "7.0",
    "total_points": 89,
    "event_points": 16,
@@ -12836,8 +12836,8 @@
    "cap_top10k": 0.01,
    "cap_myband": 0.0,
    "cap_overall": 0.08,
-   "eo_top10k_projected": 4.6,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net +145,391 / owners 722,987)"
+   "eo_top10k_projected": 4.67,
+   "eo_projection_basis": "GW16 top10k EO x (1 + net +164,506 / owners 746,094)"
   },
   {
    "id": 165,
@@ -13104,30 +13104,30 @@
    "chance_next": 100,
    "news": "",
    "news_added": "2026-10-24T16:30:09.687729Z",
-   "selected_by": 26.1,
-   "price_change_percent": -0.0,
-   "price_change_hourly": 0,
+   "selected_by": 26.9,
+   "price_change_percent": 50.1,
+   "price_change_hourly": 9771,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "-0.0",
-     "likelihood": 0
+     "projected_percent": "63.6",
+     "likelihood": 3
     },
     {
      "offset": 1,
-     "projected_percent": "-0.0",
-     "likelihood": 0
+     "projected_percent": "258.3",
+     "likelihood": 5
     },
     {
      "offset": 2,
-     "projected_percent": "-0.0",
-     "likelihood": 0
+     "projected_percent": "453.0",
+     "likelihood": 5
     }
    ],
-   "price_locked_until": "2026-12-25T14:30:06.258307Z",
-   "transfers_in_event": 390369,
-   "transfers_out_event": 24986,
-   "net_transfers_event": 365383,
+   "price_locked_until": null,
+   "transfers_in_event": 470229,
+   "transfers_out_event": 27194,
+   "net_transfers_event": 443035,
    "form": "0.2",
    "total_points": 48,
    "event_points": 1,
@@ -13149,7 +13149,7 @@
    "cap_myband": 0.0,
    "cap_overall": 3.39,
    "eo_top10k_projected": 0.24,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net +365,383 / owners 2,995,233)"
+   "eo_projection_basis": "GW16 top10k EO x (1 + net +443,035 / owners 3,087,682)"
   },
   {
    "id": 166,
@@ -13416,30 +13416,30 @@
    "chance_next": null,
    "news": "",
    "news_added": null,
-   "selected_by": 29.9,
-   "price_change_percent": -9.1,
-   "price_change_hourly": -1846,
+   "selected_by": 29.6,
+   "price_change_percent": -13.2,
+   "price_change_hourly": -3834,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "-12.6",
+     "projected_percent": "-14.3",
      "likelihood": -1
     },
     {
      "offset": 1,
-     "projected_percent": "-20.0",
+     "projected_percent": "-30.1",
      "likelihood": -2
     },
     {
      "offset": 2,
-     "projected_percent": "-27.5",
-     "likelihood": -2
+     "projected_percent": "-45.8",
+     "likelihood": -3
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 133520,
-   "transfers_out_event": 246422,
-   "net_transfers_event": -112902,
+   "transfers_in_event": 149382,
+   "transfers_out_event": 290481,
+   "net_transfers_event": -141099,
    "form": "5.4",
    "total_points": 83,
    "event_points": 2,
@@ -13460,8 +13460,8 @@
    "cap_top10k": 0.18,
    "cap_myband": 2.3,
    "cap_overall": 2.12,
-   "eo_top10k_projected": 28.71,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net -112,902 / owners 3,431,320)"
+   "eo_top10k_projected": 28.46,
+   "eo_projection_basis": "GW16 top10k EO x (1 + net -141,099 / owners 3,397,599)"
   },
   {
    "id": 334,
@@ -13729,29 +13729,29 @@
    "news": "",
    "news_added": null,
    "selected_by": 15.6,
-   "price_change_percent": 8.0,
-   "price_change_hourly": 894,
+   "price_change_percent": 10.9,
+   "price_change_hourly": 1125,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "11.0",
+     "projected_percent": "11.4",
      "likelihood": 1
     },
     {
      "offset": 1,
-     "projected_percent": "17.5",
+     "projected_percent": "19.7",
      "likelihood": 1
     },
     {
      "offset": 2,
-     "projected_percent": "24.1",
+     "projected_percent": "28.0",
      "likelihood": 2
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 153075,
-   "transfers_out_event": 19595,
-   "net_transfers_event": 133480,
+   "transfers_in_event": 169777,
+   "transfers_out_event": 23835,
+   "net_transfers_event": 145942,
    "form": "5.4",
    "total_points": 85,
    "event_points": 6,
@@ -13764,7 +13764,6 @@
    "yellow_cards": 1,
    "pool_reason": [
     "top net transfers in",
-    "top form in position",
     "top-10k EO 74.9%"
    ],
    "eo_top10k": 74.93,
@@ -13774,8 +13773,8 @@
    "cap_top10k": 0.02,
    "cap_myband": 0.1,
    "cap_overall": 0.05,
-   "eo_top10k_projected": 80.52,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net +133,480 / owners 1,790,254)"
+   "eo_top10k_projected": 81.04,
+   "eo_projection_basis": "GW16 top10k EO x (1 + net +145,942 / owners 1,790,626)"
   },
   {
    "id": 366,
@@ -14042,30 +14041,30 @@
    "chance_next": 100,
    "news": "",
    "news_added": "2026-10-25T17:00:09.888666Z",
-   "selected_by": 37.3,
-   "price_change_percent": 51.8,
-   "price_change_hourly": 362,
+   "selected_by": 37.2,
+   "price_change_percent": 54.9,
+   "price_change_hourly": 376,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "55.2",
+     "projected_percent": "55.4",
      "likelihood": 3
     },
     {
      "offset": 1,
-     "projected_percent": "62.3",
+     "projected_percent": "62.9",
      "likelihood": 3
     },
     {
      "offset": 2,
-     "projected_percent": "69.5",
+     "projected_percent": "70.4",
      "likelihood": 3
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 117838,
-   "transfers_out_event": 64234,
-   "net_transfers_event": 53604,
+   "transfers_in_event": 132585,
+   "transfers_out_event": 75427,
+   "net_transfers_event": 57158,
    "form": "5.6",
    "total_points": 88,
    "event_points": 6,
@@ -14086,8 +14085,8 @@
    "cap_top10k": 0.08,
    "cap_myband": 1.2,
    "cap_overall": 1.53,
-   "eo_top10k_projected": 72.51,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net +53,604 / owners 4,280,543)"
+   "eo_top10k_projected": 72.57,
+   "eo_projection_basis": "GW16 top10k EO x (1 + net +57,158 / owners 4,269,955)"
   },
   {
    "id": 368,
@@ -14354,30 +14353,30 @@
    "chance_next": 100,
    "news": "",
    "news_added": "2026-10-17T15:00:08.293301Z",
-   "selected_by": 16.4,
-   "price_change_percent": -70.7,
-   "price_change_hourly": -724,
+   "selected_by": 16.3,
+   "price_change_percent": -76.1,
+   "price_change_hourly": -1205,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "-75.0",
+     "projected_percent": "-77.2",
      "likelihood": -3
     },
     {
      "offset": 1,
-     "projected_percent": "-84.1",
+     "projected_percent": "-92.6",
      "likelihood": -3
     },
     {
      "offset": 2,
-     "projected_percent": "-93.2",
-     "likelihood": -3
+     "projected_percent": "-107.9",
+     "likelihood": -5
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 11161,
-   "transfers_out_event": 92270,
-   "net_transfers_event": -81109,
+   "transfers_in_event": 12472,
+   "transfers_out_event": 103772,
+   "net_transfers_event": -91300,
    "form": "3.8",
    "total_points": 57,
    "event_points": 2,
@@ -14398,8 +14397,8 @@
    "cap_top10k": 0.01,
    "cap_myband": 0.1,
    "cap_overall": 0.43,
-   "eo_top10k_projected": 7.96,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net -81,109 / owners 1,882,062)"
+   "eo_top10k_projected": 7.91,
+   "eo_projection_basis": "GW16 top10k EO x (1 + net -91,300 / owners 1,870,975)"
   },
   {
    "id": 399,
@@ -14666,30 +14665,30 @@
    "chance_next": null,
    "news": "",
    "news_added": null,
-   "selected_by": 17.9,
-   "price_change_percent": -13.4,
-   "price_change_hourly": -703,
+   "selected_by": 17.8,
+   "price_change_percent": -15.9,
+   "price_change_hourly": -976,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "-15.6",
+     "projected_percent": "-16.4",
      "likelihood": -1
     },
     {
      "offset": 1,
-     "projected_percent": "-20.3",
+     "projected_percent": "-23.0",
      "likelihood": -2
     },
     {
      "offset": 2,
-     "projected_percent": "-25.1",
+     "projected_percent": "-29.7",
      "likelihood": -2
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 5595,
-   "transfers_out_event": 89870,
-   "net_transfers_event": -84275,
+   "transfers_in_event": 6155,
+   "transfers_out_event": 100002,
+   "net_transfers_event": -93847,
    "form": "1.0",
    "total_points": 60,
    "event_points": 3,
@@ -14711,7 +14710,7 @@
    "cap_myband": 0.0,
    "cap_overall": 0.55,
    "eo_top10k_projected": 0.04,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net -84,275 / owners 2,054,202)"
+   "eo_projection_basis": "GW16 top10k EO x (1 + net -93,847 / owners 2,043,150)"
   },
   {
    "id": 449,
@@ -14979,29 +14978,29 @@
    "news": "",
    "news_added": "2026-11-21T19:30:06.216627Z",
    "selected_by": 17.7,
-   "price_change_percent": 45.7,
-   "price_change_hourly": -22,
+   "price_change_percent": 45.6,
+   "price_change_hourly": -132,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "45.5",
+     "projected_percent": "45.4",
      "likelihood": 3
     },
     {
      "offset": 1,
-     "projected_percent": "45.0",
+     "projected_percent": "42.8",
      "likelihood": 3
     },
     {
      "offset": 2,
-     "projected_percent": "44.6",
+     "projected_percent": "40.2",
      "likelihood": 3
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 72430,
-   "transfers_out_event": 38147,
-   "net_transfers_event": 34283,
+   "transfers_in_event": 79925,
+   "transfers_out_event": 46123,
+   "net_transfers_event": 33802,
    "form": "6.2",
    "total_points": 78,
    "event_points": 7,
@@ -15023,7 +15022,7 @@
    "cap_myband": 0.0,
    "cap_overall": 0.05,
    "eo_top10k_projected": 1.57,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net +34,283 / owners 2,031,250)"
+   "eo_projection_basis": "GW16 top10k EO x (1 + net +33,802 / owners 2,031,672)"
   },
   {
    "id": 453,
@@ -15291,29 +15290,29 @@
    "news": "",
    "news_added": null,
    "selected_by": 24.9,
-   "price_change_percent": 11.2,
-   "price_change_hourly": 1005,
+   "price_change_percent": 14.7,
+   "price_change_hourly": 1267,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "14.6",
+     "projected_percent": "15.3",
      "likelihood": 1
     },
     {
      "offset": 1,
-     "projected_percent": "21.9",
+     "projected_percent": "24.6",
      "likelihood": 2
     },
     {
      "offset": 2,
-     "projected_percent": "29.3",
+     "projected_percent": "34.0",
      "likelihood": 2
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 291679,
-   "transfers_out_event": 58238,
-   "net_transfers_event": 233441,
+   "transfers_in_event": 315860,
+   "transfers_out_event": 71081,
+   "net_transfers_event": 244779,
    "form": "9.4",
    "total_points": 98,
    "event_points": 18,
@@ -15335,8 +15334,8 @@
    "cap_top10k": 0.04,
    "cap_myband": 0.5,
    "cap_overall": 0.52,
-   "eo_top10k_projected": 11.7,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net +233,441 / owners 2,857,521)"
+   "eo_top10k_projected": 11.75,
+   "eo_projection_basis": "GW16 top10k EO x (1 + net +244,779 / owners 2,858,115)"
   },
   {
    "id": 464,
@@ -15604,29 +15603,29 @@
    "news": "Suspended until 30 Dec",
    "news_added": "2026-12-19T15:30:06.535492Z",
    "selected_by": 5.6,
-   "price_change_percent": -18.6,
-   "price_change_hourly": -269,
+   "price_change_percent": -20.5,
+   "price_change_hourly": -303,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "-20.3",
+     "projected_percent": "-20.8",
      "likelihood": -2
     },
     {
      "offset": 1,
-     "projected_percent": "-23.8",
+     "projected_percent": "-24.8",
      "likelihood": -2
     },
     {
      "offset": 2,
-     "projected_percent": "-27.4",
+     "projected_percent": "-28.9",
      "likelihood": -2
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 133,
-   "transfers_out_event": 31782,
-   "net_transfers_event": -31649,
+   "transfers_in_event": 137,
+   "transfers_out_event": 35044,
+   "net_transfers_event": -34907,
    "form": "0.4",
    "total_points": 25,
    "event_points": 0,
@@ -15648,7 +15647,7 @@
    "cap_myband": 0.0,
    "cap_overall": 0.27,
    "eo_top10k_projected": 0.0,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net -31,649 / owners 642,655)"
+   "eo_projection_basis": "GW16 top10k EO x (1 + net -34,907 / owners 642,788)"
   },
   {
    "id": 480,
@@ -15915,30 +15914,30 @@
    "chance_next": 100,
    "news": "",
    "news_added": "2026-10-16T17:30:09.546992Z",
-   "selected_by": 14.7,
-   "price_change_percent": -43.3,
-   "price_change_hourly": -1136,
+   "selected_by": 14.5,
+   "price_change_percent": -52.5,
+   "price_change_hourly": -1819,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "-50.7",
+     "projected_percent": "-54.3",
      "likelihood": -3
     },
     {
      "offset": 1,
-     "projected_percent": "-66.7",
+     "projected_percent": "-80.4",
      "likelihood": -3
     },
     {
      "offset": 2,
-     "projected_percent": "-82.6",
-     "likelihood": -3
+     "projected_percent": "-106.4",
+     "likelihood": -5
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 20961,
-   "transfers_out_event": 133505,
-   "net_transfers_event": -112544,
+   "transfers_in_event": 24870,
+   "transfers_out_event": 154358,
+   "net_transfers_event": -129488,
    "form": "5.6",
    "total_points": 69,
    "event_points": 2,
@@ -15959,8 +15958,320 @@
    "cap_top10k": 0.03,
    "cap_myband": 0.3,
    "cap_overall": 0.34,
-   "eo_top10k_projected": 42.29,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net -112,544 / owners 1,686,970)"
+   "eo_top10k_projected": 41.78,
+   "eo_projection_basis": "GW16 top10k EO x (1 + net -129,488 / owners 1,664,364)"
+  },
+  {
+   "id": 534,
+   "name": "Hume",
+   "team": "SUN",
+   "pos": "DEF",
+   "slot": null,
+   "multiplier": null,
+   "captain": false,
+   "vice": false,
+   "now_cost": 4.1,
+   "purchase_price": null,
+   "purchase_source": "pool",
+   "selling_price": null,
+   "history": [
+    {
+     "gw": 1,
+     "opp": "IPS",
+     "home": false,
+     "min": 79,
+     "pts": 2,
+     "bps": 14,
+     "bonus": 0,
+     "xgi": "0.31",
+     "defcon": 4,
+     "value": 4.5,
+     "net_transfers": 0
+    },
+    {
+     "gw": 2,
+     "opp": "FUL",
+     "home": true,
+     "min": 90,
+     "pts": 6,
+     "bps": 24,
+     "bonus": 0,
+     "xgi": "0.01",
+     "defcon": 6,
+     "value": 4.5,
+     "net_transfers": -23752
+    },
+    {
+     "gw": 3,
+     "opp": "BRE",
+     "home": false,
+     "min": 26,
+     "pts": 1,
+     "bps": 8,
+     "bonus": 0,
+     "xgi": "0.00",
+     "defcon": 2,
+     "value": 4.5,
+     "net_transfers": -68992
+    },
+    {
+     "gw": 4,
+     "opp": "ARS",
+     "home": true,
+     "min": 0,
+     "pts": 0,
+     "bps": 0,
+     "bonus": 0,
+     "xgi": "0.00",
+     "defcon": 0,
+     "value": 4.4,
+     "net_transfers": -149674
+    },
+    {
+     "gw": 5,
+     "opp": "MCI",
+     "home": false,
+     "min": 11,
+     "pts": 1,
+     "bps": -2,
+     "bonus": 0,
+     "xgi": "0.11",
+     "defcon": 1,
+     "value": 4.4,
+     "net_transfers": -88631
+    },
+    {
+     "gw": 6,
+     "opp": "BHA",
+     "home": true,
+     "min": 90,
+     "pts": 1,
+     "bps": 7,
+     "bonus": 0,
+     "xgi": "0.03",
+     "defcon": 8,
+     "value": 4.3,
+     "net_transfers": -74853
+    },
+    {
+     "gw": 7,
+     "opp": "BOU",
+     "home": false,
+     "min": 90,
+     "pts": 3,
+     "bps": -1,
+     "bonus": 0,
+     "xgi": "0.03",
+     "defcon": 10,
+     "value": 4.3,
+     "net_transfers": -28865
+    },
+    {
+     "gw": 8,
+     "opp": "LEE",
+     "home": true,
+     "min": 90,
+     "pts": 6,
+     "bps": 20,
+     "bonus": 0,
+     "xgi": "0.02",
+     "defcon": 5,
+     "value": 4.3,
+     "net_transfers": -13594
+    },
+    {
+     "gw": 9,
+     "opp": "COV",
+     "home": false,
+     "min": 74,
+     "pts": 1,
+     "bps": 0,
+     "bonus": 0,
+     "xgi": "0.12",
+     "defcon": 7,
+     "value": 4.2,
+     "net_transfers": -7071
+    },
+    {
+     "gw": 10,
+     "opp": "CHE",
+     "home": true,
+     "min": 90,
+     "pts": 6,
+     "bps": 22,
+     "bonus": 0,
+     "xgi": "0.26",
+     "defcon": 7,
+     "value": 4.2,
+     "net_transfers": -19839
+    },
+    {
+     "gw": 11,
+     "opp": "AVL",
+     "home": false,
+     "min": 90,
+     "pts": 5,
+     "bps": 17,
+     "bonus": 0,
+     "xgi": "0.04",
+     "defcon": 8,
+     "value": 4.2,
+     "net_transfers": -8302
+    },
+    {
+     "gw": 12,
+     "opp": "TOT",
+     "home": true,
+     "min": 90,
+     "pts": 0,
+     "bps": -1,
+     "bonus": 0,
+     "xgi": "0.04",
+     "defcon": 8,
+     "value": 4.1,
+     "net_transfers": -7231
+    },
+    {
+     "gw": 13,
+     "opp": "LIV",
+     "home": false,
+     "min": 90,
+     "pts": 4,
+     "bps": 12,
+     "bonus": 0,
+     "xgi": "0.11",
+     "defcon": 6,
+     "value": 4.1,
+     "net_transfers": -5707
+    },
+    {
+     "gw": 14,
+     "opp": "NEW",
+     "home": false,
+     "min": 90,
+     "pts": 14,
+     "bps": 39,
+     "bonus": 3,
+     "xgi": "0.80",
+     "defcon": 8,
+     "value": 4.1,
+     "net_transfers": -4411
+    },
+    {
+     "gw": 15,
+     "opp": "NFO",
+     "home": true,
+     "min": 90,
+     "pts": 4,
+     "bps": 11,
+     "bonus": 0,
+     "xgi": "0.73",
+     "defcon": 4,
+     "value": 4.1,
+     "net_transfers": 37297
+    },
+    {
+     "gw": 16,
+     "opp": "CRY",
+     "home": true,
+     "min": 90,
+     "pts": 8,
+     "bps": 28,
+     "bonus": 1,
+     "xgi": "1.00",
+     "defcon": 3,
+     "value": 4.1,
+     "net_transfers": 31653
+    }
+   ],
+   "upcoming": [
+    {
+     "gw": 17,
+     "opp": "EVE",
+     "home": false,
+     "fdr": 3
+    },
+    {
+     "gw": 18,
+     "opp": "MUN",
+     "home": false,
+     "fdr": 3
+    },
+    {
+     "gw": 19,
+     "opp": "HUL",
+     "home": true,
+     "fdr": 3
+    },
+    {
+     "gw": 20,
+     "opp": "LIV",
+     "home": true,
+     "fdr": 4
+    },
+    {
+     "gw": 21,
+     "opp": "CHE",
+     "home": false,
+     "fdr": 4
+    },
+    {
+     "gw": 22,
+     "opp": "COV",
+     "home": true,
+     "fdr": 2
+    }
+   ],
+   "status": "a",
+   "chance_next": null,
+   "news": "",
+   "news_added": null,
+   "selected_by": 3.0,
+   "price_change_percent": 79.7,
+   "price_change_hourly": 999,
+   "price_projections": [
+    {
+     "offset": 0,
+     "projected_percent": "81.0",
+     "likelihood": 3
+    },
+    {
+     "offset": 1,
+     "projected_percent": "100.9",
+     "likelihood": 5
+    },
+    {
+     "offset": 2,
+     "projected_percent": "120.8",
+     "likelihood": 5
+    }
+   ],
+   "price_locked_until": null,
+   "transfers_in_event": 69482,
+   "transfers_out_event": 5833,
+   "net_transfers_event": 63649,
+   "form": "6.0",
+   "total_points": 62,
+   "event_points": 8,
+   "scout_risks": [],
+   "set_pieces": {
+    "corners": 3,
+    "dfk": null,
+    "pens": 3
+   },
+   "yellow_cards": 3,
+   "pool_reason": [
+    "top form in position"
+   ],
+   "eo_top10k": 0.52,
+   "eo_elite_json": 0.3,
+   "eo_games_idx1": 0.57,
+   "eo_games_idx2_UNVERIFIED": 1.03,
+   "cap_top10k": 0.0,
+   "cap_myband": 0.0,
+   "cap_overall": 0.0,
+   "eo_top10k_projected": 0.62,
+   "eo_projection_basis": "GW16 top10k EO x (1 + net +63,649 / owners 344,351)"
   },
   {
    "id": 566,
@@ -16228,8 +16539,8 @@
    "news": "",
    "news_added": null,
    "selected_by": 7.6,
-   "price_change_percent": 7.0,
-   "price_change_hourly": 156,
+   "price_change_percent": 7.5,
+   "price_change_hourly": 154,
    "price_projections": [
     {
      "offset": 0,
@@ -16248,9 +16559,9 @@
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 52436,
-   "transfers_out_event": 14927,
-   "net_transfers_event": 37509,
+   "transfers_in_event": 58986,
+   "transfers_out_event": 18838,
+   "net_transfers_event": 40148,
    "form": "5.2",
    "total_points": 74,
    "event_points": 10,
@@ -16278,8 +16589,8 @@
    "cap_top10k": 0.02,
    "cap_myband": 0.0,
    "cap_overall": 0.0,
-   "eo_top10k_projected": 58.41,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net +37,509 / owners 872,175)"
+   "eo_top10k_projected": 58.58,
+   "eo_projection_basis": "GW16 top10k EO x (1 + net +40,148 / owners 872,356)"
   },
   {
    "id": 572,
@@ -16547,29 +16858,29 @@
    "news": "",
    "news_added": null,
    "selected_by": 14.8,
-   "price_change_percent": 76.6,
-   "price_change_hourly": 20,
+   "price_change_percent": 77.5,
+   "price_change_hourly": 137,
    "price_projections": [
     {
      "offset": 0,
-     "projected_percent": "76.7",
+     "projected_percent": "77.7",
      "likelihood": 3
     },
     {
      "offset": 1,
-     "projected_percent": "77.1",
+     "projected_percent": "80.4",
      "likelihood": 3
     },
     {
      "offset": 2,
-     "projected_percent": "77.5",
+     "projected_percent": "83.2",
      "likelihood": 3
     }
    ],
    "price_locked_until": null,
-   "transfers_in_event": 51184,
-   "transfers_out_event": 23905,
-   "net_transfers_event": 27279,
+   "transfers_in_event": 56871,
+   "transfers_out_event": 27353,
+   "net_transfers_event": 29518,
    "form": "5.0",
    "total_points": 84,
    "event_points": 0,
@@ -16591,7 +16902,7 @@
    "cap_myband": 0.0,
    "cap_overall": 0.04,
    "eo_top10k_projected": 0.25,
-   "eo_projection_basis": "GW16 top10k EO x (1 + net +27,279 / owners 1,698,446)"
+   "eo_projection_basis": "GW16 top10k EO x (1 + net +29,518 / owners 1,698,799)"
   }
  ],
  "A2_bank_ft_chips": {
@@ -16653,86 +16964,86 @@
  "A7_flow": {
   "top_in": [
    [
-    "Calvert-Lewin",
-    "LEE",
-    388382
-   ],
-   [
     "João Pedro",
     "CHE",
-    365383
+    443035
+   ],
+   [
+    "Calvert-Lewin",
+    "LEE",
+    420059
    ],
    [
     "Thiago",
     "BRE",
-    265276
-   ],
-   [
-    "Barnes",
-    "NEW",
-    233441
+    322249
    ],
    [
     "O.Dango",
     "BRE",
-    206979
+    249442
+   ],
+   [
+    "Barnes",
+    "NEW",
+    244779
    ],
    [
     "Alysson",
     "AVL",
-    204703
+    231860
    ],
    [
     "Gomez",
     "BHA",
-    145391
+    164506
    ],
    [
     "Muharemović",
     "LEE",
-    133480
+    145942
    ]
   ],
   "top_out": [
    [
     "Evanilson",
     "BOU",
-    -529112
+    -613322
    ],
    [
     "Tavernier",
     "BOU",
-    -428287
+    -499966
    ],
    [
     "Isak",
     "LIV",
-    -278044
+    -313062
    ],
    [
     "Calafiori",
     "ARS",
-    -233637
+    -264885
    ],
    [
     "N.Jackson",
     "AVL",
-    -112902
+    -141099
    ],
    [
     "Gibbs-White",
     "NFO",
-    -112544
+    -129488
    ],
    [
     "Virgil",
     "LIV",
-    -101283
+    -112773
    ],
    [
     "Mateta",
     "CRY",
-    -88906
+    -109824
    ]
   ]
  },
@@ -16752,7 +17063,7 @@
   "data_checked": true,
   "next_gw": 17,
   "deadline_utc": "2026-12-26T11:00:00Z",
-  "hours_to_deadline": 21.9,
+  "hours_to_deadline": 12.5,
   "fixtures_next": [
    {
     "id": 161,
@@ -16987,270 +17298,270 @@
    "Rogers": -2.1,
    "Gibbs-White": 12.6
   },
-  "elite_json_last_modified": "Fri, 25 Dec 2026 12:35:36 GMT",
-  "top10k_json_last_modified": "Fri, 25 Dec 2026 12:35:48 GMT"
+  "elite_json_last_modified": "Fri, 25 Dec 2026 21:35:39 GMT",
+  "top10k_json_last_modified": "Fri, 25 Dec 2026 21:35:51 GMT"
  },
  "warnings": [],
  "fetch_log": [
   {
    "url": "https://fantasy.premierleague.com/api/bootstrap-static/",
    "status": 200,
-   "bytes": 1846265,
-   "ms": 230
+   "bytes": 1846289,
+   "ms": 182
   },
   {
    "url": "https://fantasy.premierleague.com/api/fixtures/",
    "status": 200,
    "bytes": 484272,
-   "ms": 93
+   "ms": 67
   },
   {
    "url": "https://www.fotmob.com/api/data/leagues?id=42&season=2026%2F2027",
    "status": 403,
    "bytes": 0,
-   "ms": 80,
+   "ms": 53,
    "error_body": "{\"code\":\"TURNSTILE_SILENT\"}"
   },
   {
    "url": "https://www.fotmob.com/api/data/leagues?id=73&season=2026%2F2027",
    "status": 403,
    "bytes": 0,
-   "ms": 57,
+   "ms": 62,
    "error_body": "{\"code\":\"TURNSTILE_SILENT\"}"
   },
   {
    "url": "https://www.fotmob.com/api/data/leagues?id=10216&season=2026%2F2027",
    "status": 403,
    "bytes": 0,
-   "ms": 70,
+   "ms": 73,
    "error_body": "{\"code\":\"TURNSTILE_SILENT\"}"
   },
   {
    "url": "https://www.fotmob.com/api/data/leagues?id=133&season=2026%2F2027",
    "status": 403,
    "bytes": 0,
-   "ms": 70,
+   "ms": 19,
    "error_body": "{\"code\":\"TURNSTILE_SILENT\"}"
   },
   {
    "url": "https://www.fotmob.com/api/data/leagues?id=132&season=2026%2F2027",
    "status": 403,
    "bytes": 0,
-   "ms": 80,
+   "ms": 37,
    "error_body": "{\"code\":\"TURNSTILE_SILENT\"}"
   },
   {
    "url": "https://www.fotmob.com/api/data/leagues?id=10611&season=2026%2F2027",
    "status": 403,
    "bytes": 0,
-   "ms": 111,
+   "ms": 63,
    "error_body": "{\"code\":\"TURNSTILE_SILENT\"}"
   },
   {
    "url": "https://www.fotmob.com/api/data/leagues?id=10613&season=2026%2F2027",
    "status": 403,
    "bytes": 0,
-   "ms": 93,
+   "ms": 23,
    "error_body": "{\"code\":\"TURNSTILE_SILENT\"}"
   },
   {
    "url": "https://www.fotmob.com/api/data/leagues?id=10615&season=2026%2F2027",
    "status": 403,
    "bytes": 0,
-   "ms": 90,
+   "ms": 66,
    "error_body": "{\"code\":\"TURNSTILE_SILENT\"}"
   },
   {
    "url": "https://fantasy.premierleague.com/api/entry/6048651/history/",
    "status": 200,
    "bytes": 4582,
-   "ms": 319
+   "ms": 185
   },
   {
    "url": "https://fantasy.premierleague.com/api/event/16/live/",
    "status": 200,
    "bytes": 521776,
-   "ms": 67
+   "ms": 58
   },
   {
    "url": "https://fantasy.premierleague.com/api/entry/6048651/event/16/picks/",
    "status": 200,
    "bytes": 1868,
-   "ms": 143
+   "ms": 177
   },
   {
    "url": "https://fantasy.premierleague.com/api/entry/6048651/",
    "status": 200,
    "bytes": 20058,
-   "ms": 333
+   "ms": 206
   },
   {
    "url": "https://fantasy.premierleague.com/api/entry/6048651/history/",
    "status": 200,
    "bytes": 4582,
-   "ms": 53
+   "ms": 57
   },
   {
    "url": "https://fantasy.premierleague.com/api/entry/6048651/event/16/picks/",
    "status": 200,
    "bytes": 1868,
-   "ms": 50
+   "ms": 53
   },
   {
    "url": "https://fantasy.premierleague.com/api/entry/6048651/transfers/",
    "status": 200,
    "bytes": 6011,
-   "ms": 142
+   "ms": 191
   },
   {
    "url": "https://fantasy.premierleague.com/api/fixtures/?event=17",
    "status": 200,
    "bytes": 3112,
-   "ms": 62
+   "ms": 64
   },
   {
    "url": "https://fantasy.premierleague.com/api/event/16/live/",
    "status": 200,
    "bytes": 521776,
-   "ms": 52
+   "ms": 50
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/109/",
    "status": 200,
    "bytes": 19665,
-   "ms": 74
+   "ms": 58
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/539/",
    "status": 200,
    "bytes": 18431,
-   "ms": 51
+   "ms": 53
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/330/",
    "status": 200,
    "bytes": 19680,
-   "ms": 54
+   "ms": 66
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/115/",
    "status": 200,
    "bytes": 18511,
-   "ms": 51
+   "ms": 52
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/15/",
    "status": 200,
    "bytes": 21477,
-   "ms": 61
+   "ms": 54
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/40/",
    "status": 200,
    "bytes": 19715,
-   "ms": 51
+   "ms": 52
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/124/",
    "status": 200,
    "bytes": 23260,
-   "ms": 41
+   "ms": 58
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/154/",
    "status": 200,
    "bytes": 22063,
-   "ms": 50
+   "ms": 55
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/68/",
    "status": 200,
    "bytes": 20290,
-   "ms": 61
+   "ms": 53
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/346/",
    "status": 200,
    "bytes": 23872,
-   "ms": 51
+   "ms": 53
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/411/",
    "status": 200,
    "bytes": 20366,
-   "ms": 60
+   "ms": 49
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/385/",
    "status": 200,
    "bytes": 19637,
-   "ms": 75
+   "ms": 55
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/362/",
    "status": 200,
    "bytes": 17886,
-   "ms": 64
+   "ms": 50
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/87/",
    "status": 200,
    "bytes": 20808,
-   "ms": 50
+   "ms": 59
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/106/",
    "status": 200,
    "bytes": 19064,
-   "ms": 52
+   "ms": 42
   },
   {
    "url": "https://livefpl.us/top10k.json",
    "status": 200,
    "bytes": 8547,
-   "ms": 252
+   "ms": 220
   },
   {
    "url": "https://livefpl.us/elite.json",
    "status": 200,
    "bytes": 8274,
-   "ms": 260
+   "ms": 205
   },
   {
    "url": "https://livefpl.us/locals_16.json",
    "status": 200,
    "bytes": 24282,
-   "ms": 237
+   "ms": 198
   },
   {
    "url": "https://livefpl.us/api/games.json",
    "status": 200,
    "bytes": 53931,
-   "ms": 268
+   "ms": 220
   },
   {
    "url": "https://livefpl.us/players.json",
    "status": 200,
    "bytes": 12557,
-   "ms": 247
+   "ms": 223
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/8/",
    "status": 200,
    "bytes": 19052,
-   "ms": 40
+   "ms": 55
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/52/",
    "status": 200,
    "bytes": 18339,
-   "ms": 50
+   "ms": 58
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/95/",
    "status": 200,
    "bytes": 20186,
-   "ms": 49
+   "ms": 62
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/127/",
@@ -17262,232 +17573,238 @@
    "url": "https://fantasy.premierleague.com/api/element-summary/165/",
    "status": 200,
    "bytes": 20855,
-   "ms": 50
+   "ms": 54
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/166/",
    "status": 200,
    "bytes": 19671,
-   "ms": 40
+   "ms": 50
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/334/",
    "status": 200,
    "bytes": 17901,
-   "ms": 39
+   "ms": 58
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/366/",
    "status": 200,
    "bytes": 18535,
-   "ms": 53
+   "ms": 50
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/368/",
    "status": 200,
    "bytes": 19722,
-   "ms": 51
+   "ms": 53
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/399/",
    "status": 200,
    "bytes": 18528,
-   "ms": 39
+   "ms": 60
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/449/",
    "status": 200,
    "bytes": 20881,
-   "ms": 40
+   "ms": 55
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/453/",
    "status": 200,
    "bytes": 23242,
-   "ms": 40
+   "ms": 95
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/464/",
    "status": 200,
    "bytes": 20850,
-   "ms": 50
+   "ms": 65
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/480/",
    "status": 200,
    "bytes": 22673,
-   "ms": 66
+   "ms": 76
+  },
+  {
+   "url": "https://fantasy.premierleague.com/api/element-summary/534/",
+   "status": 200,
+   "bytes": 18465,
+   "ms": 80
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/566/",
    "status": 200,
    "bytes": 17858,
-   "ms": 50
+   "ms": 62
   },
   {
    "url": "https://fantasy.premierleague.com/api/element-summary/572/",
    "status": 200,
    "bytes": 17912,
-   "ms": 125
+   "ms": 69
   },
   {
    "url": "https://fantasy.premierleague.com/api/fixtures/",
    "status": 200,
    "bytes": 484272,
-   "ms": 63
+   "ms": 105
   },
   {
    "url": "https://www.fotmob.com/api/data/leagues?id=42&season=2026%2F2027",
    "status": 403,
    "bytes": 0,
-   "ms": 31,
+   "ms": 38,
    "error_body": "{\"code\":\"TURNSTILE_SILENT\"}"
   },
   {
    "url": "https://www.fotmob.com/api/data/leagues?id=73&season=2026%2F2027",
    "status": 403,
    "bytes": 0,
-   "ms": 113,
+   "ms": 108,
    "error_body": "{\"code\":\"TURNSTILE_SILENT\"}"
   },
   {
    "url": "https://www.fotmob.com/api/data/leagues?id=10216&season=2026%2F2027",
    "status": 403,
    "bytes": 0,
-   "ms": 67,
+   "ms": 57,
    "error_body": "{\"code\":\"TURNSTILE_SILENT\"}"
   },
   {
    "url": "https://www.fotmob.com/api/data/leagues?id=133&season=2026%2F2027",
    "status": 403,
    "bytes": 0,
-   "ms": 97,
+   "ms": 71,
    "error_body": "{\"code\":\"TURNSTILE_SILENT\"}"
   },
   {
    "url": "https://www.fotmob.com/api/data/leagues?id=132&season=2026%2F2027",
    "status": 403,
    "bytes": 0,
-   "ms": 93,
+   "ms": 47,
    "error_body": "{\"code\":\"TURNSTILE_SILENT\"}"
   },
   {
    "url": "https://www.fotmob.com/api/data/leagues?id=10611&season=2026%2F2027",
    "status": 403,
    "bytes": 0,
-   "ms": 67,
+   "ms": 33,
    "error_body": "{\"code\":\"TURNSTILE_SILENT\"}"
   },
   {
    "url": "https://www.fotmob.com/api/data/leagues?id=10613&season=2026%2F2027",
    "status": 403,
    "bytes": 0,
-   "ms": 33,
+   "ms": 91,
    "error_body": "{\"code\":\"TURNSTILE_SILENT\"}"
   },
   {
    "url": "https://www.fotmob.com/api/data/leagues?id=10615&season=2026%2F2027",
    "status": 403,
    "bytes": 0,
-   "ms": 61,
+   "ms": 97,
    "error_body": "{\"code\":\"TURNSTILE_SILENT\"}"
   },
   {
    "url": "https://api.open-meteo.com/v1/forecast?latitude=52.5092&longitude=-1.8847&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-26&end_date=2026-12-26",
    "status": 200,
-   "bytes": 1442,
-   "ms": 186
+   "bytes": 1440,
+   "ms": 144
   },
   {
    "url": "https://api.open-meteo.com/v1/forecast?latitude=53.4109&longitude=-2.9925&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-26&end_date=2026-12-26",
    "status": 200,
-   "bytes": 1447,
-   "ms": 165
+   "bytes": 1450,
+   "ms": 138
   },
   {
    "url": "https://api.open-meteo.com/v1/forecast?latitude=51.475&longitude=-0.2217&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-26&end_date=2026-12-26",
    "status": 200,
-   "bytes": 1441,
-   "ms": 144
+   "bytes": 1440,
+   "ms": 184
   },
   {
    "url": "https://api.open-meteo.com/v1/forecast?latitude=52.0549&longitude=1.1447&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-26&end_date=2026-12-26",
    "status": 200,
-   "bytes": 1436,
-   "ms": 128
+   "bytes": 1437,
+   "ms": 155
   },
   {
    "url": "https://api.open-meteo.com/v1/forecast?latitude=51.6043&longitude=-0.0665&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-26&end_date=2026-12-26",
    "status": 200,
-   "bytes": 1442,
-   "ms": 136
+   "bytes": 1441,
+   "ms": 189
   },
   {
    "url": "https://api.open-meteo.com/v1/forecast?latitude=53.7466&longitude=-0.3677&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-26&end_date=2026-12-26",
    "status": 200,
-   "bytes": 1436,
-   "ms": 177
+   "bytes": 1433,
+   "ms": 137
   },
   {
    "url": "https://api.open-meteo.com/v1/forecast?latitude=54.9756&longitude=-1.6217&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-26&end_date=2026-12-26",
    "status": 200,
-   "bytes": 1448,
-   "ms": 182
+   "bytes": 1444,
+   "ms": 125
   },
   {
    "url": "https://api.open-meteo.com/v1/forecast?latitude=52.4481&longitude=-1.4956&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-27&end_date=2026-12-27",
    "status": 200,
    "bytes": 1417,
-   "ms": 143
+   "ms": 150
   },
   {
    "url": "https://api.open-meteo.com/v1/forecast?latitude=53.4631&longitude=-2.2913&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-27&end_date=2026-12-27",
    "status": 200,
-   "bytes": 1445,
-   "ms": 124
+   "bytes": 1444,
+   "ms": 138
   },
   {
    "url": "https://api.open-meteo.com/v1/forecast?latitude=51.3983&longitude=-0.0855&hourly=temperature_2m,precipitation_probability,precipitation,wind_speed_10m,wind_gusts_10m&wind_speed_unit=kmh&timezone=UTC&start_date=2026-12-27&end_date=2026-12-27",
    "status": 200,
-   "bytes": 1416,
-   "ms": 135
+   "bytes": 1417,
+   "ms": 126
   },
   {
    "url": "https://football-data.co.uk/mmz4281/2627/E0.csv",
    "status": 200,
    "bytes": 78239,
-   "ms": 1163
+   "ms": 1615
   },
   {
    "url": "https://football-data.co.uk/mmz4281/2526/E0.csv",
    "status": 200,
    "bytes": 203436,
-   "ms": 1258
+   "ms": 1369
   },
   {
    "url": "https://football-data.co.uk/mmz4281/2526/E1.csv",
    "status": 200,
    "bytes": 294388,
-   "ms": 1334
+   "ms": 1473
   },
   {
    "url": "https://football-data.co.uk/mmz4281/2627/E1.csv",
    "status": 200,
    "bytes": 128582,
-   "ms": 1208
+   "ms": 1433
   },
   {
    "url": "https://www.fotmob.com/api/data/leagues?id=47&season=2026%2F2027",
    "status": 403,
    "bytes": 0,
-   "ms": 47,
+   "ms": 51,
    "error_body": "{\"code\":\"TURNSTILE_SILENT\"}"
   },
   {
    "url": "https://www.rotowire.com/soccer/lineups.php",
    "status": 200,
-   "bytes": 583931,
-   "ms": 218
+   "bytes": 583980,
+   "ms": 376
   }
  ],
  "transfers_made": [

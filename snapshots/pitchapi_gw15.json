@@ -1,6 +1,6 @@
 {
  "gw": 15,
- "generated_utc": "2026-12-25T13:04:58Z",
+ "generated_utc": "2026-12-25T22:30:14Z",
  "players": {
   "Matias Fernandez-Pardo (NEW)": {
    "match_id": "m_3jkanD",
@@ -27098,6 +27098,31 @@
    "take_ons": 2,
    "take_ons_won": 1
   },
+  "Hume (SUN)": {
+   "match_id": "m_0KIY6O",
+   "name": "Trai Hume",
+   "match_score": 2,
+   "min": 95,
+   "sca": 2,
+   "gca": 1,
+   "sca_breakdown": {
+    "pass_live": 1,
+    "pass_dead": 1
+   },
+   "chances_created": 1,
+   "xag": null,
+   "xg_chain": null,
+   "xg_buildup": null,
+   "xt_off": 0.7541,
+   "xt_def": -0.0139,
+   "prog_passes": 5,
+   "passes_into_box": 3,
+   "key_passes": 1,
+   "prog_carries": 2,
+   "carries_into_box": 0,
+   "take_ons": 1,
+   "take_ons_won": 0
+  },
   "Silva (BOU)": {
    "match_id": "m_1f2vOY",
    "name": "António Silva",
@@ -29136,6 +29161,6 @@
   "m_3jkanD",
   "m_4XztkO"
  ],
- "late_tries": 22,
+ "late_tries": 23,
  "us_tries": 0
 }
