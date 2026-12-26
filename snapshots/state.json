@@ -2,9 +2,9 @@
  "source": "FPL bootstrap-static events (runner, every run)",
  "last_finished_gw": 16,
  "last_finished_flag_gw": 16,
- "current_gw": 16,
- "next_gw": 17,
- "next_deadline_utc": "2026-12-26T11:00:00Z",
+ "current_gw": 17,
+ "next_gw": 18,
+ "next_deadline_utc": "2026-12-29T18:00:00Z",
  "rule": "POST tasks: expected POST GW = last_finished_gw (finished + data_checked). If last_finished_flag_gw is higher, FPL has not checked the data yet \u2014 wait.",
  "club_last_match": {
   "ARS": {
