@@ -6199,5 +6199,23 @@
 "second_name": "Knightbridge",
 "team": "TOT",
 "pos": 1
+},
+{
+"id": 690,
+"code": 666276,
+"web_name": "Watson",
+"first_name": "Reggie",
+"second_name": "Watson",
+"team": "CHE",
+"pos": 3
+},
+{
+"id": 691,
+"code": 643426,
+"web_name": "Benamar",
+"first_name": "Dean",
+"second_name": "Benamar",
+"team": "CRY",
+"pos": 2
 }
 ]
