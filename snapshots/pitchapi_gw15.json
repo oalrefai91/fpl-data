@@ -1,6 +1,6 @@
 {
  "gw": 15,
- "generated_utc": "2026-12-27T21:53:57Z",
+ "generated_utc": "2026-12-28T15:37:43Z",
  "players": {
   "Matias Fernandez-Pardo (NEW)": {
    "match_id": "m_3jkanD",
@@ -26781,6 +26781,30 @@
    "take_ons": 0,
    "take_ons_won": 0
   },
+  "Havertz (ARS)": {
+   "match_id": "m_1f2vOY",
+   "name": "Kai Havertz",
+   "match_score": 2,
+   "min": 81,
+   "sca": 2,
+   "gca": 1,
+   "sca_breakdown": {
+    "pass_live": 2
+   },
+   "chances_created": 0,
+   "xag": null,
+   "xg_chain": null,
+   "xg_buildup": null,
+   "xt_off": -0.0606,
+   "xt_def": 0.0422,
+   "prog_passes": 0,
+   "passes_into_box": 1,
+   "key_passes": 0,
+   "prog_carries": 2,
+   "carries_into_box": 0,
+   "take_ons": 0,
+   "take_ons_won": 0
+  },
   "Manzambi (AVL)": {
    "match_id": "m_3IC4zT",
    "name": "Johan Manzambi",
@@ -26802,30 +26826,6 @@
    "passes_into_box": 1,
    "key_passes": 1,
    "prog_carries": 3,
-   "carries_into_box": 0,
-   "take_ons": 2,
-   "take_ons_won": 0
-  },
-  "Gomez (BHA)": {
-   "match_id": "m_3WqHta",
-   "name": "Diego Gómez",
-   "match_score": 2,
-   "min": 92,
-   "sca": 6,
-   "gca": 2,
-   "sca_breakdown": {
-    "pass_live": 6
-   },
-   "chances_created": 3,
-   "xag": null,
-   "xg_chain": null,
-   "xg_buildup": null,
-   "xt_off": 0.5047,
-   "xt_def": -0.0007,
-   "prog_passes": 8,
-   "passes_into_box": 3,
-   "key_passes": 3,
-   "prog_carries": 2,
    "carries_into_box": 0,
    "take_ons": 2,
    "take_ons_won": 0
@@ -29088,6 +29088,6 @@
   "m_3jkanD",
   "m_4XztkO"
  ],
- "late_tries": 27,
+ "late_tries": 28,
  "us_tries": 0
 }
