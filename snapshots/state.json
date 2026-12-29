@@ -2,9 +2,9 @@
  "source": "FPL bootstrap-static events (runner, every run)",
  "last_finished_gw": 17,
  "last_finished_flag_gw": 17,
- "current_gw": 17,
- "next_gw": 18,
- "next_deadline_utc": "2026-12-29T18:00:00Z",
+ "current_gw": 18,
+ "next_gw": 19,
+ "next_deadline_utc": "2027-01-01T18:30:00Z",
  "rule": "POST tasks: expected POST GW = last_finished_gw (finished + data_checked). If last_finished_flag_gw is higher, FPL has not checked the data yet \u2014 wait.",
  "club_last_match": {
   "ARS": {
@@ -18,9 +18,9 @@
    "opp": "LEE"
   },
   "BHA": {
-   "utc": "2026-12-26T15:00:00Z",
+   "utc": "2026-12-29T19:30:00Z",
    "comp": "PL",
-   "opp": "FUL"
+   "opp": "TOT"
   },
   "BOU": {
    "utc": "2026-12-26T15:00:00Z",
@@ -48,9 +48,9 @@
    "opp": "ARS"
   },
   "EVE": {
-   "utc": "2026-12-26T15:00:00Z",
+   "utc": "2026-12-29T20:15:00Z",
    "comp": "PL",
-   "opp": "SUN"
+   "opp": "MCI"
   },
   "FUL": {
    "utc": "2026-12-26T15:00:00Z",
@@ -58,9 +58,9 @@
    "opp": "BHA"
   },
   "HUL": {
-   "utc": "2026-12-26T17:30:00Z",
+   "utc": "2026-12-29T19:30:00Z",
    "comp": "PL",
-   "opp": "LIV"
+   "opp": "LEE"
   },
   "IPS": {
    "utc": "2026-12-26T15:00:00Z",
@@ -68,9 +68,9 @@
    "opp": "BRE"
   },
   "LEE": {
-   "utc": "2026-12-26T12:30:00Z",
+   "utc": "2026-12-29T19:30:00Z",
    "comp": "PL",
-   "opp": "AVL"
+   "opp": "HUL"
   },
   "LIV": {
    "utc": "2026-12-26T17:30:00Z",
@@ -78,9 +78,9 @@
    "opp": "HUL"
   },
   "MCI": {
-   "utc": "2026-12-26T20:00:00Z",
+   "utc": "2026-12-29T20:15:00Z",
    "comp": "PL",
-   "opp": "NEW"
+   "opp": "EVE"
   },
   "MUN": {
    "utc": "2026-12-27T16:30:00Z",
@@ -103,9 +103,9 @@
    "opp": "EVE"
   },
   "TOT": {
-   "utc": "2026-12-26T15:00:00Z",
+   "utc": "2026-12-29T19:30:00Z",
    "comp": "PL",
-   "opp": "BOU"
+   "opp": "BHA"
   }
  }
 }
