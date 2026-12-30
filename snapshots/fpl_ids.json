@@ -6226,5 +6226,32 @@
 "second_name": "Robinson",
 "team": "HUL",
 "pos": 2
+},
+{
+"id": 693,
+"code": 630811,
+"web_name": "Ezenwata",
+"first_name": "Chizaram",
+"second_name": "Ezenwata",
+"team": "CHE",
+"pos": 4
+},
+{
+"id": 694,
+"code": 578589,
+"web_name": "Kindon",
+"first_name": "Ben",
+"second_name": "Kindon",
+"team": "SUN",
+"pos": 2
+},
+{
+"id": 695,
+"code": 610820,
+"web_name": "Scott",
+"first_name": "Felix",
+"second_name": "Scott",
+"team": "SUN",
+"pos": 3
 }
 ]
