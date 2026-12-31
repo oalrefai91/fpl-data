@@ -1,6 +1,6 @@
 {
  "gw": 18,
- "generated_utc": "2026-12-31T13:55:28Z",
+ "generated_utc": "2026-12-31T23:10:26Z",
  "players": {
   "Charalampos Kostoulas (BHA)": {
    "match_id": "m_4ZQFCF",
@@ -29209,5 +29209,7 @@
    }
   }
  },
- "late_missing": []
+ "late_missing": [],
+ "late_tries": 1,
+ "us_tries": 0
 }
