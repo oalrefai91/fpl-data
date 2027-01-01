@@ -1,6 +1,6 @@
 {
  "gw": 17,
- "generated_utc": "2026-12-31T23:10:44Z",
+ "generated_utc": "2027-01-01T14:31:15Z",
  "players": {
   "Nicolas Jackson (AVL)": {
    "match_id": "m_38RvUl",
@@ -29126,6 +29126,6 @@
   }
  },
  "late_missing": [],
- "late_tries": 7,
+ "late_tries": 8,
  "us_tries": 0
 }
