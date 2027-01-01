@@ -1,91 +1,87 @@
 # Manchester United — data doc
-*Feeder-written (2026-12-29 07:35 UTC); do not edit. Narrative: `profiles/teams/man-united.md`. Detailed rows keep the last 6 matches (FX-17).*
+*Feeder-written (2026-12-31 23:18 UTC); do not edit. Narrative: `profiles/teams/man-united.md`. Detailed rows keep the last 6 matches (FX-17).*
 
 <!-- AUTO:START — machine-written from SofaScore + FPL; do not edit inside the markers -->
-## Data block (SofaScore, fetched 2026-12-29 07:35 UTC)
+## Data block (SofaScore, fetched 2026-12-31 23:18 UTC)
 **Manager:** Mauricio Pochettino · **Venue:** Old Trafford · **SofaScore:** https://www.sofascore.com/football/team/manchester-united/35 · **FPL code:** MUN
-**Table:** 17th, 14 pts (3W 5D 9L, GF 23 GA 35) · Home 15th (3-2-3, 15:16) · Away 20th (0-3-6, 8:19)
-**Standing context (F15):** 21 league games left · points v 4th -16, v 5th -14, v 17th (last safe) +0, v 18th +1 · goal difference -12
-**Suspension watch (D7, all players of the club):** Andrey Santos — 🟨 **ONE FROM A BAN** (4/5 before GW19); Maguire — ⚠ 6/5 yellows — at the threshold, check the ban was served; B.Fernandes — 🟨 **ONE FROM A BAN** (4/5 before GW19); Mbeumo — 🟨 2 from a ban (3/5) [FPL]
-**Goal timing & game state (F17, 17 league matches):** goals after 75′ — for 7/23 (30%), against 8/35 (23%) · scored first 5, conceded first 12 (71% of matches), goalless 0 · points from losing positions 5 of 36 (12 matches behind at some point) · points from winning positions 12 of 18 (6 matches ahead)
-**DefCon candidates (F11, FPL defensive_contribution; hit = DEF ≥10, MID/FWD ≥12 in a GW):** Mainoo (MID) 13.1/90, hit 9/14; Tielemans (MID) 10.5/90, hit 5/16; Yoro (DEF) 10.6/90, hit 4/11; Dalot (DEF) 7.5/90, hit 3/17; Maguire (DEF) 6.8/90, hit 3/16; Andrey Santos (MID) 11.4/90, hit 2/12
-**Manager tenure (F13, SofaScore):** Mauricio Pochettino since 19 Nov 2026 · 9 matches in charge, all competitions (2W 2D 5L) · 17 league matches this season · contract to 30 Jun 2029 · previous club USA · interim flag not published by SofaScore
+**Table:** 15th, 17 pts (4W 5D 9L, GF 25 GA 35) · Home 10th (4-2-3, 17:16) · Away 20th (0-3-6, 8:19)
+**Standing context (F15):** 20 league games left · points v 4th -16, v 5th -13, v 17th (last safe) +1, v 18th +4 · goal difference -10
+**Suspension watch (D7, all players of the club):** Andrey Santos — ⛔ SUSPENDED (Suspended until 7 Jan); Dorgu — 🟨 2 from a ban (3/5); Maguire — ⚠ 6/5 yellows — at the threshold, check the ban was served; Shaw — 🟨 2 from a ban (3/5); B.Fernandes — 🟨 **ONE FROM A BAN** (4/5 before GW19); Mbeumo — 🟨 **ONE FROM A BAN** (4/5 before GW19) [FPL]
+**Goal timing & game state (F17, 18 league matches):** goals after 75′ — for 7/25 (28%), against 8/35 (23%) · scored first 6, conceded first 12 (67% of matches), goalless 0 · points from losing positions 5 of 36 (12 matches behind at some point) · points from winning positions 15 of 21 (7 matches ahead)
+**DefCon candidates (F11, FPL defensive_contribution; hit = DEF ≥10, MID/FWD ≥12 in a GW):** Mainoo (MID) 13.0/90, hit 10/15; Tielemans (MID) 10.2/90, hit 5/17; Yoro (DEF) 10.6/90, hit 4/11; Maguire (DEF) 7.3/90, hit 4/17; Andrey Santos (MID) 11.7/90, hit 3/13; Dalot (DEF) 7.5/90, hit 3/18
+**Manager tenure (F13, SofaScore):** Mauricio Pochettino since 19 Nov 2026 · 10 matches in charge, all competitions (3W 2D 5L) · 18 league matches this season · contract to 30 Jun 2029 · previous club USA · interim flag not published by SofaScore
 **Rivalry record (F18, SofaScore h2h, competitive meetings):** v Liverpool FC — last 4: Nov 2026 Premier League Liverpool FC 4–0 Manchester United (yellows 1–0, reds 0–1, xG 4.35–0.65); May 2026 Premier League Manchester United 3–2 Liverpool FC (yellows 2–2, xG 2.34–0.88); Oct 2025 Premier League Liverpool FC 1–2 Manchester United (yellows 0–2, xG 2.74–1.34); Jan 2025 Premier League Liverpool FC 2–2 Manchester United (yellows 2–4, xG 2.82–1.05) · 13 yellows in 4 | v Manchester City — last 4: Sep 2026 Premier League Manchester United 0–1 Manchester City (yellows 1–2, reds 0–1, xG 1.00–1.10); Jan 2026 Premier League Manchester United 2–0 Manchester City (yellows 2–3, xG 2.24–0.46); Sep 2025 Premier League Manchester City 3–0 Manchester United (yellows 0–0, xG 2.63–1.52); Apr 2025 Premier League Manchester United 0–0 Manchester City (yellows 3–2, xG 0.91–0.49) · 13 yellows in 4 | v Leeds United — last 4: Oct 2026 Premier League Leeds United 1–1 Manchester United (yellows 2–2, xG 1.41–0.92); Apr 2026 Premier League Manchester United 1–2 Leeds United (yellows 3–2, reds 1–0, xG 1.27–2.57); Jan 2026 Premier League Leeds United 1–1 Manchester United (yellows 0–1, xG 0.90–1.59); Feb 2023 Premier League Leeds United 0–2 Manchester United (yellows 2–1, xG 1.81–1.12) · 13 yellows in 4 | v Everton — last 4: Sep 2026 Premier League Everton 2–2 Manchester United (yellows 3–3, xG 1.01–0.69); Feb 2026 Premier League Everton 0–1 Manchester United (yellows 2–3, xG 0.63–1.27); Nov 2025 Premier League Manchester United 0–1 Everton (yellows 2–0, reds 0–1, xG 1.71–0.21); Feb 2025 Premier League Everton 2–2 Manchester United (yellows 4–1, xG 1.91–0.41) · 18 yellows in 4
-**Archetype (F5):** used **?** — no code — PPDA missing · signals, last 6 league matches: possession 57.7%, PPDA — (Understat, 0 matches; lower = harder press), opponent offsides forced 1.7/match (line height), fast breaks 1.6/match (season), both sides' xG 3.66/match (openness). Rule: HP = PPDA among the 5 lowest in the league · PM = possession ≥ 52% · LB = possession ≤ 47.5% and PPDA ≥ league median · TR = the rest (last 6 league matches; checked in that order; needs ≥ 3 GWs with both PPDA and possession, else the hand-set code fills the gap; margin rule Q-86: a code moves from last week's only when every cut is cleared by 0.6 PPDA / 1.5 possession points, otherwise last week's code is held).
+**Archetype (F5):** used **?** — no code — PPDA missing · signals, last 6 league matches: possession 57.7%, PPDA — (Understat, 0 matches; lower = harder press), opponent offsides forced 2.0/match (line height), fast breaks 1.5/match (season), both sides' xG 3.17/match (openness). Rule: HP = PPDA among the 5 lowest in the league · PM = possession ≥ 52% · LB = possession ≤ 47.5% and PPDA ≥ league median · TR = the rest (last 6 league matches; checked in that order; needs ≥ 3 GWs with both PPDA and possession, else the hand-set code fills the gap; margin rule Q-86: a code moves from last week's only when every cut is cleared by 0.6 PPDA / 1.5 possession points, otherwise last week's code is held).
 **Squad changes (F20, since 01 Jun 2026):** in 14 (permanent 8, loan 0, free 0, loan returns 6) · out 8 — full list in `claude/squad-changes.md`.
 
-### Season statistics — value and league rank of 20 (after 17 matches)
+### Season statistics — value and league rank of 20 (after 18 matches)
 | Metric | Value | Rank | Metric | Value | Rank |
 |---|---|---|---|---|---|
-| xG | 30.48 | 4 | Big chances against | 61 | 19 |
-| xGOT | 23.22 | 8 | Box shots against | 157 | 11 |
-| xA | 19.90 | 5 | Corners against | 73 | 6 |
-| Shots | 323 | 1 | Crosses faced | 259 | 5 |
-| SoT | 95 | 1 | Dribbled past | 119 | 8 |
-| Big chances | 44 | 10 | Errors→shot | 13 | 9 |
-| Shots in box | 188 | 4 | GK goals prevented | -1.70 | 15 |
-| Corners | 103 | 3 | Clearances | 338 | 19 |
-| Crosses | 310 | 8 | Tackles | 295 | 6 |
-| Fast breaks | 27 | 5 | Interceptions | 169 | 5 |
-| FK shots | 6 | 10 | Def. contributions | 855 | 16 |
-| Possession % | 54.88 | 6 | Aerial % | 51.04 | 8 |
-| Pass % | 84.03 | 6 | Duel % | 51.89 | 4 |
-| Long balls | 546 | 10 | Fouls | 191 | 8 |
-| Dribbles | 131 | 8 | Yellows | 36 | 11 |
-| Shots against | 213 | 8 | Km covered | 1922 | 18 |
-| SoT against | 91 | 17 | Sprints | 1826 | 13 |
-Per match: xG 1.79 · xGOT 1.37 · shots 19.0 · shots against 12.5 · big chances 2.6 for / 3.6 against · corners 6.1 / 4.3 · crosses 18.2 / 15.2 · possession 54.9%. Note: SofaScore does not publish team xGA; use the opponents' xG in the match table below.
+| xG | 32.06 | 6 | Big chances against | 61 | 18 |
+| xGOT | 25.11 | 10 | Box shots against | 161 | 10 |
+| xA | 20.71 | 5 | Corners against | 78 | 5 |
+| Shots | 332 | 1 | Crosses faced | 280 | 6 |
+| SoT | 99 | 4 | Dribbled past | 126 | 9 |
+| Big chances | 47 | 10 | Errors→shot | 13 | 8 |
+| Shots in box | 195 | 4 | GK goals prevented | -1.70 | 15 |
+| Corners | 104 | 4 | Clearances | 375 | 18 |
+| Crosses | 321 | 9 | Tackles | 311 | 5 |
+| Fast breaks | 27 | 6 | Interceptions | 175 | 6 |
+| FK shots | 6 | 10 | Def. contributions | 916 | 16 |
+| Possession % | 55.11 | 6 | Aerial % | 52.23 | 7 |
+| Pass % | 84.14 | 6 | Duel % | 51.89 | 5 |
+| Long balls | 570 | 11 | Fouls | 207 | 10 |
+| Dribbles | 134 | 8 | Yellows | 41 | 14 |
+| Shots against | 219 | 8 | Km covered | 2033 | 18 |
+| SoT against | 91 | 16 | Sprints | 1934 | 13 |
+Per match: xG 1.78 · xGOT 1.40 · shots 18.4 · shots against 12.2 · big chances 2.6 for / 3.4 against · corners 5.8 / 4.3 · crosses 17.8 / 15.6 · possession 55.1%. Note: SofaScore does not publish team xGA; use the opponents' xG in the match table below.
 
 ### Matches this season (league) — attack and defence, for/against
 | GW | H/A | Opponent | Score | xG for (Opta/Understat) | xG ag (Opta/Understat) | Poss % | Shots | SoT | In box | Blocked | Big ch. | Corners | Crosses (att/comp) | Offsides forced/committed |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 12 | H | Brentford | 0–4 | 2.39/— | 2.43/— | 59 | 25/12 | 8/4 | 15/9 | 8/4 | 2/4 | 5/5 | 16/5 v 14/4 | 1/2 |
 | 13 | A | Newcastle United | 1–2 | 1.40/— | 1.97/— | 60 | 13/12 | 3/5 | 8/11 | 4/2 | 2/4 | 3/4 | 10/1 v 18/3 | 3/0 |
 | 14 | H | Coventry City | 3–1 | 2.21/— | 1.18/— | 57 | 25/10 | 10/6 | 15/4 | 4/4 | 5/1 | 4/5 | 5/4 v 22/3 | 1/2 |
 | 15 | A | Crystal Palace | 1–2 | 2.78/— | 1.86/— | 64 | 25/9 | 8/4 | 19/7 | 7/1 | 2/4 | 10/0 | 27/7 v 5/2 | 3/1 |
 | 16 | A | Arsenal | 2–3 | 2.84/— | 1.19/— | 51 | 16/11 | 6/6 | 14/10 | 6/3 | 4/3 | 6/4 | 14/4 v 11/5 | 1/2 |
 | 17 | H | Nottingham Forest | 2–0 | 0.62/— | 1.07/— | 55 | 16/13 | 3/4 | 7/9 | 7/1 | 1/2 | 7/2 | 16/5 v 19/7 | 1/3 |
+| 18 | H | Sunderland | 2–0 | 1.57/— | 0.33/— | 59 | 9/6 | 4/0 | 7/4 | 1/2 | 3/0 | 1/5 | 11/2 v 21/4 | 3/0 |
 Crosses = sum of every player's attempted/completed crosses in the match (SofaScore per-player stats); offsides forced = the opponent's offsides. Two xG providers: Opta (SofaScore/FPL) and Understat — different models, both kept.
 
 ### Matches this season (league) — discipline, shape and absences
 | GW | H/A | Opponent | Score | Formation | Fouls for/ag | Yellows for/ag | Reds for/ag | Passes for/ag | Final-third entries for/ag | Absent (own) | Absent (opponent) | Referee |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 12 | H | Brentford | 0–4 | 4-2-3-1 | 9/17 | 3/1 | 0/0 | 532/358 | 63/35 | Yoro (ban (red)), Šeško (Leg Injury), Baleba (Hamstring Injury), Ugarte (Cruciate Ligament Injury) | Thiago (ban (red)), Hickey (Hamstring Injury), Furo (Knee Surgery), Collins (Knee Injury), Henry (Muscle Injury), Yarmoliuk (Knock Injury; doubtful) | Robert Jones |
 | 13 | A | Newcastle United | 1–2 | 4-2-3-1 | 11/15 | 3/3 | 0/0 | 516/336 | 48/67 | Maguire (ban (yellows)), Šeško (Leg Injury), Baleba (Hamstring Injury), Ugarte (Cruciate Ligament Injury), Mazraoui (Illness; doubtful) | Jaouen (Hamstring Injury), Joelinton (Knock Injury), Fernández-Pardo (Knock Injury), Steur (Illness; doubtful) | Darren England |
 | 14 | H | Coventry City | 3–1 | 4-2-3-1 | 14/10 | 1/2 | 0/0 | 550/388 | 61/61 | Šeško (Leg Injury), Baleba (Hamstring Injury), Ugarte (Cruciate Ligament Injury) | Amenda (Calf Injury), Wright (Muscle Injury), Eccles (Knock Injury), Woolfenden (Knee Injury), Awoniyi (Ankle Injury) | Andy Madley |
 | 15 | A | Crystal Palace | 1–2 | 4-2-3-1 | 11/10 | 1/2 | 0/0 | 646/369 | 63/35 | Šeško (Leg Injury), Baleba (Hamstring Injury), Yoro (Hamstring Injury), Martínez (Knock Injury), Ugarte (Cruciate Ligament Injury) | Riad (Knee Injury), Mitchell (Physical Discomfort; doubtful) | Simon Hooper |
 | 16 | A | Arsenal | 2–3 | 4-2-3-1 | 12/11 | 4/2 | 0/0 | 516/484 | 63/49 | Šeško (Leg Injury), Baleba (Hamstring Injury), Yoro (Hamstring Injury), Ugarte (Cruciate Ligament Injury), Martínez (Knock Injury; doubtful), Ligt (Knock Injury; doubtful) | Saka (Muscle Injury) | Jarred Gillett |
 | 17 | H | Nottingham Forest | 2–0 | 4-2-3-1 | 9/14 | 2/2 | 0/0 | 530/430 | 64/65 | Šeško (Leg Injury), Baleba (Hamstring Injury), Yoro (Hamstring Injury), Martínez (Knock Injury), Ugarte (Cruciate Ligament Injury), Ligt (Knock Injury), Cunha (Illness; doubtful) | Wood (Hamstring Injury), Domínguez (Knock Injury), Savona (Knee Injury) | Andy Madley |
-Per match: fouls 11.2 / 12.1 · yellows 2.18 / 2.00 · reds 2 / 2 (season) · offsides forced 1.5, committed 1.8 · crosses attempted 18.2 / faced 15.2. Absent = SofaScore missing-players list at kick-off (E12; '—' = none listed or not captured for that match).
-Home (8): xG 2.06 for / 1.81 against per match · Away (9): xG 1.55 / 1.94. [INSUFFICIENT SAMPLE until 4 home + 4 away — flat ±0.5 venue term applies in the model]
+| 18 | H | Sunderland | 2–0 | 4-2-3-1 | 16/14 | 5/2 | 0/0 | 539/361 | 63/55 | Šeško (Leg Injury), Baleba (Hamstring Injury), Yoro (Hamstring Injury), Ugarte (Cruciate Ligament Injury), Cunha (Illness), Ligt (Knock Injury), Mount (Physical Discomfort; doubtful) | Angulo (ban (yellows)), Browne (Ankle Injury), Brobbey (Thigh Injury), Talbi (Hamstring Injury), Xhaka (Muscle Injury), Mundle (Knee Injury), Meunier (Muscle Injury), Rigg (Physical Discomfort; doubtful) | Stuart Attwell |
+Per match: fouls 11.5 / 12.2 · yellows 2.33 / 2.00 · reds 2 / 2 (season) · offsides forced 1.6, committed 1.7 · crosses attempted 17.8 / faced 15.6. Absent = SofaScore missing-players list at kick-off (E12; '—' = none listed or not captured for that match).
+Home (9): xG 2.01 for / 1.65 against per match · Away (9): xG 1.55 / 1.94. [INSUFFICIENT SAMPLE until 4 home + 4 away — flat ±0.5 venue term applies in the model]
 
-### Last league match — GW17 H v Nottingham Forest 2–0 (Sun 27 Dec 16:30 UTC) — formation 4-2-3-1
+### Last league match — GW18 H v Sunderland 2–0 (Wed 30 Dec 19:30 UTC) — formation 4-2-3-1
 | Player | Pos | Min | Rating | xG | xA | KP | Shots | CBIT | Crosses | Touches |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Senne Lammens | G | 90 | 7.3 | 0.00 | 0.00 | 0 | 0 | 0 | 0 | 32 |
-| Noussair Mazraoui | D | 78 | 7.6 | 0.03 | 0.02 | 0 | 2 | 6 | 0 | 71 |
-| Harry Maguire | D | 90 | 7.6 | 0.11 | 0.02 | 0 | 2 | 7 | 0 | 61 |
-| Luke Shaw | D | 90 | 7 | 0.00 | 0.01 | 0 | 0 | 5 | 0 | 61 |
-| Patrick Dorgu | D | 69 | 7.4 | 0.00 | 0.06 | 0 | 0 | 7 | 2 | 73 |
-| Youri Tielemans | M | 88 | 7.5 | 0.07 | 0.03 | 0 | 2 | 2 | 0 | 68 |
-| Kobbie Mainoo | M | 90 | 7.1 | 0.00 | 0.03 | 1 | 0 | 6 | 0 | 97 |
-| Bryan Mbeumo | M | 79 | 7.1 | 0.00 | 0.09 | 2 | 0 | 1 | 2 | 39 |
-| Bruno Fernandes | M | 90 | 7.4 | 0.17 | 0.27 | 7 | 3 | 6 | 10 | 104 |
-| Mason Mount | M | 90 | 6.1 | 0.14 | 0.02 | 3 | 3 | 1 | 1 | 42 |
-| Marcus Rashford | F | 88 | 7.6 | 0.05 | 0.03 | 1 | 2 | 1 | 1 | 49 |
-Subs used: Diogo Dalot (21'), Ayden Heaven (12'), Andrey Santos (11'), Shea Lacey (2'), Joshua Zirkzee (2')
-Goals: 47' Youri Tielemans [own]; 51' Marcus Rashford (assist Bruno Fernandes) [own]
-Substitutions (own): 69' Diogo Dalot for Patrick Dorgu [injury]; 78' Ayden Heaven for Noussair Mazraoui [injury]; 79' Andrey Santos for Bryan Mbeumo; 88' Joshua Zirkzee for Youri Tielemans; 88' Shea Lacey for Marcus Rashford
-Cards: 28' Bruno Fernandes (yellow, own); 49' Liam Delap (yellow, opp); 54' Ousmane Diomande (yellow, opp); 54' Harry Maguire (yellow, own)
-**Baseline XI change vs GW16 (4-2-3-1 → 4-2-3-1):** in — Patrick Dorgu, Youri Tielemans; out — Andrey Santos, Diogo Dalot.
+| Senne Lammens | G | 90 | 6.7 | 0.00 | 0.00 | 0 | 0 | 2 | 0 | 33 |
+| Noussair Mazraoui | D | 90 | 7.5 | 0.00 | 0.05 | 1 | 0 | 7 | 0 | 67 |
+| Harry Maguire | D | 90 | 8.1 | 0.03 | 0.01 | 0 | 1 | 15 | 0 | 75 |
+| Luke Shaw | D | 90 | 7.1 | 0.00 | 0.03 | 0 | 0 | 10 | 1 | 77 |
+| Patrick Dorgu | D | 90 | 7.3 | 0.03 | 0.04 | 1 | 1 | 10 | 1 | 72 |
+| Andrey Santos | M | 90 | 7.2 | 0.00 | 0.03 | 0 | 0 | 3 | 0 | 70 |
+| Kobbie Mainoo | M | 90 | 7.6 | 0.00 | 0.15 | 0 | 0 | 6 | 1 | 104 |
+| Bryan Mbeumo | M | 66 | 6 | 0.29 | 0.07 | 1 | 1 | 0 | 1 | 39 |
+| Youri Tielemans | M | 86 | 6.8 | 0.00 | 0.05 | 0 | 0 | 2 | 2 | 60 |
+| Bruno Fernandes | M | 89 | 7.7 | 0.96 | 0.12 | 2 | 4 | 3 | 2 | 70 |
+| Marcus Rashford | F | 89 | 8.2 | 0.26 | 0.24 | 2 | 2 | 2 | 2 | 35 |
+Subs used: Amad Diallo (24'), Diogo Dalot (8'), Tyler Fletcher (1'), Joshua Zirkzee (1')
+Goals: 2' Marcus Rashford (assist Bryan Mbeumo) [own]; 67' Bruno Fernandes (assist Marcus Rashford) [own]
+Substitutions (own): 66' Amad Diallo for Bryan Mbeumo; 86' Diogo Dalot for Youri Tielemans; 90' Tyler Fletcher for Bruno Fernandes; 90' Joshua Zirkzee for Marcus Rashford
+Cards: 26' Bryan Mbeumo (yellow, own); 32' Jocelin Ta Bi (yellow, opp); 34' Luke Shaw (yellow, own); 58' Andrey Santos (yellow, own); 64' Luke O'Nien (yellow, opp); 68' Amad Diallo (yellow, own); 83' Patrick Dorgu (yellow, own)
+**Baseline XI change vs GW17 (4-2-3-1 → 4-2-3-1):** in — Andrey Santos; out — Mason Mount.
 
 ### Goals for and against (E1 — SofaScore incidents; type = Understat situation)
 | GW | Opp | Min | For/Ag | Scorer | Assist | Type | xG of shot |
 |---|---|---|---|---|---|---|---|
-| 12 | H Brentford | 19' | AGAINST | Callum Wilson | Dango Ouattara | [no Understat] | — |
-| 12 | H Brentford | 32' | AGAINST | Callum Wilson | Dango Ouattara | [no Understat] | — |
-| 12 | H Brentford | 82' | AGAINST | Kristoffer Ajer | Dango Ouattara | [no Understat] | — |
-| 12 | H Brentford | 90' | AGAINST | Kevin Schade | Michael Kayode | [no Understat] | — |
 | 13 | A Newcastle United | 30' | AGAINST | Harvey Barnes | Malick Thiaw | [no Understat] | — |
 | 13 | A Newcastle United | 85' | AGAINST | Harvey Barnes | Anthony Elanga | [no Understat] | — |
 | 13 | A Newcastle United | 88' | FOR | Luke Shaw | Bryan Mbeumo | [no Understat] | — |
@@ -103,12 +99,11 @@ Cards: 28' Bruno Fernandes (yellow, own); 49' Liam Delap (yellow, opp); 54' Ousm
 | 16 | A Arsenal | 52' | FOR | Bruno Fernandes | Marcus Rashford | [no Understat] | — |
 | 17 | H Nottingham Forest | 47' | FOR | Youri Tielemans | — | [no Understat] | — |
 | 17 | H Nottingham Forest | 51' | FOR | Marcus Rashford | Bruno Fernandes | [no Understat] | — |
-Scored 23: [no Understat] 11, open play 8, penalty 3, own goal 1 · Conceded 35: [no Understat] 19, open play 8, penalty 3, corner 2, set piece 2, own goal 1. Counter-attack goals are not tagged by any provider — narrative only.
+| 18 | H Sunderland | 2' | FOR | Marcus Rashford | Bryan Mbeumo | [no Understat] | — |
+| 18 | H Sunderland | 67' | FOR | Bruno Fernandes | Marcus Rashford | [no Understat] | — |
+Scored 25: [no Understat] 13, open play 8, penalty 3, own goal 1 · Conceded 35: [no Understat] 19, open play 8, penalty 3, corner 2, set piece 2, own goal 1. Counter-attack goals are not tagged by any provider — narrative only.
 
 ### Goal build-up (LiveScore Block L, last 3 league matches; key pass = the pass before the assist)
-- GW15 AG v Crystal Palace 35' Jean-Philippe Mateta (assist Darío Osorio): — no commentary line — · before: 33' Attempt missed. Jean-Philippe Mateta (Crystal Palace) header from the centre of the box mis ‹ 32' Attempt missed. Bruno Fernandes (Manchester United) left footed shot from outside the box i ‹ 31' Attempt missed. Bryan Mbeumo (Manchester United) left footed shot from the right side of th
-- GW15 AG v Crystal Palace 59' Jean-Philippe Mateta (assist Darío Osorio): — no commentary line — · before: 58' Corner, Manchester United. Conceded by Axel Disasi. ‹ 57' Corner, Manchester United. Conceded by Daichi Kamada. ‹ 56' Delay over. They are ready to continue.
-- GW15 FOR v Crystal Palace 81' Bryan Mbeumo (assist Marcus Rashford): — no commentary line — · before: 80' Foul by Anan Khalaili (Crystal Palace). ‹ 80' Patrick Dorgu (Manchester United) wins a free kick in the defensive half. ‹ 79' Daichi Kamada (Crystal Palace) wins a free kick in the defensive half.
 - GW16 AG v Arsenal 7' Christos Tzolis (assist Gabriel Magalhães): — no commentary line — · before: 6' Foul by Bruno Fernandes (Manchester United). ‹ 6' Ezri Konsa (Arsenal) wins a free kick on the right wing. ‹  First Half begins.
 - GW16 AG v Arsenal 32' Piero Hincapié (assist Ben White): — no commentary line — · before: 30' Attempt saved. Ezri Konsa (Arsenal) header from the left side of the box is saved in the to ‹ 29' Attempt blocked. Noni Madueke (Arsenal) left footed shot from the right side of the box is  ‹ 29' Attempt saved. Piero Hincapié (Arsenal) right footed shot from the centre of the box is sav
 - GW16 FOR v Arsenal 45+4' Bruno Fernandes [pen]: — no commentary line — · before: 45+2' Penalty conceded by Gabriel Magalhães (Arsenal) after a foul in the penalty area. ‹ 45+2' Penalty Manchester United. Harry Maguire draws a foul in the penalty area. ‹ 45+2' Gabriel Magalhães (Arsenal) is shown the yellow card for a bad foul.
@@ -116,13 +111,11 @@ Scored 23: [no Understat] 11, open play 8, penalty 3, own goal 1 · Conceded 35:
 - GW16 FOR v Arsenal 52' Bruno Fernandes (assist Marcus Rashford): — no commentary line — · before: 49' Goal! Arsenal 3, Manchester United 1. Kai Havertz (Arsenal) left footed shot from very clos ‹ 46' Foul by Ben White (Arsenal). ‹ 46' Bruno Fernandes (Manchester United) wins a free kick in the defensive half.
 - GW17 FOR v Nottingham Forest 47' Youri Tielemans: — no commentary line — · before: 46' Foul by Xaver Schlager (Nottingham Forest). ‹ 46' Kobbie Mainoo (Manchester United) wins a free kick on the left wing. ‹ 45' Substitution, Nottingham Forest. Neco Williams replaces Daniel Muñoz.
 - GW17 FOR v Nottingham Forest 51' Marcus Rashford (assist Bruno Fernandes): — no commentary line — · before: 50' Attempt blocked. Bruno Fernandes (Manchester United) right footed shot from the left side o ‹ 50' Corner, Manchester United. Conceded by Neco Williams. ‹ 49' Foul by Neco Williams (Nottingham Forest).
+- GW18 FOR v Sunderland 2' Marcus Rashford (assist Bryan Mbeumo): — no commentary line — · before: 0' First Half begins. ‹ 0' Lineups are announced and players are warming up.
+- GW18 FOR v Sunderland 25' Bruno Fernandes [PEN MISSED]: — no commentary line —
+- GW18 FOR v Sunderland 67' Bruno Fernandes (assist Marcus Rashford): — no commentary line — · before: 67' Amad Diallo (Manchester United) is shown the yellow card for excessive celebration. ‹ 66' Harry Maguire (Manchester United) hits the right post with a header from the centre of the  ‹ 66' Substitution, Manchester United. Amad Diallo replaces Bryan Mbeumo.
 
 ### Goals conceded — culpability (FX-59: SofaScore error flags [CONFIRMED] + LiveScore phrases [DERIVED]; reports remain the third source; last 6 league matches)
-- GW12 H v Brentford 19' Callum Wilson: no structured culprit — reports only
-- GW12 H v Brentford 32' Callum Wilson: no structured culprit — reports only
-- GW12 H v Brentford 82' Kristoffer Ajer: no structured culprit — reports only
-- GW12 H v Brentford 90' Kevin Schade: no structured culprit — reports only
-  · GW12 other flags: Leny Yoro lastManTackle 1
 - GW13 A v Newcastle United 30' Harvey Barnes: no structured culprit — reports only
 - GW13 A v Newcastle United 85' Harvey Barnes: no structured culprit — reports only
   · GW13 error leading to a goal (SofaScore, match level — 2 conceded, the goal is not identified): Matheus Cunha [CONFIRMED — SofaScore error flag]
@@ -151,11 +144,11 @@ Totals per match: xG 1.71 (npxG 1.61) for, xGA 1.69 (np 1.69) against · dead-ba
 
 **Set-piece defending (F10, 8 league matches):** corners faced 29 · corner shots conceded 13 (headed 3), xG 2.32, goals 2 · xG per corner faced 0.080 (rank 2 of 20, 1 = weakest) · weak zone: six-yard box (1.53 xG, 66% of theirs v 65% league) · signal: **WEAK — positive pairing for opposing aerial targets** [DERIVED] · scheme: not recorded  (claude/set-piece-takers.md)
 
-**Corners (E10 data layer):** observed takers GW1–17 [CONFIRMED — LiveScore Block L, 70 corners; side L/R as LiveScore records it; foot from SofaScore]: Bruno Fernandes 32 (26L/6R, 11 short, right foot); Bryan Mbeumo 22 (0L/22R, 3 short, left foot); Amad Diallo 5 (1L/4R, 1 short, left foot); Mason Mount 5 (3L/2R, right foot). First contact on corners that ended in a shot (Understat) — for: Diogo Dalot 4 (1 headed), Lisandro Martínez 4, Harry Maguire 3 (3 headed), Kobbie Mainoo 3, Matheus Cunha 2 (2 headed) · against (who beat them): Dara O&#039;Shea 1 (1 headed), Tarik Muharemovic 1 (1 headed), Rayan 1 (1 headed), Oliver McBurnie 1, Semi Ajayi 1 — 1 goal. Swing (in/out) is not derivable from foot and side (test failed 3 Oct) — report/video item.
+**Corners (E10 data layer):** observed takers GW1–18 [CONFIRMED — LiveScore Block L, 70 corners; side L/R as LiveScore records it; foot from SofaScore]: Bruno Fernandes 32 (26L/6R, 11 short, right foot); Bryan Mbeumo 22 (0L/22R, 3 short, left foot); Amad Diallo 5 (1L/4R, 1 short, left foot); Mason Mount 5 (3L/2R, right foot). First contact on corners that ended in a shot (Understat) — for: Diogo Dalot 4 (1 headed), Lisandro Martínez 4, Harry Maguire 3 (3 headed), Kobbie Mainoo 3, Matheus Cunha 2 (2 headed) · against (who beat them): Dara O&#039;Shea 1 (1 headed), Tarik Muharemovic 1 (1 headed), Rayan 1 (1 headed), Oliver McBurnie 1, Semi Ajayi 1 — 1 goal. Swing (in/out) is not derivable from foot and side (test failed 3 Oct) — report/video item.
 
-**Shape from average positions (E10 data layer, SofaScore, starters; in and out of possession mixed — x 0 = own goal line, 100 = opponent's) [DERIVED]:** back line 41.2 (rank 7 of 20, 1 = highest line) · block length 20.5 (rank 6, 1 = most compact) · width 64.6. Per match: GW12 H v Brentford 4-2-3-1: back line 42, front 62, length 20, width 61 (59% poss); GW13 A v Newcastle United 4-2-3-1: back line 39, front 59, length 20, width 68 (60% poss); GW14 H v Coventry City 4-2-3-1: back line 41, front 61, length 21, width 60 (57% poss); GW15 A v Crystal Palace 4-2-3-1: back line 43, front 61, length 17, width 60 (64% poss); GW16 A v Arsenal 4-2-3-1: back line 42, front 68, length 25, width 58 (51% poss); GW17 H v Nottingham Forest 4-2-3-1: back line 42, front 63, length 21, width 68 (55% poss). A back line that drops 8+ below the club's average marks a deep block that day; formation = SofaScore line-up.
+**Shape from average positions (E10 data layer, SofaScore, starters; in and out of possession mixed — x 0 = own goal line, 100 = opponent's) [DERIVED]:** back line 41.1 (rank 8 of 20, 1 = highest line) · block length 20.7 (rank 7, 1 = most compact) · width 64.7. Per match: GW13 A v Newcastle United 4-2-3-1: back line 39, front 59, length 20, width 68 (60% poss); GW14 H v Coventry City 4-2-3-1: back line 41, front 61, length 21, width 60 (57% poss); GW15 A v Crystal Palace 4-2-3-1: back line 43, front 61, length 17, width 60 (64% poss); GW16 A v Arsenal 4-2-3-1: back line 42, front 68, length 25, width 58 (51% poss); GW17 H v Nottingham Forest 4-2-3-1: back line 42, front 63, length 21, width 68 (55% poss); GW18 H v Sunderland 4-2-3-1: back line 39, front 65, length 26, width 67 (59% poss). A back line that drops 8+ below the club's average marks a deep block that day; formation = SofaScore line-up.
 
-**Plan B v a low block (E10 data layer) [DERIVED]:** 2 league match(es) v LB-coded sides — xG 2.69/match and 3.0 pts/match v 1.67 and 0.5 against the rest → **works — chance creation holds up** (threshold: xG v LB at least 90% of the rest). GW2 H v Ipswich Town 5–2, xG 4.77, box shots 19, poss 60%; GW17 H v Nottingham Forest 2–0, xG 0.62, box shots 7, poss 55%. Opponent codes are this week's Used codes, not the code at the time.
+**Plan B v a low block (E10 data layer) [DERIVED]:** 3 league match(es) v LB-coded sides — xG 2.32/match and 3.0 pts/match v 1.67 and 0.5 against the rest → **works — chance creation holds up** (threshold: xG v LB at least 90% of the rest). GW2 H v Ipswich Town 5–2, xG 4.77, box shots 19, poss 60%; GW17 H v Nottingham Forest 2–0, xG 0.62, box shots 7, poss 55%; GW18 H v Sunderland 2–0, xG 1.57, box shots 7, poss 59%. Opponent codes are this week's Used codes, not the code at the time.
 
 ### Set pieces observed (D5, Understat shots, GWs 1, 2, 3, 4, 5, 6, 7, 8; counts = shots created, ≥2 is the signal, 1 can be a flick-on)
 - Corner takers (assisted corner shots): **Fernandes 6, Rashford 3, Mbeumo 2** · FPL editorial order: B.Fernandes #1, Mbeumo #2, Mount #3
@@ -164,46 +157,46 @@ Totals per match: xG 1.71 (npxG 1.61) for, xGA 1.69 (np 1.69) against · dead-ba
 - Set-piece deliverers (assisted 'SetPiece' shots): **Fernandes 2, Dorgu 1**
 - Corner targets (headed shots from corners): **Maguire 3, Cunha 2, Heaven 1, Dalot 1** · corner shots 31
 
-**Through-ball suppliers (Block P, PL/Opta, season):** Bruno Fernandes 22 (1.38/90, percentile 100, 1440 min); Youri Tielemans 10 (0.79/90, percentile 97, 1146 min); Joshua Zirkzee 3 (0.77/90, percentile 96, 349 min); Matheus Cunha 6 (0.61/90, percentile 94, 887 min); Mason Mount 2 (0.35/90, percentile 83, 511 min); Kobbie Mainoo 3 (0.26/90, percentile 75, 1032 min) · club total 57 attempted. Top quartile = percentile 75+ of through balls attempted per 90 among 374 players with 180+ min — the supply half of the offside-trap pairing (`context-factors.md`).
+**Through-ball suppliers (Block P, PL/Opta, season):** Bruno Fernandes 23 (1.35/90, percentile 100, 1529 min); Youri Tielemans 11 (0.80/90, percentile 96, 1232 min); Joshua Zirkzee 3 (0.77/90, percentile 96, 350 min); Matheus Cunha 6 (0.61/90, percentile 94, 887 min); Mason Mount 2 (0.35/90, percentile 84, 511 min); Kobbie Mainoo 4 (0.32/90, percentile 82, 1122 min); Ayden Heaven 1 (0.25/90, percentile 76, 354 min) · club total 61 attempted. Top quartile = percentile 75+ of through balls attempted per 90 among 380 players with 180+ min — the supply half of the offside-trap pairing (`context-factors.md`).
 
-**Pressing & territory (C13, PitchAPI):** GW1: PPDA 11.72, field tilt 81.2, possession 71.8%, box entries 20, direct speed 2.3, SCA 41; GW2: PPDA 7.76, field tilt 66.3, possession 59.6%, box entries 20, direct speed 1.99, SCA 62; GW3: PPDA 14, field tilt 40.8, possession 54.2%, box entries 15, direct speed 1.65, SCA 26; GW4: PPDA 7.26, field tilt 70.2, possession 55%, box entries 17, direct speed 2.57, SCA 29; GW5: PPDA 17.33, field tilt 71.7, possession 57.5%, box entries 19, direct speed 1.72, SCA 57; GW6: PPDA 7.7, field tilt 46.1, possession 49.6%, box entries 13, direct speed 2.97, SCA 23; GW7: PPDA 17.23, field tilt 40.1, possession 38.9%, box entries 9, direct speed 2.8, SCA 26; GW8: PPDA 10.21, field tilt 63.2, possession 62.2%, box entries 10, direct speed 2.35, SCA 32; GW9: PPDA 13.97, field tilt 37.6, possession 41.4%, box entries 12, direct speed 3.08, SCA 21; GW10: PPDA 7.09, field tilt 72.3, possession 55.9%, box entries 22, direct speed 2.82, SCA 49; GW11: PPDA 16.7, field tilt 15, possession 36.5%, box entries 5, direct speed 2.86, SCA 19; GW12: PPDA 7.76, field tilt 64.4, possession 58.9%, box entries 16, direct speed 2.48, SCA 48; GW13: PPDA 7.84, field tilt 52.4, possession 59.4%, box entries 10, direct speed 2.43, SCA 25; GW14: PPDA 9.15, field tilt 59.6, possession 56.5%, box entries 16, direct speed 2.21, SCA 46; GW15: PPDA 10.1, field tilt 76, possession 63.6%, box entries 20, direct speed 1.64, SCA 50; GW16: PPDA 13.25, field tilt 54.8, possession 51.5%, box entries 11, direct speed 1.81, SCA 29; GW17: PPDA 11.23, field tilt 62.3, possession 55%, box entries 14, direct speed 2.75, SCA 32
+**Pressing & territory (C13, PitchAPI):** GW1: PPDA 11.72, field tilt 81.2, possession 71.8%, box entries 20, direct speed 2.3, SCA 41; GW2: PPDA 7.76, field tilt 66.3, possession 59.6%, box entries 20, direct speed 1.99, SCA 62; GW3: PPDA 14, field tilt 40.8, possession 54.2%, box entries 15, direct speed 1.65, SCA 26; GW4: PPDA 7.26, field tilt 70.2, possession 55%, box entries 17, direct speed 2.57, SCA 29; GW5: PPDA 17.33, field tilt 71.7, possession 57.5%, box entries 19, direct speed 1.72, SCA 57; GW6: PPDA 7.7, field tilt 46.1, possession 49.6%, box entries 13, direct speed 2.97, SCA 23; GW7: PPDA 17.23, field tilt 40.1, possession 38.9%, box entries 9, direct speed 2.8, SCA 26; GW8: PPDA 10.21, field tilt 63.2, possession 62.2%, box entries 10, direct speed 2.35, SCA 32; GW9: PPDA 13.97, field tilt 37.6, possession 41.4%, box entries 12, direct speed 3.08, SCA 21; GW10: PPDA 7.09, field tilt 72.3, possession 55.9%, box entries 22, direct speed 2.82, SCA 49; GW11: PPDA 16.7, field tilt 15, possession 36.5%, box entries 5, direct speed 2.86, SCA 19; GW12: PPDA 7.76, field tilt 64.4, possession 58.9%, box entries 16, direct speed 2.48, SCA 48; GW13: PPDA 7.84, field tilt 52.4, possession 59.4%, box entries 10, direct speed 2.43, SCA 25; GW14: PPDA 9.15, field tilt 59.6, possession 56.5%, box entries 16, direct speed 2.21, SCA 46; GW15: PPDA 10.1, field tilt 76, possession 63.6%, box entries 20, direct speed 1.64, SCA 50; GW16: PPDA 13.25, field tilt 54.8, possession 51.5%, box entries 11, direct speed 1.81, SCA 29; GW17: PPDA 11.23, field tilt 62.3, possession 55%, box entries 14, direct speed 2.75, SCA 32; GW18: PPDA 8.79, field tilt 61.5, possession 58.4%, box entries 15, direct speed 2.21, SCA 16
 
-**Zone 14 (C13, SofaScore heat-map points, 17 league matches):** for 38.1/match (rank 4 of 20) · conceded 27.4/match (rank 13 — 1 = concedes the most, a vulnerability for opposing creators) [heat-map points, not Opta touches]
+**Zone 14 (C13, SofaScore heat-map points, 18 league matches):** for 37.6/match (rank 4 of 20) · conceded 27.2/match (rank 14 — 1 = concedes the most, a vulnerability for opposing creators) [heat-map points, not Opta touches]
 **Deep completions (Understat, team, 8 matches):** for 9.2/match · allowed 4.2/match · PPDA 12.5. Per match for/allowed: GW3 7/7; GW4 12/2; GW5 15/5; GW6 8/9; GW7 4/5; GW8 6/2 [Understat model; per-player deep completions have no free source]
 
 ### Starter baseline (C5) — 4-2-3-1, 10 league matches, weights last-3 ×3 / older ×1
 - GK: Senne Lammens (16, 3/3)
-- DEF: Harry Maguire (14, 3/3), Diogo Dalot (12, 2/3), Luke Shaw (11, 3/3), Noussair Mazraoui (7, 2/3)
-- MID: Bruno Fernandes (15, 3/3), Youri Tielemans (12, 2/3), Mason Mount (11, 3/3), Kobbie Mainoo (10, 2/3), Andrey Santos (9, 2/3)
+- DEF: Harry Maguire (14, 3/3), Luke Shaw (12, 3/3), Noussair Mazraoui (10, 3/3), Patrick Dorgu (9, 2/3)
+- MID: Bruno Fernandes (16, 3/3), Kobbie Mainoo (13, 3/3), Youri Tielemans (12, 2/3), Amad Diallo (4, 0/3)
 - FWD: Bryan Mbeumo (14, 3/3)
-- Contested slots: D Noussair Mazraoui 7 v Leny Yoro 7 · Excluded (FPL flag): none
-- Absent last match (E12, SofaScore list): Šeško (Leg Injury), Baleba (Hamstring Injury), Yoro (Hamstring Injury), Martínez (Knock Injury), Ugarte (Cruciate Ligament Injury), Ligt (Knock Injury), Cunha (Illness; doubtful)
-- Substitutions this season (C3): GW15 63' Youri Tielemans→Kobbie Mainoo CHASING; GW15 46' Joshua Zirkzee→Marcus Rashford HALF-TIME; GW16 89' Noussair Mazraoui→Joshua Zirkzee CARD-RISK; GW16 79' Kobbie Mainoo→Matheus Cunha CHASING; GW16 78' Bryan Mbeumo→Shea Lacey CHASING; GW16 66' Andrey Santos→Youri Tielemans CARD-RISK; GW16 46' Mason Mount→Patrick Dorgu HALF-TIME; GW17 88' Youri Tielemans→Joshua Zirkzee LATE; GW17 88' Marcus Rashford→Shea Lacey LATE; GW17 79' Bryan Mbeumo→Andrey Santos GAME-STATE; GW17 78' Noussair Mazraoui→Ayden Heaven INJURY [CONFIRMED: SofaScore flag + LiveScore 'injury']; GW17 69' Patrick Dorgu→Diogo Dalot INJURY [CONFIRMED: SofaScore flag + LiveScore 'injury']
+- Contested slots: D Patrick Dorgu 9 v Diogo Dalot 9 · Excluded (FPL flag): Andrey Santos — Suspended until 7 Jan; Mason Mount — Unspecified injury - Unknown return date; Matheus Cunha — Unspecified injury - 50% chance of playing; Carlos Baleba — Hamstring injury - Expected back 1 Feb
+- Absent last match (E12, SofaScore list): Šeško (Leg Injury), Baleba (Hamstring Injury), Yoro (Hamstring Injury), Ugarte (Cruciate Ligament Injury), Cunha (Illness), Ligt (Knock Injury), Mount (Physical Discomfort; doubtful)
+- Substitutions this season (C3): GW16 78' Bryan Mbeumo→Shea Lacey CHASING; GW16 66' Andrey Santos→Youri Tielemans CARD-RISK; GW16 46' Mason Mount→Patrick Dorgu HALF-TIME; GW17 88' Youri Tielemans→Joshua Zirkzee LATE; GW17 88' Marcus Rashford→Shea Lacey LATE; GW17 79' Bryan Mbeumo→Andrey Santos GAME-STATE; GW17 78' Noussair Mazraoui→Ayden Heaven INJURY [CONFIRMED: SofaScore flag + LiveScore 'injury']; GW17 69' Patrick Dorgu→Diogo Dalot INJURY [CONFIRMED: SofaScore flag + LiveScore 'injury']; GW18 90' Bruno Fernandes→Tyler Fletcher LATE; GW18 90' Marcus Rashford→Joshua Zirkzee LATE; GW18 86' Youri Tielemans→Diogo Dalot LATE; GW18 66' Bryan Mbeumo→Amad Diallo CARD-RISK
 
-### First-choice players and absences (F14) — generated 2026-12-29 07:35 UTC
+### First-choice players and absences (F14) — generated 2026-12-31 23:18 UTC
 First choice = starter baseline (GK, 2 centre-backs — defenders whose median heat-map y sits in 25–75), the top 2 by league xGI, and the primary takers. Absent = FPL status i/s/u/n or chance ≤ 25%. COVER = next available in the same role. The effect column is the I-adj the PRE run applies to **this club's opponents** (`selection-model.md`).
 | Role | Player | Evidence | Availability | FPL status / news | COVER | I-adj when absent |
 |---|---|---|---|---|---|---|
 | GK | Senne Lammens | start weight 16 | OK | a | — | — |
-| CB | Harry Maguire | start weight 14 | OK | a 100% | Lisandro Martínez | — |
-| CB | Ayden Heaven | start weight 4 | OK | a 100% | Lisandro Martínez | — |
-| xGI #1 | Bruno Fernandes | xGI 11.14 | OK | a 100% | Matheus Cunha | — |
-| xGI #2 | Bryan Mbeumo | xGI 9.37 | OK | a | Matheus Cunha | — |
+| CB | Harry Maguire | start weight 14 | OK | a 100% | Ayden Heaven | — |
+| CB | Lisandro Martínez | start weight 4 | DOUBT | d 75% — Unspecified injury - 75% chance of playing | Ayden Heaven | — |
+| xGI #1 | Bruno Fernandes | xGI 12.22 | OK | a 100% | Matheus Cunha | — |
+| xGI #2 | Bryan Mbeumo | xGI 9.73 | OK | a | Matheus Cunha | — |
 | Penalties #1 (FPL) | B.Fernandes | FPL order | OK | a 100% | Mbeumo | — |
 | Direct FK #1 (FPL) | B.Fernandes | FPL order | OK | a 100% | Mbeumo | — |
 | Corners (observed) | Bruno Fernandes | 32 corners taken | OK | a 100% | Bryan Mbeumo | — |
-**Back-fill — first-choice players who did not start (current first-choice set; reason from the SofaScore missing list):** GW1 A Hull City: all started · GW2 H Ipswich Town: Ayden Heaven (did not start) · GW3 A Everton: Ayden Heaven (did not start) · GW4 H Manchester City: Ayden Heaven (did not start) · GW5 A Fulham: Ayden Heaven (did not start) · GW6 H Tottenham Hotspur: Ayden Heaven (did not start) · GW7 A Leeds United: Ayden Heaven (did not start) · GW8 H Bournemouth: Bruno Fernandes (did not start) · GW9 A Chelsea: Ayden Heaven (did not start) · GW10 H Aston Villa: Ayden Heaven (did not start) · GW11 A Liverpool FC: Harry Maguire (did not start), Ayden Heaven (did not start) · GW12 H Brentford: Ayden Heaven (did not start), Bryan Mbeumo (did not start) · GW13 A Newcastle United: Harry Maguire (ban (yellows)), Ayden Heaven (did not start), Bryan Mbeumo (did not start) · GW14 H Coventry City: Ayden Heaven (did not start) · GW15 A Crystal Palace: all started · GW16 A Arsenal: Ayden Heaven (did not start) · GW17 H Nottingham Forest: Ayden Heaven (did not start)
+**Back-fill — first-choice players who did not start (current first-choice set; reason from the SofaScore missing list):** GW1 A Hull City: Lisandro Martínez (did not start) · GW2 H Ipswich Town: all started · GW3 A Everton: all started · GW4 H Manchester City: all started · GW5 A Fulham: all started · GW6 H Tottenham Hotspur: all started · GW7 A Leeds United: all started · GW8 H Bournemouth: Lisandro Martínez (did not start), Bruno Fernandes (did not start) · GW9 A Chelsea: all started · GW10 H Aston Villa: Lisandro Martínez (ban (cards)) · GW11 A Liverpool FC: Harry Maguire (did not start) · GW12 H Brentford: Bryan Mbeumo (did not start) · GW13 A Newcastle United: Harry Maguire (ban (yellows)), Bryan Mbeumo (did not start) · GW14 H Coventry City: Lisandro Martínez (did not start) · GW15 A Crystal Palace: Lisandro Martínez (Knock Injury) · GW16 A Arsenal: Lisandro Martínez (Knock Injury) · GW17 H Nottingham Forest: Lisandro Martínez (Knock Injury) · GW18 H Sunderland: Lisandro Martínez (did not start)
 
 ### Next fixtures (all competitions)
-- Wed 30 Dec 19:30 UTC · Premier League R18 · H v Sunderland
 - Sat 02 Jan 12:30 UTC · Premier League R19 · A v Brighton & Hove Albion
 - Thu 07 Jan 20:00 UTC · Premier League R20 · H v Newcastle United
 - Sun 10 Jan 16:30 UTC · FA Cup R3 · A v Chelsea
 - Sat 16 Jan 17:30 UTC · Premier League R21 · A v Aston Villa
 - Wed 20 Jan 20:00 UTC · UEFA Champions League R7 · H v FC Bayern München
+- Sun 24 Jan 16:30 UTC · Premier League R22 · H v Liverpool FC
 
 ### FPL availability flags (players with league minutes this season)
-Baleba — Hamstring injury - Expected back 1 Feb (0%); Dorgu — Knock - 75% chance of playing (75%); De Ligt — Unspecified injury - 25% chance of playing (25%); Martinez — Unspecified injury - 50% chance of playing (50%); Yoro — Hamstring injury - Unknown return date (0%); Cunha — Unspecified injury - 75% chance of playing (75%); Šeško — Shin injury - Unknown return date (0%)
+Baleba — Hamstring injury - Expected back 1 Feb (0%); Andrey Santos — Suspended until 7 Jan (0%); De Ligt — Unspecified injury - 25% chance of playing (25%); Martinez — Unspecified injury - 75% chance of playing (75%); Yoro — Hamstring injury - Unknown return date (0%); Cunha — Unspecified injury - 50% chance of playing (50%); Mount — Unspecified injury - Unknown return date (0%); Šeško — Shin injury - Unknown return date (0%)
 <!-- AUTO:END -->
 ### Match-log facts (FX-09, one line per league match)
 - GW1 A Hull City 0–2 · xG 1.83–1.01 · poss 72% · 4-2-3-1 · scorers: none
@@ -223,6 +216,7 @@ Baleba — Hamstring injury - Expected back 1 Feb (0%); Dorgu — Knock - 75% ch
 - GW15 A Crystal Palace 1–2 · xG 2.78–1.86 · poss 64% · 4-2-3-1 · scorers: Bryan Mbeumo 81'
 - GW16 A Arsenal 2–3 · xG 2.84–1.19 · poss 51% · 4-2-3-1 · scorers: Bruno Fernandes 45', Bruno Fernandes 52'
 - GW17 H Nottingham Forest 2–0 · xG 0.62–1.07 · poss 55% · 4-2-3-1 · scorers: Youri Tielemans 47', Marcus Rashford 51'
+- GW18 H Sunderland 2–0 · xG 1.57–0.33 · poss 59% · 4-2-3-1 · scorers: Marcus Rashford 2', Bruno Fernandes 67'
 ### Corner takers observed (LiveScore Block L)
 - Bruno Fernandes: 32 corners (26 left, 6 right, 11 short)
 - Bryan Mbeumo: 22 corners (0 left, 22 right, 3 short)
