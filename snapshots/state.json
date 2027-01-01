@@ -2,9 +2,9 @@
  "source": "FPL bootstrap-static events (runner, every run)",
  "last_finished_gw": 18,
  "last_finished_flag_gw": 18,
- "current_gw": 18,
- "next_gw": 19,
- "next_deadline_utc": "2027-01-01T18:30:00Z",
+ "current_gw": 19,
+ "next_gw": 20,
+ "next_deadline_utc": "2027-01-05T18:00:00Z",
  "rule": "POST tasks: expected POST GW = last_finished_gw (finished + data_checked). If last_finished_flag_gw is higher, FPL has not checked the data yet \u2014 wait.",
  "club_last_match": {
   "ARS": {
@@ -48,9 +48,9 @@
    "opp": "BOU"
   },
   "EVE": {
-   "utc": "2026-12-29T20:15:00Z",
+   "utc": "2027-01-01T20:00:00Z",
    "comp": "PL",
-   "opp": "MCI"
+   "opp": "LEE"
   },
   "FUL": {
    "utc": "2026-12-30T19:30:00Z",
@@ -68,9 +68,9 @@
    "opp": "CHE"
   },
   "LEE": {
-   "utc": "2026-12-29T19:30:00Z",
+   "utc": "2027-01-01T20:00:00Z",
    "comp": "PL",
-   "opp": "HUL"
+   "opp": "EVE"
   },
   "LIV": {
    "utc": "2026-12-30T20:15:00Z",
